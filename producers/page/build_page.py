@@ -360,6 +360,8 @@ def typst_data():
     t = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(t)
     lang = {c[0]: c[2] for c in t.CASES}
+    # the text each case tests, as posted; the six DIN 91379 lines are shortened to the first one
+    text = {c[0]: " / ".join(c[5]) if len(c[5]) <= 2 else f"{c[5][0].strip()} … ({len(c[5])} lines)" for c in t.CASES}
     by = {}
     for r in json.loads((TYPST / "results.json").read_text(encoding="utf-8")):
         by.setdefault(r["case"], {})[r["build"]] = r
@@ -369,7 +371,7 @@ def typst_data():
         for tag, a, z in [("", "main", "patch"), ("+ ToUnicode rewrite", "main+rewrite", "patch+rewrite")]:
             if a in b:
                 ref = m["source"].split()[0] + (", first post" if " OP" in m["source"] else "")
-                rows.append({"script": SCRIPT[lang[case]], "source": ref, "extra": tag,
+                rows.append({"script": SCRIPT[lang[case]], "source": ref, "extra": tag, "text": text[case], "lang": lang[case],
                              "font": m["font"] + (f" ({m['standard'].upper()})" if m["standard"] else ""),
                              "cells": [[b[a]["readers"][k]["exact"], b[z]["readers"][k]["exact"], b[a]["readers"][k]["of"]]
                                        for k in TYPST_READERS]})

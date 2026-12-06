@@ -210,6 +210,8 @@ def _batch_tool(cmd, paths, chunk):
     with ThreadPoolExecutor(WORKERS) as pool:
         for part in pool.map(run_chunk, chunks):
             out.update(part)
+    if paths and all(v is None for v in out.values()):  # the tool itself is broken, not one PDF
+        raise SystemExit(f"{cmd[-1]} failed on every PDF")
     return out
 
 

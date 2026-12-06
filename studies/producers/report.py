@@ -19,20 +19,20 @@ PRODUCERS = ["krilla-upstream", "krilla-0.8.2", "typst-0.15.1", "libreoffice", "
 TU_ONLY = ["PDFKit", "pdf.js", "pypdf", "pdfminer", "Ghostscript"]
 AT_AWARE = ["MuPDF", "PDFium", "poppler"]
 EXTRACTORS = TU_ONLY + AT_AWARE
-LABEL = {
-    "krilla-upstream": "krilla main `67b44f7`",
+LABEL = {  # versions are in the run's Versions table, not here
+    "krilla-upstream": "krilla main",
     "krilla-0.8.2": "krilla 0.8.2 (latest release)",
-    "typst-0.15.1": "Typst 0.15.1 (krilla 0.8.2)",
-    "libreoffice": "LibreOffice 26.8.2.2",
-    "chrome": "Chrome 157 (Skia)",
+    "typst-0.15.1": "Typst (installed; krilla 0.8.2)",
+    "libreoffice": "LibreOffice",
+    "chrome": "Chrome (Skia)",
     "quartz": "Apple Quartz (CoreText)",
     "xelatex": "XeLaTeX (xdvipdfmx)",
     "xelatex-actualtext": "XeLaTeX + `\\XeTeXgenerateactualtext=1`",
     "lualatex-node": "LuaLaTeX, node mode",
     "lualatex-harf": "LuaLaTeX, `Renderer=HarfBuzz`",
-    "krilla-fork": "phoneee/krilla fork (rebased on main)",
+    "krilla-fork": "krilla branch `complex-script-copy`",
     "krilla-sim": "**krilla main + ToUnicode rewrite (simulation)**",
-    "typst-sim": "Typst 0.15.1 + ToUnicode rewrite (simulation)",
+    "typst-sim": "Typst + ToUnicode rewrite (simulation)",
 }
 
 

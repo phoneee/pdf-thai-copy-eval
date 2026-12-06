@@ -143,11 +143,28 @@ def verapdf_note():
         f"{LABEL.get(p, p)} {t['PASS']} pass / {t['FAIL']} fail" for p, t in sorted(tally.items())) + "."
 
 
+def same_content(a, b):
+    """Same objects after decompression (krilla's Deflate output differs between versions)."""
+    import pikepdf
+    with pikepdf.open(a) as x, pikepdf.open(b) as y:
+        if len(x.objects) != len(y.objects):
+            return False
+        for u, v in zip(x.objects, y.objects):
+            if isinstance(u, pikepdf.Stream) != isinstance(v, pikepdf.Stream):
+                return False
+            if isinstance(u, pikepdf.Stream):
+                if u.read_bytes() != v.read_bytes():
+                    return False
+            elif repr(u) != repr(v):
+                return False
+    return True
+
+
 def release_note(old="krilla-0.8.2", new="krilla-upstream"):
-    """krilla's latest release vs main: byte-identical PDFs, and per-line results that differ."""
+    """krilla's latest release vs main: PDFs with the same content, and per-line results that differ."""
     root = RUN / "out_matrix"
     pairs = [(p, root / old / p.relative_to(root / new)) for p in sorted((root / new).rglob("*.pdf"))]
-    differ = [a for a, b in pairs if a.read_bytes() != b.read_bytes()]
+    differ = [a for a, b in pairs if not same_content(a, b)]
     n, cells, where = 0, 0, set()
     for font, readers in R[new].items():
         for reader, docs in readers.items():
@@ -161,7 +178,7 @@ def release_note(old="krilla-0.8.2", new="krilla-upstream"):
                         cells += 1
                         where.add(f"{font} {doc} in {reader}")
     fonts = sorted({a.relative_to(root / new).parts[0] for a in differ})
-    return (f"{LABEL[old]} vs {LABEL[new]}: {len(pairs) - len(differ)} of {len(pairs)} PDFs are byte-identical, "
+    return (f"{LABEL[old]} vs {LABEL[new]}: {len(pairs) - len(differ)} of {len(pairs)} PDFs have the same content (objects after decompression), "
             f"the rest are all {', '.join(fonts) or 'none'}. {cells} of {n} line × reader results differ "
             f"({', '.join(sorted(where)) or 'none'}).")
 

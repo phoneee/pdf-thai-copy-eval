@@ -6,7 +6,7 @@ only krilla's ToUnicode policy fix the readers that ignore `/ActualText`?
 
 - Run: `make producers` (about an hour; needs the tools listed in the top README). Then `make page`.
 - Results: [RESULTS.md](RESULTS.md) (hand corpus), [MATRIX.md](MATRIX.md) (systematic cases, real
-  text, PDF/A-2u, PDF/UA-1, Lao), the [illustrated page](https://phoneee.github.io/pdf-thai-copy-eval/studies/producers/page/).
+  text, PDF/A-2u, PDF/UA-1, Lao), the [illustrated page](https://phoneee.github.io/pdf-thai-copy-eval/report/).
   Each names the run it was generated from; that run's `run.json` lists every version.
 - Source-code notes per producer: [SOURCES.md](SOURCES.md).
 

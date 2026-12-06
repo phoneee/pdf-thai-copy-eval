@@ -18,7 +18,7 @@ I write Thai documents with Typst. When I copy text out of the PDF, some words c
 ## How I tested
 
 - Make a PDF with Typst (and with other tools for comparison), then copy the text back out:
-  with poppler (`pdftotext`) and by hand.
+  with poppler (`pdftotext`), and by hand in Preview, Acrobat, Chrome and Firefox.
 - Compare the copied text with the text I typed, line by line.
 - My main test word is `กซึ่งก`. `ซึ่ง` ("which") is a very common Thai word. I put `ก` on both
   sides because `ก` has no marks. If only `ซึ่` is doubled and the `ก`s are fine, the problem is
@@ -39,7 +39,7 @@ I write Thai documents with Typst. When I copy text out of the PDF, some words c
 | Question | Folder |
 |---|---|
 | Why is Typst text doubled? ([typst#4225](https://github.com/typst/typst/issues/4225)) | [`studies/typst-4225`](studies/typst-4225/) |
-| How do krilla, LibreOffice, LaTeX, Chrome and Quartz compare? ([krilla#411](https://github.com/LaurenzV/krilla/issues/411)) | [`studies/producers`](studies/producers/), and the [page with pictures](https://phoneee.github.io/pdf-thai-copy-eval/studies/producers/page/) |
+| How do krilla, LibreOffice, LaTeX, Chrome and Quartz compare? ([krilla#411](https://github.com/LaurenzV/krilla/issues/411)) | [`studies/producers`](studies/producers/), and the [page with pictures](https://phoneee.github.io/pdf-thai-copy-eval/report/) |
 | Do the examples posted in krilla#411 still fail? | [`studies/thread-411`](studies/thread-411/) |
 | Should krilla keep `/ActualText` on clusters it maps glyph by glyph? | [`studies/krilla-span`](studies/krilla-span/) |
 | Bugs in the readers themselves (MuPDF) | [`studies/readers`](studies/readers/) |

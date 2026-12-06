@@ -191,30 +191,30 @@ pre.versions { background: var(--surface); border: 1px solid var(--rule); border
 </head>
 <body>
 <main>
-  <div class="eyebrow">krilla#411 · measurement, not a guess</div>
-  <h1>How PDF producers map Thai glyphs to text, and what you get when you copy it</h1>
-  <p class="lead">The question on krilla#411: how do LibreOffice and LaTeX handle a glyph whose text depends on context, and do they modify the font to do it? Same Thai text, 5 fonts, 13 producer setups (krilla main and krilla 0.8.2 among them), 8 text readers. A line counts only if the extracted text equals the typed text exactly. Sections 1 to 6 use a hand-written corpus; section 7 repeats the comparison on cases derived from HarfBuzz's Thai shaper, on Thai and Lao Wikipedia text, and with PDF/A-2u and PDF/UA-1.</p>
+  <div class="eyebrow">krilla#411</div>
+  <h1>Copying Thai text out of a PDF: what each tool gets right</h1>
+  <p class="lead">On krilla#411, LaurenzV asked how LibreOffice and LaTeX handle glyphs whose text depends on the letters around them, and whether they change the font to do it. To answer, I made the same Thai text into PDFs with 13 setups (krilla, Typst, LibreOffice, XeLaTeX, LuaLaTeX, Chrome, Quartz and some variants) in 5 fonts, then copied the text back out with 8 readers. A line counts only if the copied text is exactly what I typed. Sections 1 to 6 use 23 lines I wrote by hand. Section 7 checks the same thing on generated cases and on Thai and Lao Wikipedia text.</p>
 
   <div class="tiles" id="tiles" aria-label="Exact Thai lines in PDFKit (Preview), out of 115"></div>
-  <p class="small muted">Tiles: exact lines out of 115 (23 lines × 5 Thai fonts) as read by PDFKit, the text layer of Preview and Safari.</p>
+  <p class="small muted">Tiles: lines copied exactly in Preview, out of 115 (23 lines × 5 fonts).</p>
 
   <h3>Short answer</h3>
   <ol class="answers">
-    <li><b>Nobody modifies the font.</b> Matching every embedded glyph outline against the original font, LibreOffice, XeLaTeX, LuaLaTeX, Chrome and Quartz emit 0 glyphs under a second code. Only my fork does.</li>
-    <li><b>LibreOffice 26.8 breaks the same way krilla does.</b> It writes the same ToUnicode entries (the cluster text goes on the first glyph, first use wins) and relies on <code>/ActualText</code>. Readers that ignore <code>/ActualText</code> get the same wrong text from both.</li>
-    <li><b>XeLaTeX copies well without <code>/ActualText</code>.</b> xdvipdfmx gives each glyph its own character (reverse cmap, then reverse GSUB, PUA last).</li>
-    <li><b>The difference that matters is the ToUnicode policy, not font modification.</b> Rewriting only the ToUnicode entries of glyphs krilla already wraps in <code>/ActualText</code> takes Preview from 6 to 86 of 115, with no change in MuPDF, PDFium or poppler (simulated on krilla's own PDFs). On Thai Wikipedia text: 1% → 74% of lines exact in Preview, 98% if SARA AM counts as equal.</li>
-    <li><b>PDF/A-2u and PDF/UA-1 make it worse today.</b> They give every glyph of a cluster the whole cluster text: 0% exact in Preview, Firefox and pypdf, and 5% in MuPDF through a MuPDF bug. The same rewrite fixes both (section 7).</li>
+    <li><b>No one changes the font.</b> I compared every glyph in each PDF with the original font. LibreOffice, XeLaTeX, LuaLaTeX, Chrome and Quartz never use one glyph under two codes. Only my krilla branch does.</li>
+    <li><b>LibreOffice has the same problem as krilla.</b> It writes the same ToUnicode entries (the text of the whole cluster on its first glyph, and the first use on the page wins) and relies on <code>/ActualText</code>. Apps that ignore <code>/ActualText</code> get the same wrong text from both.</li>
+    <li><b>XeLaTeX copies well without <code>/ActualText</code>.</b> It gives each glyph its own character: it looks the glyph up in the font's cmap, then in its substitutions (GSUB), then falls back to private-use codes.</li>
+    <li><b>What matters is how ToUnicode is filled in, not changing the font.</b> I took krilla's own PDFs and rewrote only the ToUnicode entries of glyphs inside <code>/ActualText</code>, one character per glyph. Preview went from 6 to 86 of 115, and MuPDF, PDFium and poppler did not change. On Thai Wikipedia text, Preview went from 1% to 74% of lines exact, or 98% if ◌ํ + า counts as ำ.</li>
+    <li><b>PDF/A-2u and PDF/UA-1 are worse today.</b> In these modes krilla gives every glyph of a cluster the whole cluster text, so Preview, Firefox and pypdf get 0% exact and MuPDF 5% (because of a MuPDF bug). The same ToUnicode change fixes both (section 7).</li>
   </ol>
 
   <h2 id="thread">0. The cases posted on this issue, re-run</h2>
-  <p>Every case from the thread, re-run on 5 December 2026 against current krilla main (<code>b34af92</code>), krilla main with the ToUnicode rewrite, the fork, and Typst 0.15.1. Read with PDFKit (Preview), pdf.js 6.5.438 (Firefox), PDFium (Chrome), poppler (<code>pdftotext</code>) and MuPDF. Built by <code>thread_cases.py</code> in the harness.</p>
+  <p>I re-ran every example posted in the thread with krilla main (<code>b34af92</code>), krilla main with the ToUnicode rewrite, my branch, and Typst 0.15.1, and read them with Preview, Firefox (pdf.js 6.5.438), Chrome (PDFium), poppler (<code>pdftotext</code>) and MuPDF. Script: <code>studies/thread-411/run.py</code>.</p>
   <div class="scroll"><table class="status">
     <thead><tr><th>Posted by</th><th>Case</th><th>Result</th></tr></thead>
     <tbody>
       <tr><td>issue report</td><td><span class="th">ตำ</span> drawn after a standalone <span class="th">า</span> copies as <span class="th">ตำา</span> in Preview and Firefox</td><td class="res"><b>Reproduced</b> on current main in all 5 fonts (Fig. A)</td></tr>
-      <tr><td>LaurenzV</td><td>How do LibreOffice and LaTeX handle it, and do they modify the font?</td><td class="res"><b>Answered</b> in the short answer above and sections 3 to 7. Current main writes the same content, font and ToUnicode streams as the <code>67b44f7</code> build behind them, for all 10 corpus fonts; only the object order differs.</td></tr>
-      <tr><td>megacare-dev</td><td>Typst doubles part of a syllable in <code>pdftotext</code></td><td class="res"><b>Reproduced</b> exactly, with every font and word named. The cause is in Typst (Fig. B and C)</td></tr>
+      <tr><td>LaurenzV</td><td>How do LibreOffice and LaTeX handle it, and do they modify the font?</td><td class="res"><b>Answered</b> in the short answer above and sections 3 to 7.</td></tr>
+      <tr><td>megacare-dev</td><td>Typst doubles part of a syllable in <code>pdftotext</code></td><td class="res"><b>Reproduced</b> with every font and word they named. The cause is in Typst (Fig. B and C)</td></tr>
       <tr><td>khaledhosny</td><td>Type3 glyphs for mappings ToUnicode can't express</td><td class="res"><b class="no">Not tested</b>. Where it would matter: see Limits</td></tr>
     </tbody>
   </table></div>
@@ -249,25 +249,25 @@ ET
 ToUnicode
   1 → <span class="th">ก</span>   2 → <span class="th">ซึ่</span>   3 → none   4 → none</pre>
     </div>
-    <figcaption>Fig. C. The first word of megacare-dev's line in Niramit, from the two PDFs' content streams (text operators only). Typst hands the tone mark ◌่ to krilla in a separate draw call, so it lands in its own text object outside the <code>/ActualText</code> span. krilla then sees it as the first glyph of a cluster and gives it the whole cluster text <span class="th">ซึ่</span> in ToUnicode. A reader that honors the span reads <span class="th">ซึ่</span> from the span and <span class="th">ซึ่</span> again from the mark: <span class="th">กซึ่ซึ่งก</span>. Driving krilla directly keeps the mark inside the span. The rewrite gives the mark its own character, which shrinks the doubling to a doubled tone mark (<span class="th">กซึ่่งก</span>) but cannot move the glyph back into the span, so this part belongs in how Typst passes glyph runs to krilla.</figcaption>
+    <figcaption>Fig. C. The first word of megacare-dev's line in Niramit, from the content stream of each PDF. Typst gives the tone mark ◌่ to krilla separately, so it ends up in its own text object, outside the <code>/ActualText</code> span. krilla then treats it as the start of a new cluster and gives it the whole cluster text <span class="th">ซึ่</span>. An app that reads the span gets <span class="th">ซึ่</span> from the span and <span class="th">ซึ่</span> again from the mark: <span class="th">กซึ่ซึ่งก</span>. When I call krilla directly, the mark stays inside the span. The ToUnicode rewrite only shrinks this to a doubled tone mark (<span class="th">กซึ่่งก</span>), because it can't move the mark back into the span. That part has to be fixed in Typst.</figcaption>
   </figure>
 
   <h2>1. What you see vs. what you copy</h2>
-  <p>Screenshots from the apps themselves. Nine everyday Thai sentences in Sarabun, one of the fonts from the report on the issue. Together they hit the places where Sarabun swaps glyphs in common words: tone marks and upper vowels on ascender consonants (ป, ฝ), a tone mark or thanthakhat above an upper vowel, ญ without its tail before a below vowel, and the MAI THO + NIKHAHIT ligature in น้ำ. The other clusters keep their default glyphs, and many of them break in krilla main too. Each PDF was opened in the app, then Select All and Copy; under each screenshot is the text that landed on the clipboard, line by line. Highlighted clusters differ from the source; hover them for code points. Section 2 takes the same PDF apart glyph by glyph.</p>
+  <p>Screenshots from the real apps. Nine everyday Thai sentences in Sarabun, one of the fonts from the report on the issue. They include the places where Sarabun swaps in a different glyph in common words: tone marks and upper vowels on ป and ฝ, a tone mark above an upper vowel, ญ without its tail, and น้ำ. Many of the other clusters break in krilla main too. In each app: open the PDF, Select All, Copy. Under each screenshot is what was copied. Highlighted clusters are wrong; hover for code points. Section 2 takes the same PDF apart glyph by glyph.</p>
   <p id="dl"></p>
-  <p class="small muted">Open them in Preview or Firefox, Select All, Copy and paste, then compare with the nine lines in Fig. 3. Chrome reads <code>/ActualText</code> and copies both correctly. The rewrite PDF is krilla main's PDF with only its ToUnicode entries rewritten (<code>sim_perglyph.py</code>).</p>
+  <p class="small muted">Try it: open them in Preview or Firefox, Select All, Copy, paste, and compare with the nine lines in Fig. 3. Chrome reads <code>/ActualText</code> and copies both correctly. The second PDF is krilla main's PDF with only the ToUnicode entries rewritten (<code>lib/sim_perglyph.py</code>).</p>
   <div class="real" id="real"></div>
   <figcaption id="realCap"></figcaption>
 
-  <p>Each row is one producer's PDF of the same line in Niramit, one of the fonts from the report on the issue. The image is the page as rendered. The text cells are what each reader extracts. Highlighted clusters differ from the source; hover them for code points.</p>
+  <p>Each row is the same line in Niramit, made by a different tool. The picture is how the page looks. The text cells are what each reader copies. Highlighted clusters are wrong; hover for code points.</p>
   <div id="showcase"></div>
 
   <h2>2. Why: what each glyph maps to</h2>
-  <p>The PDF behind Fig. 1, taken apart: every glyph krilla main drew, and the text the PDF gives it. Each box is one cluster as krilla marked it, either an <code>/ActualText</code> span or a single glyph. Under each glyph is krilla main's ToUnicode entry, then the entry after the rewrite. A red box means the entries do not spell the cluster, so a reader that uses only ToUnicode gets it wrong. Hover a glyph for its name in Sarabun and its code points.</p>
+  <p>The PDF from Fig. 1, glyph by glyph. Each box is one cluster as krilla marked it (an <code>/ActualText</code> span, or a single glyph). Under each glyph: krilla main's ToUnicode entry, then the entry after the rewrite. A red box means the entries don't spell the cluster, so an app that uses only ToUnicode copies it wrong. Hover a glyph for its name and code points.</p>
   <div id="glyphs"></div>
   <figcaption id="glyphCap"></figcaption>
 
-  <p>The same mechanism in one word, <span class="th">ขึ้น</span>, from the content stream and the font's ToUnicode CMap. LibreOffice's PDF has the same entries.</p>
+  <p>The same thing in one word, <span class="th">ขึ้น</span>. LibreOffice's PDF has the same entries.</p>
   <div class="mech">
     <div class="panel">
       <h3>krilla main, LibreOffice 26.8</h3>
@@ -368,33 +368,33 @@ ToUnicode
       </svg>
     </div>
   </div>
-  <figcaption>Fig. 4. Left: ข and น first appear on the page in ขำ and นำ, so their single ToUnicode entries hold that text; the marks get none. Text is right only where <code>/ActualText</code> is read. Right: one character per glyph. The limit is sara am: HarfBuzz draws it as ◌ํ + า, so per-glyph text gives U+0E4D U+0E32, which looks the same as U+0E33 and is NFKC-equal but not NFC-equal (the highlighted <span class="th">กํา</span> cells in Fig. 2).</figcaption>
+  <figcaption>Fig. 4. Left: ข and น first appear on the page in ขำ and นำ, so their ToUnicode entries hold that text, and the marks get nothing. The text is only right in apps that read <code>/ActualText</code>. Right: one character per glyph. What it can't do is ำ: HarfBuzz draws it as ◌ํ + า, so the copied text is U+0E4D U+0E32. It looks the same as U+0E33 but is a different string (the highlighted <span class="th">กํา</span> cells in Fig. 2).</figcaption>
 
   <h2>3. Does anyone modify the font?</h2>
-  <p>Per producer, summed over the 5 Thai fonts. The last column is the font-modification test: every embedded glyph outline is hashed and matched against the original font, so a glyph that appears under two codes is caught whatever the subsetter did.</p>
+  <p>Summed over the 5 Thai fonts. The last column checks for font changes: each glyph outline in the PDF is matched against the original font, so a glyph used under two codes shows up even after subsetting.</p>
   <div class="scroll"><table id="internals"></table></div>
 
   <h2>4. Every producer × every reader</h2>
-  <p>Exact Thai lines out of 115. Columns left of the divider ignore <code>/ActualText</code> and read ToUnicode only; MuPDF, PDFium and poppler honor it.</p>
+  <p>Thai lines copied exactly, out of 115. The readers left of the divider ignore <code>/ActualText</code>. MuPDF, PDFium and poppler read it.</p>
   <div class="ctrl" role="group" aria-label="Scoring">
     <button type="button" data-tier="strict" aria-pressed="true">Exact text</button>
     <button type="button" data-tier="chars" aria-pressed="false">Ignore whitespace, NFKC</button>
   </div>
   <div class="scroll"><table class="heat" id="heat"></table></div>
   <div class="qscale" id="qscale"></div>
-  <figcaption>Fig. 5. "Ignore whitespace, NFKC" removes whitespace and treats ◌ํ + า as equal to ำ, so it separates spacing and sara am from wrong letters. The rewrite rows are simulations: krilla's or Typst's own PDF with only the ToUnicode entries of glyphs drawn inside <code>/ActualText</code> spans rewritten. Fonts, content streams and spans are untouched.</figcaption>
+  <figcaption>Fig. 5. "Ignore whitespace, NFKC" drops spaces and counts ◌ํ + า as ำ, so you can tell spacing and ำ problems apart from wrong letters. The rewrite rows are krilla's or Typst's own PDFs with only the ToUnicode entries of glyphs inside <code>/ActualText</code> rewritten. Fonts, content and spans are not touched.</figcaption>
 
   <h2>5. What the ToUnicode rewrite changes for krilla</h2>
   <div class="legend" id="legend"></div>
   <svg id="dots" role="img" aria-label="Exact Thai lines per reader for krilla main, XeLaTeX, and krilla with the ToUnicode rewrite"></svg>
-  <figcaption>Fig. 6. Exact Thai lines out of 115 per reader. On readers that ignore <code>/ActualText</code> the rewrite lands near XeLaTeX. On readers that honor it, the rewrite keeps krilla's scores, where XeLaTeX without <code>/ActualText</code> falls to 20 in MuPDF. Where two dots coincide only the top one shows; values are in Fig. 5.</figcaption>
+  <figcaption>Fig. 6. Thai lines copied exactly, out of 115, per reader. In readers that ignore <code>/ActualText</code>, the rewrite gets close to XeLaTeX. In readers that use it, the rewrite keeps krilla's scores, while XeLaTeX (no <code>/ActualText</code>) drops to 20 in MuPDF. Where two dots overlap only the top one shows; the numbers are in Fig. 5.</figcaption>
 
   <h2>6. Other scripts</h2>
-  <p>Exact lines. Latin is DIN 91379 sequences plus Monégasque in Libertinus Serif (the case from typst#8767); Devanagari in Noto Serif Devanagari; Khmer in Khmer Sangam MN.</p>
+  <p>Lines copied exactly. Latin is the DIN 91379 sequences plus a Monégasque line in Libertinus Serif (the case from typst#8767). Devanagari is in Noto Serif Devanagari, Khmer in Khmer Sangam MN. I can't read these scripts; they are only compared with the source text.</p>
   <div class="scroll"><table id="other"></table></div>
 
   <h2>7. Systematic cases and real text</h2>
-  <p>The hand corpus above could be accused of picking cases. This section uses sets with a stated source. The cases are consonant class (NC, AC, RC, DC from HarfBuzz's Thai shaper) × above vowel / below vowel / tone mark / SARA AM, plus every input of HarfBuzz's <code>sara-am.tests</code>: <span id="mxCases"></span> cases × 5 fonts. The real text is 120 lines of Thai Wikipedia × 5 fonts. Percentages are lines (or cases) extracted exactly.</p>
+  <p>The 23 lines above are my own pick, so this section uses sets I didn't choose: every consonant class (NC, AC, RC, DC, from HarfBuzz's Thai shaper) with an upper vowel, lower vowel, tone mark or ำ, plus every input in HarfBuzz's <code>sara-am.tests</code>: <span id="mxCases"></span> cases × 5 fonts. The real text is 120 lines of Thai Wikipedia × 5 fonts. Percentages are lines (or cases) copied exactly.</p>
 
   <h3>Real text, Thai</h3>
   <div class="ctrl" role="group" aria-label="Scoring for the real-text table" id="mxRealCtrl">
@@ -403,21 +403,21 @@ ToUnicode
     <button type="button" data-tier="chars" aria-pressed="false">Also ignore whitespace</button>
   </div>
   <div class="scroll"><table class="heat" id="mxReal"></table></div>
-  <figcaption>Fig. 7. Thai Wikipedia, <span id="mxNReal"></span> lines. "SARA AM counted as equal" treats ◌ํ + า as ำ, including the mark order HarfBuzz produces (กํ่า for ก่ำ). The gap between the first two views is what an exact SARA AM would add.</figcaption>
+  <figcaption>Fig. 7. Thai Wikipedia, <span id="mxNReal"></span> lines. "SARA AM counted as equal" counts ◌ํ + า as ำ, also in the mark order HarfBuzz gives (กํ่า for ก่ำ). The gap between the first two views is what a correct ำ would add.</figcaption>
 
   <h3>The first use decides: one case per PDF vs all cases in one PDF</h3>
   <div class="legend" id="freshLegend"></div>
   <svg id="fresh" role="img" aria-label="Exact cases in Preview with one case per PDF versus all cases in one PDF. krilla main drops from 100% to 6%, LibreOffice from 84% to 4%; XeLaTeX and the rewrite do not change."></svg>
-  <figcaption>Fig. 8. PDFKit (Preview); a dot inside a ring means both are the same. In a PDF with one case, every glyph is at its first use, so first-use ToUnicode entries happen to be right; in a document that holds all cases they are not. XeLaTeX and the rewrite map each glyph to its own character and do not depend on order. In MuPDF, which reads <code>/ActualText</code>, krilla main is 100% either way.</figcaption>
+  <figcaption>Fig. 8. Preview. A dot inside a ring means both are the same. In a PDF with one case, every glyph is used for the first time, so "first use wins" happens to give the right text. In a PDF with all cases, it doesn't. XeLaTeX and the rewrite give each glyph its own character, so order doesn't matter. In MuPDF, which reads <code>/ActualText</code>, krilla main is 100% either way.</figcaption>
 
   <h3>PDF standards that require a mapping for every glyph</h3>
   <div class="scroll"><table class="heat" id="mxModes"></table></div>
   <div class="scroll" style="margin-top:18px"><table class="copy ex" id="mxA2u"></table></div>
-  <figcaption>Fig. 9. Thai Wikipedia, exact lines. Under PDF/A-1a, 2a, 2u, 3a, 3u, 4 and PDF/UA-1, krilla gives every glyph in a cluster the full cluster text (<code>text/group.rs</code>), so ToUnicode-only readers repeat it. MuPDF honors <code>/ActualText</code> but trips over the same entries: it matches the glyphs' text against both ends of the span and bounds the flush of the middle with a byte count instead of a character count, so for Thai the matched end comes out twice. That is a MuPDF bug (<code>mupdf-repro/make.py</code> in the harness reproduces it without krilla). The rewrite still gives every used glyph an entry, and veraPDF 1.30 passes all 952 PDF/A-2u files with and without it (a control with one entry removed fails rule 6.2.11.7.2).</figcaption>
+  <figcaption>Fig. 9. Thai Wikipedia, lines copied exactly. In PDF/A-1a, 2a, 2u, 3a, 3u, 4 and PDF/UA-1, krilla gives every glyph of a cluster the whole cluster text (<code>text/group.rs</code>), so apps that use only ToUnicode repeat it. MuPDF reads <code>/ActualText</code> but still doubles the end of the span: it measures part of the text in bytes instead of characters, which is wrong for Thai. That is a MuPDF bug; <code>studies/readers/mupdf_repro.py</code> shows it without krilla. With the rewrite every used glyph still has an entry, and veraPDF 1.30 passes all 952 PDF/A-2u files with and without it (a test file with one entry removed fails rule 6.2.11.7.2).</figcaption>
 
   <h3>Does the rewrite break anything krilla main gets right?</h3>
   <div class="scroll"><table class="reg" id="mxReg"></table></div>
-  <figcaption>Fig. 10. Thai, cases or lines × 5 fonts. Broken: krilla main exact, rewrite not. Fixed: the reverse. In a single-case PDF the cluster text on the first glyph is the right answer, so Preview loses there: mostly SARA AM as ◌ํ + า (11 left if SARA AM counts as equal, mostly Preview inserting a space inside a Kinnari cluster). In the reverse-order document one Kinnari case comes out with tone and vowel swapped, which is canonically equivalent.</figcaption>
+  <figcaption>Fig. 10. Thai, cases or lines × 5 fonts. Broken: krilla main was exact and the rewrite is not. Fixed: the other way round. In a PDF with one case, the cluster text on the first glyph is right, so Preview loses a few there, mostly ำ as ◌ํ + า (11 left if ำ counts as equal, mostly Preview adding a space inside a Kinnari cluster). In the reverse-order PDF, one Kinnari case comes out with the tone mark and vowel swapped, which is the same text in Unicode terms.</figcaption>
 
   <h3>Lao</h3>
   <div class="ctrl" role="group" aria-label="Scoring for the Lao table" id="mxLaoCtrl">
@@ -425,27 +425,27 @@ ToUnicode
     <button type="button" data-tier="chars" aria-pressed="false">Ignore whitespace</button>
   </div>
   <div class="scroll"><table class="heat" id="mxLao"></table></div>
-  <figcaption>Fig. 11. Lao Wikipedia, <span id="mxNLao"></span> lines in Noto Sans Lao and Lao Sangam MN. Most Lao failures, in every producer and reader, are spaces the reader inserts inside words (ຄົ ນ for ຄົນ). Lao Sangam MN draws ◌ໍ + ◌່ as one glyph that GSUB also reaches from ◌່ alone. The rewrite gives it the ligature text when that completes the cluster at the glyph's first use, as krilla can since it knows the cluster; a font-only lookup (◌່) would break 5 lines in MuPDF.</figcaption>
+  <figcaption>Fig. 11. Lao Wikipedia, <span id="mxNLao"></span> lines in Noto Sans Lao and Lao Sangam MN. Most Lao failures, in every tool and reader, are spaces the reader adds inside words (ຄົ ນ for ຄົນ). Lao Sangam MN draws ◌ໍ + ◌່ as one glyph that the font also reaches from ◌່ alone. The rewrite gives it the ligature text when that completes the cluster, which krilla can do because it knows the cluster. A lookup in the font alone (◌່) would break 5 lines in MuPDF. I can't read Lao; these lines are only compared with the source.</figcaption>
 
   <h2>Limits</h2>
   <ul class="notes">
-    <li><b>Reordering scripts stay broken without <code>/ActualText</code>, for every producer.</b> Devanagari is 0/4 in Preview and Firefox everywhere and Khmer reaches at most 2/4. Per-glyph text gives visual order (េក for កេ). In Preview, krilla main gets 1 Khmer line right and the rewrite gets 0. Only <code>/ActualText</code> fixes that, as today.</li>
-    <li><b>Pure reverse mapping has two known misses:</b> sara am as ◌ํ + า, and an i that ccmp turned dotless comes out as ı in the DIN lines. xdvipdfmx has both. Inside krilla the cluster text is known, so it could pick the source character instead of reversing the font. An exact sara am in ToUnicode needs a duplicate CID, which is the font-modification step and can stay a separate decision.</li>
-    <li><b>Typst adds a doubling in poppler.</b> The third-party report on the issue reproduces exactly with Niramit. The rewrite reduces it but does not remove it, which points at how Typst hands glyph runs to krilla. That is a separate issue.</li>
-    <li><b>My fork is not the thing to merge.</b> Its alias CIDs plus U+2060 score below the simpler rewrite, U+2060 ends up inside copied words, and it misses PUA tone-mark variants (ไม่ → ไม in TH Sarabun New and Kinnari).</li>
-    <li><b>Ligature glyphs need the cluster text.</b> When GSUB reaches a glyph both by a single substitution and by a ligature (Lao Sangam MN's ◌ໍ + ◌່), a font-only reverse lookup picks one. The simulation takes the ligature text when it completes the cluster at the glyph's first use. It never picks a single-substitution alternative: Kinnari's SARA AA glyph is also reached from SARA AM, and picking ◌ำ for it would change every later ◌า.</li>
-    <li>Acrobat was not measured; its automation bridge did not respond on this machine. PDFKit text is <code>PDFPage.string</code>, pdf.js text is <code>getTextContent()</code> joined on <code>hasEOL</code>.</li>
+    <li><b>Scripts that reorder letters stay broken without <code>/ActualText</code>, whatever the tool.</b> Devanagari is 0/4 in Preview and Firefox everywhere; Khmer is at most 2/4. One character per glyph gives the letters in the order they are drawn (េក for កេ). Only <code>/ActualText</code> handles that.</li>
+    <li><b>Looking up each glyph in the font misses two things:</b> ำ comes out as ◌ํ + า, and a dotless i comes out as ı in the DIN lines. XeLaTeX has both problems. krilla knows the cluster text, so it could use the typed character instead. An exact ำ in ToUnicode needs one glyph under two codes, which is a font change and can be decided separately.</li>
+    <li><b>Typst adds its own doubling</b> (Fig. C). The ToUnicode rewrite makes it smaller but can't remove it. That is typst#4225.</li>
+    <li><b>My branch is not the thing to merge as it is.</b> Preview gets 62 of 115 with it, against 86 with the simpler ToUnicode rewrite. It also puts U+2060 into copied words, and ไม่ comes out as ไม in TH Sarabun New and Kinnari.</li>
+    <li><b>Some glyphs need the cluster text.</b> When a font reaches the same glyph from one character and from a ligature (Lao Sangam MN's ◌ໍ + ◌່), a lookup in the font picks one of them. The simulation uses the ligature text when that completes the cluster. It never picks an alternate from a single substitution: in Kinnari the glyph for า is also reached from ำ, and choosing ำ would break every later า.</li>
+    <li>Acrobat is not in the tables: the scripts couldn't drive it. I checked it by hand only. Preview's text is <code>PDFPage.string</code>; Firefox's is pdf.js <code>getTextContent()</code>.</li>
   </ul>
 
   <h2>Method</h2>
   <ul class="notes">
-    <li><b>Text:</b> 23 Thai lines (sara am, tone marks over upper vowels, ascender consonants, descender removal, thanthakhat stacks, pangrams, and the exact cases from the report on the issue), 6 Latin, 4 Devanagari, 4 Khmer.</li>
+    <li><b>Text:</b> 23 Thai lines (ำ, tone marks over upper vowels, tall consonants, ญ and ฐ without their tails, stacked marks, pangrams, and the exact cases from the report on the issue), 6 Latin, 4 Devanagari, 4 Khmer.</li>
     <li><b>Thai fonts:</b> Noto Sans Thai, TH Sarabun New (glyf), Kinnari (CFF), Niramit and Sarabun (from the report on the issue).</li>
     <li><b>Layout:</b> 900 × 1000 pt page, 40 pt margin, 16 pt text, one corpus line per output line in every producer. Line images are rendered with MuPDF at 216 dpi.</li>
-    <li><b>Scoring:</b> a corpus line passes if some extracted line equals it after collapsing whitespace runs. Unmatched lines are paired with the closest extracted line for display only.</li>
-    <li><b>Section 7:</b> case sets from HarfBuzz <code>hb-ot-shaper-thai.cc</code> and <code>sara-am.tests</code> at 9644ff2a, WTT 2.0 validity per libthai <code>th_isaccept</code>, Wikipedia revision ids in the harness. "Mixed" documents put a native-digit marker before each case so readers that join short lines are not counted as mapping failures. Built by <code>cases.py</code> and <code>matrix.py</code>; all tables in MATRIX.md.</li>
-    <li><b>pdf.js version:</b> the scores use pdfjs-dist 6.5.438 (the version in <code>package.json</code>, recorded in each run). The earlier runs used 4.10.38, which has the regular-expression bug described under Fig. 1; moving to 6.5.438 turned no line from pass to fail, and the conclusions above stay the same. The app screenshots were taken with the 4.10.38 viewer.</li>
-    <li><b>Source reading:</b> SOURCES.md in the harness pins the LibreOffice, texlive, luaotfload, Skia, cairo and HarfBuzz revisions behind each claim above.</li>
+    <li><b>Scoring:</b> a line passes if some copied line is the same after collapsing spaces. Lines that fail are shown next to the closest copied line, only for display.</li>
+    <li><b>Section 7:</b> cases from HarfBuzz <code>hb-ot-shaper-thai.cc</code> and <code>sara-am.tests</code> at 9644ff2a, Thai spelling validity from libthai <code>th_isaccept</code>, Wikipedia revision ids in the repo. In the documents with all cases, each case starts with a Thai digit so readers that join short lines aren't counted as mapping errors. Scripts: <code>corpus/cases.py</code>, <code>matrix.py</code>. All tables: MATRIX.md.</li>
+    <li><b>pdf.js version:</b> the scores use pdf.js 6.5.438 (pinned in <code>package.json</code> and recorded in each run). Earlier runs used 4.10.38; switching moved no line from pass to fail. The screenshots were taken with the 4.10.38 viewer.</li>
+    <li><b>Source code:</b> SOURCES.md lists the LibreOffice, TeX Live, luaotfload, Skia, cairo and HarfBuzz versions whose code was read for the claims above.</li>
   </ul>
   <pre class="versions" id="versions"></pre>
 </main>
@@ -497,7 +497,7 @@ ToUnicode
         alt: `${row.label} showing ${rs.pdfs[ci]}'s PDF with all text selected` }), clip));
     });
   });
-  document.getElementById("realCap").textContent = "Fig. 1. Preview and the pdf.js viewer read only ToUnicode, and in krilla main's PDF every one of the nine lines comes out wrong. In Preview many errors are other Thai words: ป่า (forest) → ป้า (aunt), เสื่อ (mat) → เสือ (tiger), ไม่ (not) → ไม้ (wood), แม่ (mother) → แม้ (even if), น้ำ (water) → นา (rice field). pdf.js copies a glyph that has no ToUnicode entry as the character whose code is the glyph's CID: control characters such as ⟨U+0002⟩, punctuation such as \" $ % / and even digits. The stray spaces and the 12 lines for 9 come from pdf.js 4.10.38 itself: its test for a zero-width mark, /^(\\s)|(\\p{Mn})|(\\p{Cf})$/u, is unanchored in the middle, so an entry such as ช่ counts as a mark and loses its width. pdf.js anchored it in October 2026 (issue 21890). With only that change, the text pdf.js 4.10.38 extracts from this PDF is byte-identical to what pdf.js 6.5.438 extracts: nine lines, no stray spaces, the same control characters, still 0 of 9 right. Chrome reads /ActualText and copies both PDFs exactly. With the rewrite, what remains is SARA AM, which comes out as ◌ํ + า in both apps (line 4), and a space Preview inserts in ฝั่ง (line 8). Captured by screenshots/capture.sh on " + rs.versions.join(", ") + "; pdf.js is the viewer Firefox has built in, run here in Chrome for Testing.";
+  document.getElementById("realCap").textContent = "Fig. 1. Preview and Firefox read only ToUnicode, and in krilla main's PDF all nine lines come out wrong. In Preview many errors are other real words: ป่า (forest) → ป้า (aunt), เสื่อ (mat) → เสือ (tiger), ไม่ (not) → ไม้ (wood), แม่ (mother) → แม้ (even if), น้ำ (water) → นา (rice field). For a glyph with no ToUnicode entry, pdf.js copies whatever character has the glyph's number, so control characters, punctuation and digits show up. The extra spaces and the 12 lines for 9 are a pdf.js 4.10.38 bug, fixed in October 2026 (issue 21890); pdf.js 6.5.438 gives nine lines and still 0 of 9 right. Chrome reads /ActualText and copies both PDFs exactly. With the rewrite, what's left is ำ coming out as ◌ํ + า in both apps (line 4), and a space Preview adds in ฝั่ง (line 8). Captured by screenshots/capture.sh on " + rs.versions.join(", ") + "; pdf.js is the viewer Firefox has built in, run here in Chrome for Testing.";
 
 /* Fig 3 */
   {  // own block: Fig 6 below also declares NS and draw
@@ -555,7 +555,7 @@ ToUnicode
     gh.append(el("div", { class: "gl" }, el("div", { class: "src" }, el("b", {}, String(li + 1)), line.text),
       el("div", { class: "gloss" }, line.gloss), strip, copy));
   });
-  document.getElementById("glyphCap").textContent = "Fig. 3. Read from the content stream and ToUnicode CMap of krilla main's PDF in Fig. 1 by report/glyphs.py; the cluster texts of every line join back to the source line. The tag under a cluster is its consonant class + marks, in the classes of HarfBuzz's Thai shaper; the nine lines cover " + gv.tags.join(", ") + ". DC+BV (ฎุ, ฏุ) is missing: it occurs in a handful of dictionary words such as กุฎุมพี and ตรีกฏุก (7 of the 38,818 words in PyThaiNLP 5.4.0's ORST word list), not in everyday text; the systematic cases in section 7 cover it. HarfBuzz itself uses these classes only for fonts without Thai GSUB lookups. Sarabun has its own and swaps in a variant glyph in " + gv.varTags.join(", ") + ": names ending in .narrow are shifted left past an ascender, .small sits above an upper vowel, .less has no descender, and uni0E4D0E49 is a ligature of NIKHAHIT and MAI THO. The other multi-glyph clusters keep the default glyphs, and " + gv.plainBad + " of those " + gv.plain + " are red as well: the problem is not limited to context-dependent glyphs. krilla gives a glyph the cluster text the first time the glyph starts a cluster, so ป keeps ป้ from ป้า in line 1 and passes it on to ป่า, ปี and ปู. Preview's copy of krilla main follows one rule on all nine lines: it joins the entries, but keeps the extra characters of a multi-character entry only when the next glyph on the line has no entry. That is why ไป copies correctly although its box is red, and why ปี copies as ป้. The rule is fitted to these lines, not taken from PDFKit: on the rewrite it misses น้ำ, where Preview keeps both marks of the ligature's entry.";
+  document.getElementById("glyphCap").textContent = "Fig. 3. Read from the content stream and ToUnicode CMap of krilla main's PDF in Fig. 1 by page/glyphs.py; the cluster texts of every line join back to the source line. The tag under a cluster is its consonant class + marks, in the classes of HarfBuzz's Thai shaper; the nine lines cover " + gv.tags.join(", ") + ". DC+BV (ฎุ, ฏุ) is missing: it occurs in a handful of dictionary words such as กุฎุมพี and ตรีกฏุก (7 of the 38,818 words in PyThaiNLP 5.4.0's ORST word list), not in everyday text; the systematic cases in section 7 cover it. HarfBuzz itself uses these classes only for fonts without Thai GSUB lookups. Sarabun has its own and swaps in a variant glyph in " + gv.varTags.join(", ") + ": names ending in .narrow are shifted left past an ascender, .small sits above an upper vowel, .less has no descender, and uni0E4D0E49 is a ligature of NIKHAHIT and MAI THO. The other multi-glyph clusters keep the default glyphs, and " + gv.plainBad + " of those " + gv.plain + " are red as well: the problem is not limited to context-dependent glyphs. krilla gives a glyph the cluster text the first time the glyph starts a cluster, so ป keeps ป้ from ป้า in line 1 and passes it on to ป่า, ปี and ปู. Preview's copy of krilla main follows one rule on all nine lines: it joins the entries, but keeps the extra characters of a multi-character entry only when the next glyph on the line has no entry. That is why ไป copies correctly although its box is red, and why ปี copies as ป้. The rule is fitted to these lines, not taken from PDFKit: on the rewrite it misses น้ำ, where Preview keeps both marks of the ligature's entry.";
   }
 
   /* Fig 2 */

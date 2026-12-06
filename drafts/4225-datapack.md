@@ -42,7 +42,7 @@ Typst's CONTRIBUTING.md asks for contributions and descriptions in the contribut
 
 ## 3. Proof (krilla#411 megacare-dev's line, Sarabun, Typst main 695ff9bbe)
 
-Content stream of `กซึ่งก`, from `evidence/typst-4225/cases/411-megacare-sarabun-main.pdf`:
+Content stream of `กซึ่งก`, from `studies/typst-4225/runs/<id>/cases/411-megacare-sarabun-main.pdf`:
 
 ```
 main                                   with the cluster kept in one item
@@ -111,5 +111,5 @@ Evidence that the constraints in section 5 can be met. Describe the result, not 
 
 ## 8. Links
 
-- Harness: https://github.com/phoneee/pdf-thai-copy-eval. Link `evidence/VERIFICATION.md` (every check) and `evidence/typst-4225/` (`reporter_cases.py`, the `.typ` cases and `results.json`) so readers can see how it was tested and rerun it.
+- Harness: https://github.com/phoneee/pdf-thai-copy-eval. Link `VERIFICATION.md` (every check) and `studies/typst-4225/` (`run.py`, the `.typ` cases and `results.json`) so readers can see how it was tested and rerun it.
 - @mentions: none needed. LaurenzV follows the issue. Mentioning EdgeGreg or jeanm would notify them.

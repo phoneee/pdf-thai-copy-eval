@@ -7,11 +7,11 @@ I re-ran every case posted in this thread against current krilla main (`b34af92`
 | @megacare-dev | Typst doubles part of a syllable in `pdftotext` | **Reproduced** exactly. The cause is in Typst (typst/typst#4225), not krilla's ToUnicode |
 | @khaledhosny | Type3 glyphs for mappings ToUnicode can't express | **Not tested** |
 
-Harness, scripts and results: https://github.com/phoneee/pdf-thai-copy-eval (illustrated report with screenshots and the test PDFs: https://phoneee.github.io/pdf-thai-copy-eval/report/; section 0 covers this thread). The key results are also here.
+Harness, scripts and results: https://github.com/phoneee/pdf-thai-copy-eval (illustrated report with screenshots and the test PDFs: https://phoneee.github.io/pdf-thai-copy-eval/studies/producers/page/; section 0 covers this thread). The key results are also here.
 
 ### 1. The issue's own example, on current main
 
-<!-- drag report/github/thread-issue.png here -->
+<!-- drag studies/producers/page/github/thread-issue.png here -->
 
 Line 2 (ต + ำ, after สา on line 1), copied:
 
@@ -49,7 +49,7 @@ In everyday sentences (9 lines in Sarabun, copied in the real apps), the rewrite
 
 A note on Firefox: pdf.js merged `/ActualText` support into master on 5 Dec (mozilla/pdf.js#22686, closing #12237). All Firefox numbers here are from the latest release, 6.5.438, which reads only ToUnicode. Once that ships, Firefox should behave like Chrome for spanned text, and the ToUnicode policy matters mainly for Preview, pypdf/pdfminer and older Firefox versions.
 
-<!-- optional: drag report/github/demo-apps.png here -->
+<!-- optional: drag studies/producers/page/github/demo-apps.png here -->
 
 ### 3. @megacare-dev's doubling: it's Typst
 
@@ -65,7 +65,7 @@ Everything you reported reproduces, including Noto Sans Thai being worse. IBM Pl
 
 The cause is visible in the content stream:
 
-<!-- drag report/github/thread-typst-ops.png here -->
+<!-- drag studies/producers/page/github/thread-typst-ops.png here -->
 
 ```
 Typst 0.15.1                           krilla main

@@ -22,7 +22,7 @@ The OP (vk-github18) wrote: "maps the glyphs of the accents to the sequence of b
 1. **Accent glyph → base + accent (the doubling).** Typst's part, the same cause as #4225. GPOS raises the accent, so it goes into its own `TextItem`, outside the cluster's `/ActualText` span, and krilla gives it the whole cluster text. jeanm's `Niculi̍n` → `Niculi̍i̍n` is the same thing.
 2. **Base letter → base + accent.** krilla's part: the first glyph of a cluster carries the whole cluster text, with no entry for the other glyphs. That is krilla#411. Nothing in Typst changes it.
 
-## 2. Measured (Typst main 695ff9bbe, default font, `evidence/typst-4225/cases/8767-*`)
+## 2. Measured (Typst main 695ff9bbe, default font, `studies/typst-4225/runs/<id>/cases/8767-*`)
 
 Exact lines, main → with the cluster kept in one text item (Typst part only):
 
@@ -44,6 +44,6 @@ Exact lines, main → with the cluster kept in one text item (Typst part only):
 ## 4. Links
 
 - Your #4225 comment (once posted)
-- Harness cases: https://github.com/phoneee/pdf-thai-copy-eval/tree/main/evidence/typst-4225/cases (`8767-*`)
+- Harness cases: https://github.com/phoneee/pdf-thai-copy-eval/tree/main/studies/typst-4225 (latest run, `cases/8767-*`)
 - krilla#411
 - @mentions: none needed. Quoting the OP's sentence notifies nobody. A bare `@Sovichea` or `@jeanm` would notify them.

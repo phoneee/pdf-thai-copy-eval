@@ -1,71 +1,65 @@
 # pdf-thai-copy-eval
 
-Measures whether the text you copy out of a PDF matches the text that was typeset, for Thai and
-other complex scripts, across PDF producers (krilla, Typst, LibreOffice, LaTeX, Chrome, Quartz)
-and PDF readers (Preview, Firefox, Chrome, poppler, MuPDF, pypdf, pdfminer, Ghostscript).
+I write Thai documents with Typst. When I copy text out of the PDF, some words come out wrong:
+`ซึ่ง` becomes `ซึ่ซึ่ง`. This repo is how I tested where that comes from.
 
-## Start here
+## What I found
 
-| Question | Study | Read |
-|---|---|---|
-| Why does copied Thai text come out doubled in PDFs made with Typst? ([typst#4225](https://github.com/typst/typst/issues/4225)) | [`studies/typst-4225`](studies/typst-4225/) | its README, then section A of [VERIFICATION.md](VERIFICATION.md) |
-| How do krilla, LibreOffice, LaTeX, Chrome and Quartz compare? ([krilla#411](https://github.com/LaurenzV/krilla/issues/411)) | [`studies/producers`](studies/producers/) | the [illustrated page](https://phoneee.github.io/pdf-thai-copy-eval/studies/producers/page/), RESULTS.md, MATRIX.md |
-| Do the cases posted in krilla#411 reproduce? | [`studies/thread-411`](studies/thread-411/) | `runs/<latest>/results.json` |
-| Should krilla keep `/ActualText` around clusters it maps glyph by glyph? | [`studies/krilla-span`](studies/krilla-span/) | `runs/<latest>/results.json` |
-| Reader bugs (MuPDF, pdf.js) | [`studies/readers`](studies/readers/) | RESULTS.md |
-| What was checked before anything was posted upstream? | | [VERIFICATION.md](VERIFICATION.md) |
+- The problem is shared between Typst and krilla, the library Typst uses to write the PDF.
+- **Typst:** when a mark sits on top of another mark (like ่ on top of ึ), the font moves it up.
+  Typst then starts a new text item for that mark. krilla gets the mark on its own, outside its
+  word, and writes the text of the whole cluster again for it. So the text is doubled.
+- **krilla:** it gives the text of a whole cluster once (`/ActualText`), but the single glyphs
+  inside do not get their own correct text (ToUnicode). Apps that only look at ToUnicode copy
+  wrong characters.
+- **PDF apps read text in different ways.** Chrome uses `/ActualText`. Preview and Firefox use
+  only ToUnicode. So the same PDF copies differently in each app.
 
-## How this was tested, and its scope
+## How I tested
 
-- The analysis, scripts and runs were done with the help of Claude Opus 5.5. Every number in this
-  repository comes from a run of the scripts here; each run is committed with its `run.json`.
-- The scope follows the problems I suspected. I checked the Thai results myself as a native reader.
-- Cases in other scripts (Lao, Devanagari, Bengali, Khmer, Myanmar, Arabic, Persian, Urdu, Latin
-  with combining marks) are compared by script against their source text. I cannot judge them as
-  a reader; review from people who read those scripts is welcome (open an issue).
+- Make a PDF with Typst (and with other tools for comparison), then copy the text back out:
+  with poppler (`pdftotext`) and by hand.
+- Compare the copied text with the text I typed, line by line.
+- My main test word is `กซึ่งก`. `ซึ่ง` ("which") is a very common Thai word. I put `ก` on both
+  sides because `ก` has no marks. If only `ซึ่` is doubled and the `ก`s are fine, the problem is
+  in the stacked cluster, not in the whole line.
 
-## Layout
+## What I checked myself, and what I didn't
 
-```
-lib/        readers (extract.py), producers (produce.py), scoring, ToUnicode simulation,
-            paths.py, builds.py (pinned krilla/Typst builds), runinfo.py (run tagging)
-tools/      pdf.js and PDFKit extractors, the Quartz producer, krilla's copy_eval example,
-            the Typst patch
-corpus/     input text: Thai, Lao, Latin (DIN 91379), Devanagari, Khmer, Bengali, Myanmar,
-            Wikipedia lines, generated case sets
-fonts/      OFL fonts used by the studies (others are read from where they are installed)
-studies/    one folder per question, each with run.py (or run.sh) and runs/
-builds.json the krilla and Typst commits (and patch) the studies build and use
-```
+- I used Claude Opus 5.5 to investigate and to write the scripts.
+- I checked the Thai results myself. Thai is my language.
+- The other scripts (Lao, Khmer, Devanagari, Bengali, Myanmar, Arabic, Urdu, Latin with marks)
+  are checked only by script, against their source text. I can't read them. If you can, please
+  open an issue.
+- Which app reads which part of the PDF was found by testing each app with the scripts. I did
+  not read the apps' source code myself.
 
-## Runs and versions
+## Where to look
 
-Every study run writes a new folder `studies/<study>/runs/<id>/`, where `<id>` is the UTC
-date-time plus the harness commit (`-dirty` if the tree had uncommitted changes). Its `run.json`
-records:
+| Question | Folder |
+|---|---|
+| Why is Typst text doubled? ([typst#4225](https://github.com/typst/typst/issues/4225)) | [`studies/typst-4225`](studies/typst-4225/) |
+| How do krilla, LibreOffice, LaTeX, Chrome and Quartz compare? ([krilla#411](https://github.com/LaurenzV/krilla/issues/411)) | [`studies/producers`](studies/producers/), and the [page with pictures](https://phoneee.github.io/pdf-thai-copy-eval/studies/producers/page/) |
+| Do the examples posted in krilla#411 still fail? | [`studies/thread-411`](studies/thread-411/) |
+| Should krilla keep `/ActualText` on clusters it maps glyph by glyph? | [`studies/krilla-span`](studies/krilla-span/) |
+| Bugs in the readers themselves (MuPDF) | [`studies/readers`](studies/readers/) |
+| Everything I checked before posting upstream | [VERIFICATION.md](VERIFICATION.md) |
 
-- the harness commit;
-- the version of every reader (pdf.js, PDFium, poppler, MuPDF, pypdf, pdfminer, Ghostscript, and
-  the macOS version for PDFKit);
-- the installed producer tools (typst, LibreOffice, Chrome, TeX, veraPDF);
-- for each krilla/Typst build: repository, commit, patch and their hashes (from `builds.json`).
+## Run it yourself (macOS)
 
-Generated reports (RESULTS.md, MATRIX.md, the page) name the run they come from. `make runs`
-lists all runs.
-
-## Reproduce (macOS)
-
-Requirements: uv, node, Rust, Xcode command line tools (swiftc), poppler, Ghostscript, and for the
-producers study also LibreOffice, Google Chrome, TeX Live (xelatex, lualatex), typst and veraPDF.
+You need uv, node, Rust and Xcode command line tools. The producers study also needs
+LibreOffice, Chrome, TeX Live, typst and veraPDF.
 
 ```sh
-make setup        # .venv from requirements.txt, node_modules from package-lock.json
-make test         # self-checks
-make builds       # krilla and Typst from builds.json, into ~/.cache/pdf-thai-copy-eval
+make setup        # Python and node packages, pinned versions
+make test         # small self-checks
+make builds       # build the krilla and Typst versions listed in builds.json
 make typst-4225   # or: producers, page, thread-411, krilla-span, readers
 ```
 
-Fonts that may not be redistributed (TH Sarabun New, Kinnari, the installed Noto Sans/Serif Thai,
-Libertinus Serif, Noto Serif Devanagari, Apple system fonts) are read from `$USER_FONTS` (default
-`~/Library/Fonts`) and `/System/Library/Fonts`. App screenshots for the page:
-`studies/producers/screenshots/capture.sh` (needs Accessibility and Screen Recording permission).
+Each run goes into its own folder, `studies/<study>/runs/<date>-<commit>/`. The `run.json` in it
+says which version of everything was used: this repo's commit, each reader, and the exact krilla
+and Typst commits. `make runs` lists all runs.
+
+Some fonts can't be shared, so they are read from `~/Library/Fonts` (set `USER_FONTS` to change
+it). The fonts in `fonts/` are all open licensed.

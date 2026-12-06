@@ -1,32 +1,34 @@
-# typst#4225: doubled text when copying from Typst PDFs
+# typst#4225: copied text comes out doubled
 
-The cases reported on typst#4225, #7610, #8767 and krilla#411, each compiled with two Typst builds
-and read with eight text readers.
+I took the examples people posted in typst#4225, #7610, #8767 and krilla#411, made a PDF from
+each one with two Typst builds, and copied the text back out with eight readers.
 
-- **main**: Typst main (`typst-main` in `builds.json`)
-- **patch**: the same commit with each cluster kept in one text item (`typst-main-patch`,
-  `tools/typst/keep-clusters-in-one-text-item.patch`)
-- **+rewrite** (Thai only): the PDF with only its ToUnicode entries rewritten one character per
-  glyph, the krilla#411 part (`lib/sim_perglyph.py`)
+- **main**: Typst as it is (`typst-main` in `builds.json`)
+- **patch**: the same Typst, changed so a cluster is not split into several text items
+  (`tools/typst/keep-clusters-in-one-text-item.patch`). I made this only to test the cause. It is
+  not a pull request.
+- **+rewrite** (Thai only): the PDF with each glyph given its own text in ToUnicode. This is the
+  krilla side of the problem (`lib/sim_perglyph.py`).
 
-Run: `make typst-4225`. Fonts come from `fonts/` only, so the run does not depend on what is
-installed.
+Run it with `make typst-4225`. It uses only the fonts in `fonts/`, so it doesn't depend on what
+is installed on your computer.
 
-## A run's files (`runs/<id>/`)
+## Try it without building anything
 
-- `run.json`: harness commit, reader versions, and the commit and patch of both Typst builds
-- `cases/<case>.typ`: the source of each case, as reported
-- `cases/<case>-<build>.pdf`: the PDF from each build
-- `results.json`: per case and build, for each reader: lines that match the source exactly, the
-  extracted lines, and the character error rate
-
-## Quick look (no build needed)
+Open the latest folder in `runs/`, go to `cases/`, and run:
 
 ```sh
-cd runs/<id>/cases
-pdftotext 411-megacare-sarabun-main.pdf -    # กซึ่ซึ่งก …  (doubled)
-pdftotext 411-megacare-sarabun-patch.pdf -   # กซึ่งก …    (exact)
+pdftotext 411-megacare-sarabun-main.pdf -    # กซึ่ซึ่งก ...  doubled
+pdftotext 411-megacare-sarabun-patch.pdf -   # กซึ่งก ...    correct
 ```
 
-The summary of these results, with the limits, is in section A of [`../../VERIFICATION.md`](../../VERIFICATION.md).
-`legacy/` holds the first run, made before runs were tagged (pdf.js 4.10.38).
+## What's in a run folder
+
+- `run.json`: which versions were used (this repo, the readers, both Typst builds)
+- `cases/*.typ`: each example as it was posted
+- `cases/*-main.pdf`, `cases/*-patch.pdf`: the PDF from each build
+- `results.json`: for each example, build and reader: how many lines came out exactly right,
+  the text that came out, and how far off it was (character error rate)
+
+The short version of these results is in section A of [`../../VERIFICATION.md`](../../VERIFICATION.md).
+`legacy/` is the first run, from before runs were tagged.

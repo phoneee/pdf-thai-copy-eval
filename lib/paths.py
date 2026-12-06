@@ -7,7 +7,7 @@ LIB = ROOT / "lib"
 TOOLS = ROOT / "tools"
 CORPUS = ROOT / "corpus"
 FONT_DIR = ROOT / "fonts"  # redistributable (OFL) fonts, committed
-STUDIES = ROOT / "studies"
+STUDIES = ROOT  # each study is a top-level folder
 
 # Fonts that may not be redistributed are read from where they are installed.
 USER_FONTS = Path(os.environ.get("USER_FONTS", Path.home() / "Library/Fonts"))

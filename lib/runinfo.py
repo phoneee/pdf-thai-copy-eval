@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
 """Tag every run with the versions it used.
 
-A run lives in studies/<study>/runs/<id>/, where <id> is <UTC date-time>-<harness commit>.
-new_run() creates the folder and writes run.json there: the harness commit (and whether the tree
+A study keeps only its latest run, in <study>/results/. Its id is <UTC date-time>-<harness commit>.
+new_run() empties that folder and writes run.json there: the harness commit (and whether the tree
 had uncommitted changes), the platform, the version of every reader and producer tool, and, for
 each krilla/Typst build the run uses, the commit and patch it was built from (lib/builds.py).
 
-  python lib/runinfo.py <study> [build ...]   create a run folder and print its path
+  python lib/runinfo.py <study> [build ...]   start a new run and print its folder
+
+Older runs are in git history.
 """
 import importlib.metadata as md
 import json
 import os
 import platform
+import shutil
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -69,12 +72,13 @@ def tools():
 
 
 def new_run(study, build_names=(), note=""):
-    """Create studies/<study>/runs/<id>/ with run.json, building what it needs; return the path."""
+    """Empty <study>/results/ and write run.json there, building what it needs; return the path."""
     h = harness()
     now = datetime.now(timezone.utc)
     run_id = f"{now:%Y%m%d-%H%M}-{h['commit']}" + ("-dirty" if h["dirty"] else "")
-    d = STUDIES / study / "runs" / run_id
-    d.mkdir(parents=True, exist_ok=True)
+    d = STUDIES / study / "results"
+    shutil.rmtree(d, ignore_errors=True)
+    d.mkdir(parents=True)
     info = {
         "study": study,
         "id": run_id,
@@ -88,6 +92,11 @@ def new_run(study, build_names=(), note=""):
     }
     (d / "run.json").write_text(json.dumps(info, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return d
+
+
+def run_id(run_dir):
+    """The id recorded in a run's run.json: <UTC date-time>-<harness commit>."""
+    return json.loads((run_dir / "run.json").read_text(encoding="utf-8"))["id"]
 
 
 def describe(run_dir):
@@ -105,13 +114,13 @@ def describe(run_dir):
 
 
 def current(study):
-    """The run a script should write into or read from: $EVAL_RUN if set, else the newest run."""
+    """The run a script should write into or read from: $EVAL_RUN if set, else <study>/results/."""
     if os.environ.get("EVAL_RUN"):
         return Path(os.environ["EVAL_RUN"])
-    runs = sorted(p for p in (STUDIES / study / "runs").glob("2*") if (p / "run.json").exists())
-    if not runs:
+    d = STUDIES / study / "results"
+    if not (d / "run.json").exists():
         sys.exit(f"no run for {study}: run `make {study}` first")
-    return runs[-1]
+    return d
 
 
 if __name__ == "__main__":

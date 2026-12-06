@@ -1,7 +1,7 @@
 # Verification before any upstream post (2026-12-05)
 
 Nothing here has been posted. Every number below comes from a run on 2026-12-05, before runs were tagged; the
-tagged reruns of 2026-12-06 (`studies/*/runs/`) give the same exact-line counts, except pdf.js, which those used at
+tagged reruns of 2026-12-06 (`*/results/`) give the same exact-line counts, except pdf.js, which those used at
 4.10.38 for sections A and B and now 6.5.438.
 
 ## A. Typst patch: keep each cluster in one text item
@@ -52,7 +52,7 @@ An earlier version keyed items on the cluster's first glyph (fix2). In right-to-
 
 NotoSansThai book (484 pages, debug build): 1.72 s main vs 1.70 s patch. The PDF goes from 3,128,666 to 2,838,734 bytes (−9%), because there are fewer text objects.
 
-### Reported cases (`studies/typst-4225/run.py`, `runs/<id>/results.json`)
+### Reported cases (`typst-4225/run.py`, `results/results.json`)
 
 Line-exact counts per reader (Preview, pdf.js, PDFium, poppler, poppler -raw, MuPDF, pypdf, pdfminer), plus the character error rate.
 
@@ -100,7 +100,7 @@ Known limits, to state in any PR:
 - Devanagari (Noto Serif), poppler: 2→5/6.
 - Khmer and Myanmar (system fonts): unchanged.
 
-## B. krilla branch: keep the /ActualText span (`studies/krilla-span/run.py`; the exploratory variants below are in `legacy-results.json`)
+## B. krilla branch: keep the /ActualText span (`krilla-span/run.py`; the exploratory variants below are in `legacy-results.json`)
 
 Producers:
 - krilla main `b34af92`
@@ -127,9 +127,9 @@ Thai corpus (23 lines) and demo sentences (9). Results are Preview / pdf.js / PD
 - On the branch directly, the poppler lines it loses (Sarabun 21→17, Niramit 20→11) are not reordered marks. They are U+2060, the joiner the branch writes for the first component of an aliased SARA AM cluster (`ต⁠ำ`). Without the span, readers that honor spans fall back to that ToUnicode.
 - `branch+span-noalias` equals the branch. So dropping the span on ordinary distributed base + mark clusters had no measurable effect in these readers.
 - This data therefore does **not** support a claim against krilla#501's direction (2) (no span when each glyph has its own ToUnicode). No comment on #501 should be based on it.
-- Issue case ตำ (`studies/thread-411`, case `issue`) with branch-final: PDFium, poppler and MuPDF read ตำ exactly in all 4 glyf fonts (the branch put U+2060 in all four readers). Preview still gets ต + U+2060 + ำ, and pdf.js gets ตำ. Kinnari (CFF) is unchanged from main.
+- Issue case ตำ (`thread-411`, case `issue`) with branch-final: PDFium, poppler and MuPDF read ตำ exactly in all 4 glyf fonts (the branch put U+2060 in all four readers). Preview still gets ต + U+2060 + ำ, and pdf.js gets ตำ. Kinnari (CFF) is unchanged from main.
 
-## C. Readers (`studies/readers/RESULTS.md`)
+## C. Readers (`readers/RESULTS.md`)
 
 - **MuPDF**: the strlen bug is still on master `89d33741` and PyMuPDF 1.28.6 (`กขค` → `กขคค`). It is already reported:
   - Bugzilla 709791 (Devanagari), with a patch replacing strlen by fz_utflen; maintainer on 2026-12-03: patches in testing.

@@ -3,20 +3,19 @@
 node_modules/
 __pycache__/
 .DS_Store
-# compiled tools (built from the .swift sources by studies/producers/run.sh)
+# compiled tools (built from the .swift sources by producers/run.sh)
 tools/quartz/quartz_pdf
 tools/extractors/pdfkit_text
 tools/extractors/pdfkit_batch
 # large run outputs that a run regenerates; run.json, results.json and reports are committed
-studies/producers/runs/*/out/
-studies/producers/runs/*/text/
-studies/producers/runs/*/out_matrix/
-studies/producers/runs/*/text_matrix/
-studies/producers/runs/*/results_matrix.json
-studies/producers/runs/legacy/
-studies/krilla-span/runs/*/pdf/
-studies/producers/screenshots/out/
-studies/readers/mupdf-repro/
+producers/results/out/
+producers/results/text/
+producers/results/out_matrix/
+producers/results/text_matrix/
+producers/results/results_matrix.json
+krilla-span/results/pdf/
+producers/screenshots/out/
+readers/mupdf-repro/
 # local notes and issue-comment drafts, not part of the harness
 drafts/
 DRAFT_COMMENT_*.md

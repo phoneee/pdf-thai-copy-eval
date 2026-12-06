@@ -38,11 +38,11 @@ I write Thai documents with Typst. When I copy text out of the PDF, some words c
 
 | Question | Folder |
 |---|---|
-| Why is Typst text doubled? ([typst#4225](https://github.com/typst/typst/issues/4225)) | [`studies/typst-4225`](studies/typst-4225/) |
-| How do krilla, LibreOffice, LaTeX, Chrome and Quartz compare? ([krilla#411](https://github.com/LaurenzV/krilla/issues/411)) | [`studies/producers`](studies/producers/), and the [page with pictures](https://phoneee.github.io/pdf-thai-copy-eval/report/) |
-| Do the examples posted in krilla#411 still fail? | [`studies/thread-411`](studies/thread-411/) |
-| Should krilla keep `/ActualText` on clusters it maps glyph by glyph? | [`studies/krilla-span`](studies/krilla-span/) |
-| Bugs in the readers themselves (MuPDF) | [`studies/readers`](studies/readers/) |
+| Why is Typst text doubled? ([typst#4225](https://github.com/typst/typst/issues/4225)) | [`typst-4225`](typst-4225/) |
+| How do krilla, LibreOffice, LaTeX, Chrome and Quartz compare? ([krilla#411](https://github.com/LaurenzV/krilla/issues/411)) | [`producers`](producers/), and the [page with pictures](https://phoneee.github.io/pdf-thai-copy-eval/report/) |
+| Do the examples posted in krilla#411 still fail? | [`thread-411`](thread-411/) |
+| Should krilla keep `/ActualText` on clusters it maps glyph by glyph? | [`krilla-span`](krilla-span/) |
+| Bugs in the readers themselves (MuPDF) | [`readers`](readers/) |
 | Everything I checked before posting upstream | [VERIFICATION.md](VERIFICATION.md) |
 
 ## Run it yourself (macOS)
@@ -57,9 +57,9 @@ make builds       # build the krilla and Typst versions listed in builds.json
 make typst-4225   # or: producers, page, thread-411, krilla-span, readers
 ```
 
-Each run goes into its own folder, `studies/<study>/runs/<date>-<commit>/`. The `run.json` in it
-says which version of everything was used: this repo's commit, each reader, and the exact krilla
-and Typst commits. `make runs` lists all runs.
+Each folder keeps its latest run in `results/`. The `run.json` there says which version of
+everything was used: this repo's commit, each reader, and the exact krilla and Typst commits.
+A new run replaces `results/`; older runs are in git history. `make runs` lists the current ones.
 
 Some fonts can't be shared, so they are read from `~/Library/Fonts` (set `USER_FONTS` to change
 it). The fonts in `fonts/` are all open licensed.

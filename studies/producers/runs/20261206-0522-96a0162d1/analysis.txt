@@ -1,0 +1,130 @@
+chrome/KhmerSangamMN               fonts=1 CIDFontType2                 glyphs= 30 codes= 32 reencoded= 0 actualtext= 17 multichar= 0 noTU=0
+chrome/Kinnari                     fonts=2 Type3                        glyphs= 81 codes= 82 reencoded= 0 actualtext=131 multichar= 0 noTU=0
+chrome/LaoSangamMN                 fonts=1 CIDFontType2                 glyphs= 30 codes= 30 reencoded= 0 actualtext= 10 multichar= 0 noTU=0
+chrome/LibertinusSerif             fonts=5 Type3                        glyphs= 59 codes= 63 reencoded= 0 actualtext= 47 multichar= 3 noTU=0
+chrome/Niramit                     fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=131 multichar= 2 noTU=0
+chrome/NotoSansLao                 fonts=1 CIDFontType2                 glyphs= 31 codes= 31 reencoded= 0 actualtext= 10 multichar= 0 noTU=0
+chrome/NotoSansThai                fonts=1 CIDFontType2                 glyphs= 94 codes= 94 reencoded= 0 actualtext=131 multichar= 2 noTU=0
+chrome/NotoSerifDevanagari         fonts=3 Type3                        glyphs= 35 codes= 37 reencoded= 0 actualtext= 25 multichar= 2 noTU=0
+chrome/Sarabun                     fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=131 multichar= 2 noTU=0
+chrome/THSarabunNew                fonts=1 CIDFontType2                 glyphs= 94 codes= 97 reencoded= 0 actualtext=133 multichar= 0 noTU=0
+krilla-0.8.2/KhmerSangamMN         fonts=1 CIDFontType2                 glyphs= 30 codes= 34 reencoded= 0 actualtext= 14 multichar=13 noTU=14
+krilla-0.8.2/Kinnari               fonts=1 CIDFontType0C                glyphs= 82 codes= 82 reencoded= 0 actualtext=232 multichar=31 noTU=18
+krilla-0.8.2/LaoSangamMN           fonts=1 CIDFontType2                 glyphs= 30 codes= 31 reencoded= 0 actualtext= 14 multichar= 5 noTU=7
+krilla-0.8.2/LibertinusSerif       fonts=1 CIDFontType0C                glyphs= 63 codes= 63 reencoded= 0 actualtext= 50 multichar=23 noTU=18
+krilla-0.8.2/Niramit               fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=231 multichar=34 noTU=30
+krilla-0.8.2/NotoSansLao           fonts=1 CIDFontType2                 glyphs= 31 codes= 31 reencoded= 0 actualtext= 20 multichar= 9 noTU=8
+krilla-0.8.2/NotoSansThai          fonts=1 CIDFontType2                 glyphs= 94 codes= 94 reencoded= 0 actualtext=231 multichar=34 noTU=28
+krilla-0.8.2/NotoSerifDevanagari   fonts=1 CIDFontType2                 glyphs= 37 codes= 37 reencoded= 0 actualtext= 25 multichar=14 noTU=20
+krilla-0.8.2/Sarabun               fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=231 multichar=34 noTU=30
+krilla-0.8.2/THSarabunNew          fonts=1 CIDFontType2                 glyphs= 95 codes= 98 reencoded= 0 actualtext=151 multichar=25 noTU=30
+krilla-fork/KhmerSangamMN          fonts=1 CIDFontType2                 glyphs= 30 codes= 34 reencoded= 0 actualtext= 14 multichar=13 noTU=14
+krilla-fork/Kinnari                fonts=1 CIDFontType0C                glyphs= 82 codes= 82 reencoded= 0 actualtext=135 multichar= 5 noTU=5
+krilla-fork/LaoSangamMN            fonts=1 CIDFontType2                 glyphs= 30 codes= 31 reencoded= 0 actualtext= 11 multichar= 0 noTU=1
+krilla-fork/LibertinusSerif        fonts=1 CIDFontType0C                glyphs= 63 codes= 63 reencoded= 0 actualtext= 50 multichar=23 noTU=18
+krilla-fork/Niramit                fonts=1 CIDFontType2                 glyphs= 96 codes= 98 reencoded= 2 actualtext=131 multichar= 2 noTU=2
+krilla-fork/NotoSansLao            fonts=1 CIDFontType2                 glyphs= 31 codes= 31 reencoded= 0 actualtext= 14 multichar= 1 noTU=2
+krilla-fork/NotoSansThai           fonts=1 CIDFontType2                 glyphs= 94 codes= 96 reencoded= 2 actualtext=131 multichar= 2 noTU=0
+krilla-fork/NotoSerifDevanagari    fonts=1 CIDFontType2                 glyphs= 37 codes= 37 reencoded= 0 actualtext= 25 multichar=14 noTU=20
+krilla-fork/Sarabun                fonts=1 CIDFontType2                 glyphs= 96 codes= 98 reencoded= 2 actualtext=131 multichar= 2 noTU=2
+krilla-fork/THSarabunNew           fonts=1 CIDFontType2                 glyphs= 95 codes= 98 reencoded= 0 actualtext=116 multichar=12 noTU=17
+krilla-sim/KhmerSangamMN           fonts=1 CIDFontType2                 glyphs= 30 codes= 34 reencoded= 0 actualtext= 14 multichar= 7 noTU=0
+krilla-sim/Kinnari                 fonts=1 CIDFontType0C                glyphs= 82 codes= 82 reencoded= 0 actualtext=232 multichar= 0 noTU=0
+krilla-sim/LaoSangamMN             fonts=1 CIDFontType2                 glyphs= 30 codes= 31 reencoded= 0 actualtext= 14 multichar= 1 noTU=0
+krilla-sim/LibertinusSerif         fonts=1 CIDFontType0C                glyphs= 63 codes= 63 reencoded= 0 actualtext= 50 multichar= 3 noTU=0
+krilla-sim/Niramit                 fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=231 multichar= 4 noTU=0
+krilla-sim/NotoSansLao             fonts=1 CIDFontType2                 glyphs= 31 codes= 31 reencoded= 0 actualtext= 20 multichar= 1 noTU=0
+krilla-sim/NotoSansThai            fonts=1 CIDFontType2                 glyphs= 94 codes= 94 reencoded= 0 actualtext=231 multichar= 2 noTU=0
+krilla-sim/NotoSerifDevanagari     fonts=1 CIDFontType2                 glyphs= 37 codes= 37 reencoded= 0 actualtext= 25 multichar=11 noTU=0
+krilla-sim/Sarabun                 fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=231 multichar= 4 noTU=0
+krilla-sim/THSarabunNew            fonts=1 CIDFontType2                 glyphs= 95 codes= 98 reencoded= 0 actualtext=151 multichar= 2 noTU=0
+krilla-upstream/KhmerSangamMN      fonts=1 CIDFontType2                 glyphs= 30 codes= 34 reencoded= 0 actualtext= 14 multichar=13 noTU=14
+krilla-upstream/Kinnari            fonts=1 CIDFontType0C                glyphs= 82 codes= 82 reencoded= 0 actualtext=232 multichar=31 noTU=18
+krilla-upstream/LaoSangamMN        fonts=1 CIDFontType2                 glyphs= 30 codes= 31 reencoded= 0 actualtext= 14 multichar= 5 noTU=7
+krilla-upstream/LibertinusSerif    fonts=1 CIDFontType0C                glyphs= 63 codes= 63 reencoded= 0 actualtext= 50 multichar=23 noTU=18
+krilla-upstream/Niramit            fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=231 multichar=34 noTU=30
+krilla-upstream/NotoSansLao        fonts=1 CIDFontType2                 glyphs= 31 codes= 31 reencoded= 0 actualtext= 20 multichar= 9 noTU=8
+krilla-upstream/NotoSansThai       fonts=1 CIDFontType2                 glyphs= 94 codes= 94 reencoded= 0 actualtext=231 multichar=34 noTU=28
+krilla-upstream/NotoSerifDevanagari fonts=1 CIDFontType2                 glyphs= 37 codes= 37 reencoded= 0 actualtext= 25 multichar=14 noTU=20
+krilla-upstream/Sarabun            fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=231 multichar=34 noTU=30
+krilla-upstream/THSarabunNew       fonts=1 CIDFontType2                 glyphs= 95 codes= 98 reencoded= 0 actualtext=151 multichar=25 noTU=30
+libreoffice/KhmerSangamMN          fonts=1 TrueType(simple)             glyphs= 30 codes= 34 reencoded= 0 actualtext= 14 multichar=12 noTU=15
+libreoffice/Kinnari                fonts=1 Type1(simple)                glyphs= 82 codes= 82 reencoded= 0 actualtext=264 multichar=31 noTU=19
+libreoffice/LaoSangamMN            fonts=1 TrueType(simple)             glyphs= 30 codes= 31 reencoded= 0 actualtext= 14 multichar= 5 noTU=7
+libreoffice/LibertinusSerif        fonts=1 Type1(simple)                glyphs= 63 codes= 63 reencoded= 0 actualtext= 50 multichar=23 noTU=18
+libreoffice/Niramit                fonts=1 TrueType(simple)             glyphs= 96 codes= 96 reencoded= 0 actualtext=263 multichar=34 noTU=31
+libreoffice/NotoSansLao            fonts=1 TrueType(simple)             glyphs= 31 codes= 31 reencoded= 0 actualtext= 26 multichar= 9 noTU=9
+libreoffice/NotoSansThai           fonts=1 TrueType(simple)             glyphs= 94 codes= 94 reencoded= 0 actualtext=263 multichar=34 noTU=29
+libreoffice/NotoSerifDevanagari    fonts=1 TrueType(simple)             glyphs= 37 codes= 37 reencoded= 0 actualtext= 25 multichar=13 noTU=21
+libreoffice/Sarabun                fonts=1 TrueType(simple)             glyphs= 96 codes= 96 reencoded= 0 actualtext=263 multichar=34 noTU=31
+libreoffice/THSarabunNew           fonts=1 TrueType(simple)             glyphs= 95 codes= 98 reencoded= 0 actualtext=151 multichar=25 noTU=30
+lualatex-harf/KhmerSangamMN        fonts=1 CIDFontType2                 glyphs= 29 codes= 33 reencoded= 0 actualtext= 10 multichar= 5 noTU=0
+lualatex-harf/Kinnari              fonts=1 CIDFontType0C                glyphs= 81 codes= 81 reencoded= 0 actualtext= 35 multichar= 0 noTU=0
+lualatex-harf/LaoSangamMN          fonts=1 CIDFontType2                 glyphs= 29 codes= 30 reencoded= 0 actualtext=  5 multichar= 1 noTU=0
+lualatex-harf/LibertinusSerif      fonts=1 CIDFontType0C                glyphs= 62 codes= 62 reencoded= 0 actualtext=  0 multichar= 3 noTU=0
+lualatex-harf/Niramit              fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext= 20 multichar= 2 noTU=0
+lualatex-harf/NotoSansLao          fonts=1 CIDFontType2                 glyphs= 30 codes= 30 reencoded= 0 actualtext=  5 multichar= 0 noTU=0
+lualatex-harf/NotoSansThai         fonts=1 CIDFontType2                 glyphs= 93 codes= 93 reencoded= 0 actualtext= 20 multichar= 2 noTU=0
+lualatex-harf/NotoSerifDevanagari  fonts=1 CIDFontType2                 glyphs= 36 codes= 36 reencoded= 0 actualtext= 15 multichar= 3 noTU=0
+lualatex-harf/Sarabun              fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext= 20 multichar= 2 noTU=0
+lualatex-harf/THSarabunNew         fonts=1 CIDFontType2                 glyphs= 94 codes= 97 reencoded= 0 actualtext=  0 multichar= 2 noTU=0
+lualatex-node/KhmerSangamMN        fonts=1 CIDFontType2                 glyphs= 27 codes= 28 reencoded= 0 actualtext=  0 multichar= 0 noTU=0
+lualatex-node/Kinnari              fonts=1 CIDFontType0C                glyphs= 81 codes= 81 reencoded= 0 actualtext=  0 multichar= 0 noTU=0
+lualatex-node/LaoSangamMN          fonts=1 CIDFontType2                 glyphs= 31 codes= 32 reencoded= 0 actualtext=  0 multichar= 1 noTU=0
+lualatex-node/LibertinusSerif      fonts=1 CIDFontType0C                glyphs= 62 codes= 62 reencoded= 0 actualtext=  0 multichar= 3 noTU=0
+lualatex-node/Niramit              fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext=  0 multichar= 4 noTU=0
+lualatex-node/NotoSansLao          fonts=1 CIDFontType2                 glyphs= 29 codes= 29 reencoded= 0 actualtext=  0 multichar= 0 noTU=0
+lualatex-node/NotoSansThai         fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext=  0 multichar= 4 noTU=0
+lualatex-node/NotoSerifDevanagari  fonts=1 CIDFontType2                 glyphs= 27 codes= 27 reencoded= 0 actualtext=  0 multichar= 0 noTU=0
+lualatex-node/Sarabun              fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext=  0 multichar= 4 noTU=0
+lualatex-node/THSarabunNew         fonts=1 CIDFontType2                 glyphs= 76 codes= 76 reencoded= 0 actualtext=  0 multichar= 0 noTU=0
+quartz/KhmerSangamMN               fonts=2 TrueType(simple)             glyphs= 30 codes= 34 reencoded= 0 actualtext= 17 multichar= 0 noTU=22
+quartz/Kinnari                     fonts=2 Type1C(simple)               glyphs= 82 codes= 82 reencoded= 0 actualtext= 56 multichar= 0 noTU=1
+quartz/LaoSangamMN                 fonts=2 TrueType(simple)             glyphs= 30 codes= 31 reencoded= 0 actualtext= 10 multichar= 0 noTU=9
+quartz/LibertinusSerif             fonts=2 Type1C(simple)               glyphs= 25 codes= 63 reencoded= 0 actualtext= 20 multichar= 0 noTU=43
+quartz/Niramit                     fonts=2 TrueType(simple)             glyphs= 96 codes= 96 reencoded= 0 actualtext= 65 multichar= 0 noTU=6
+quartz/NotoSansLao                 fonts=2 TrueType(simple)             glyphs= 31 codes= 31 reencoded= 0 actualtext=  7 multichar= 0 noTU=2
+quartz/NotoSansThai                fonts=2 TrueType(simple)             glyphs= 94 codes= 94 reencoded= 0 actualtext= 65 multichar= 0 noTU=8
+quartz/NotoSerifDevanagari         fonts=2 TrueType(simple)             glyphs= 37 codes= 37 reencoded= 0 actualtext= 19 multichar= 0 noTU=12
+quartz/Sarabun                     fonts=2 TrueType(simple)             glyphs= 96 codes= 96 reencoded= 0 actualtext= 65 multichar= 0 noTU=10
+quartz/THSarabunNew                fonts=2 TrueType(simple)             glyphs= 95 codes= 98 reencoded= 0 actualtext= 47 multichar= 0 noTU=1
+typst-0.15.1/KhmerSangamMN         fonts=1 CIDFontType2                 glyphs= 30 codes= 34 reencoded= 0 actualtext= 14 multichar=13 noTU=14
+typst-0.15.1/Kinnari               fonts=1 CIDFontType0C                glyphs= 82 codes= 82 reencoded= 0 actualtext=231 multichar=32 noTU=15
+typst-0.15.1/LaoSangamMN           fonts=1 CIDFontType2                 glyphs= 30 codes= 31 reencoded= 0 actualtext= 14 multichar= 5 noTU=7
+typst-0.15.1/LibertinusSerif       fonts=1 CIDFontType0C                glyphs= 63 codes= 63 reencoded= 0 actualtext= 62 multichar=31 noTU=4
+typst-0.15.1/Niramit               fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=231 multichar=36 noTU=25
+typst-0.15.1/NotoSansLao           fonts=1 CIDFontType2                 glyphs= 31 codes= 31 reencoded= 0 actualtext= 20 multichar= 9 noTU=7
+typst-0.15.1/NotoSansThai          fonts=1 CIDFontType2                 glyphs= 94 codes= 94 reencoded= 0 actualtext=234 multichar=39 noTU=19
+typst-0.15.1/NotoSerifDevanagari   fonts=1 CIDFontType2                 glyphs= 37 codes= 37 reencoded= 0 actualtext= 23 multichar=14 noTU=18
+typst-0.15.1/Sarabun               fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=241 multichar=36 noTU=27
+typst-0.15.1/THSarabunNew          fonts=1 CIDFontType2                 glyphs= 95 codes= 98 reencoded= 0 actualtext=151 multichar=25 noTU=30
+typst-sim/KhmerSangamMN            fonts=1 CIDFontType2                 glyphs= 30 codes= 34 reencoded= 0 actualtext= 14 multichar= 7 noTU=0
+typst-sim/Kinnari                  fonts=1 CIDFontType0C                glyphs= 82 codes= 82 reencoded= 0 actualtext=231 multichar= 0 noTU=0
+typst-sim/LaoSangamMN              fonts=1 CIDFontType2                 glyphs= 30 codes= 31 reencoded= 0 actualtext= 14 multichar= 1 noTU=0
+typst-sim/LibertinusSerif          fonts=1 CIDFontType0C                glyphs= 63 codes= 63 reencoded= 0 actualtext= 62 multichar=15 noTU=0
+typst-sim/Niramit                  fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=231 multichar= 6 noTU=0
+typst-sim/NotoSansLao              fonts=1 CIDFontType2                 glyphs= 31 codes= 31 reencoded= 0 actualtext= 20 multichar= 2 noTU=0
+typst-sim/NotoSansThai             fonts=1 CIDFontType2                 glyphs= 94 codes= 94 reencoded= 0 actualtext=234 multichar= 5 noTU=0
+typst-sim/NotoSerifDevanagari      fonts=1 CIDFontType2                 glyphs= 37 codes= 37 reencoded= 0 actualtext= 23 multichar=11 noTU=0
+typst-sim/Sarabun                  fonts=1 CIDFontType2                 glyphs= 96 codes= 96 reencoded= 0 actualtext=241 multichar= 4 noTU=0
+typst-sim/THSarabunNew             fonts=1 CIDFontType2                 glyphs= 95 codes= 98 reencoded= 0 actualtext=151 multichar= 2 noTU=0
+xelatex/KhmerSangamMN              fonts=1 CIDFontType2                 glyphs= 29 codes= 33 reencoded= 0 actualtext=  0 multichar= 4 noTU=9
+xelatex/Kinnari                    fonts=1 CIDFontType0C                glyphs= 81 codes= 81 reencoded= 0 actualtext=  0 multichar= 0 noTU=0
+xelatex/LaoSangamMN                fonts=1 CIDFontType2                 glyphs= 29 codes= 30 reencoded= 0 actualtext=  0 multichar= 1 noTU=6
+xelatex/LibertinusSerif            fonts=1 CIDFontType0C                glyphs= 62 codes= 62 reencoded= 0 actualtext=  0 multichar= 3 noTU=0
+xelatex/Niramit                    fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext=  0 multichar= 4 noTU=1
+xelatex/NotoSansLao                fonts=1 CIDFontType2                 glyphs= 30 codes= 30 reencoded= 0 actualtext=  0 multichar= 0 noTU=1
+xelatex/NotoSansThai               fonts=1 CIDFontType2                 glyphs= 93 codes= 93 reencoded= 0 actualtext=  0 multichar= 2 noTU=0
+xelatex/NotoSerifDevanagari        fonts=1 CIDFontType2                 glyphs= 36 codes= 36 reencoded= 0 actualtext=  0 multichar=11 noTU=0
+xelatex/Sarabun                    fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext=  0 multichar= 4 noTU=0
+xelatex/THSarabunNew               fonts=1 CIDFontType2                 glyphs= 94 codes= 97 reencoded= 0 actualtext=  0 multichar= 2 noTU=0
+xelatex-actualtext/KhmerSangamMN   fonts=1 CIDFontType2                 glyphs= 29 codes= 33 reencoded= 0 actualtext= 14 multichar= 4 noTU=9
+xelatex-actualtext/Kinnari         fonts=1 CIDFontType0C                glyphs= 81 codes= 81 reencoded= 0 actualtext= 86 multichar= 0 noTU=0
+xelatex-actualtext/LaoSangamMN     fonts=1 CIDFontType2                 glyphs= 29 codes= 30 reencoded= 0 actualtext= 13 multichar= 1 noTU=6
+xelatex-actualtext/LibertinusSerif fonts=1 CIDFontType0C                glyphs= 62 codes= 62 reencoded= 0 actualtext= 53 multichar= 3 noTU=0
+xelatex-actualtext/Niramit         fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext= 86 multichar= 4 noTU=1
+xelatex-actualtext/NotoSansLao     fonts=1 CIDFontType2                 glyphs= 30 codes= 30 reencoded= 0 actualtext= 13 multichar= 0 noTU=1
+xelatex-actualtext/NotoSansThai    fonts=1 CIDFontType2                 glyphs= 93 codes= 93 reencoded= 0 actualtext= 86 multichar= 2 noTU=0
+xelatex-actualtext/NotoSerifDevanagari fonts=1 CIDFontType2                 glyphs= 36 codes= 36 reencoded= 0 actualtext= 19 multichar=11 noTU=0
+xelatex-actualtext/Sarabun         fonts=1 CIDFontType2                 glyphs= 95 codes= 95 reencoded= 0 actualtext= 86 multichar= 4 noTU=0
+xelatex-actualtext/THSarabunNew    fonts=1 CIDFontType2                 glyphs= 94 codes= 97 reencoded= 0 actualtext= 86 multichar= 2 noTU=0

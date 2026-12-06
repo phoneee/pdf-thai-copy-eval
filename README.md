@@ -69,5 +69,3 @@ Fonts that may not be redistributed (TH Sarabun New, Kinnari, the installed Noto
 Libertinus Serif, Noto Serif Devanagari, Apple system fonts) are read from `$USER_FONTS` (default
 `~/Library/Fonts`) and `/System/Library/Fonts`. App screenshots for the page:
 `studies/producers/screenshots/capture.sh` (needs Accessibility and Screen Recording permission).
-
-`drafts/` holds the issue comments and notes this work fed into.

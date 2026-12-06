@@ -17,3 +17,6 @@ studies/producers/runs/legacy/
 studies/krilla-span/runs/*/pdf/
 studies/producers/screenshots/out/
 studies/readers/mupdf-repro/
+# local notes and issue-comment drafts, not part of the harness
+drafts/
+DRAFT_COMMENT_*.md

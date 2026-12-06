@@ -1,0 +1,2565 @@
+[
+ {
+  "case": "issue",
+  "producer": "krilla main",
+  "font": "NotoSerifThai",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - NotoSerifThai.pdf",
+  "png": "krilla main - NotoSerifThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตำา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ\u0004า"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork",
+  "font": "NotoSerifThai",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork - NotoSerifThai.pdf",
+  "png": "fork - NotoSerifThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork, span kept",
+  "font": "NotoSerifThai",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork, span kept - NotoSerifThai.pdf",
+  "png": "fork, span kept - NotoSerifThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main + rewrite",
+  "font": "NotoSerifThai",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - NotoSerifThai + rewrite.pdf",
+  "png": "krilla main - NotoSerifThai + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main",
+  "font": "Kinnari",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - Kinnari.pdf",
+  "png": "krilla main - Kinnari.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตำา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ\u0004า"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork",
+  "font": "Kinnari",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork - Kinnari.pdf",
+  "png": "fork - Kinnari.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตำา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ\u0004า"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork, span kept",
+  "font": "Kinnari",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork, span kept - Kinnari.pdf",
+  "png": "fork, span kept - Kinnari.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตำา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ\u0004า"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main + rewrite",
+  "font": "Kinnari",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - Kinnari + rewrite.pdf",
+  "png": "krilla main - Kinnari + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main",
+  "font": "Niramit",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - Niramit.pdf",
+  "png": "krilla main - Niramit.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตำา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ\u0004า"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork",
+  "font": "Niramit",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork - Niramit.pdf",
+  "png": "fork - Niramit.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork, span kept",
+  "font": "Niramit",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork, span kept - Niramit.pdf",
+  "png": "fork, span kept - Niramit.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main + rewrite",
+  "font": "Niramit",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - Niramit + rewrite.pdf",
+  "png": "krilla main - Niramit + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main",
+  "font": "Sarabun",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - Sarabun.pdf",
+  "png": "krilla main - Sarabun.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตำา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ\u0004า"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork",
+  "font": "Sarabun",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork - Sarabun.pdf",
+  "png": "fork - Sarabun.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork, span kept",
+  "font": "Sarabun",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork, span kept - Sarabun.pdf",
+  "png": "fork, span kept - Sarabun.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main + rewrite",
+  "font": "Sarabun",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - Sarabun + rewrite.pdf",
+  "png": "krilla main - Sarabun + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main",
+  "font": "NotoSansThai",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - NotoSansThai.pdf",
+  "png": "krilla main - NotoSansThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตำา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ\u0004า"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork",
+  "font": "NotoSansThai",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork - NotoSansThai.pdf",
+  "png": "fork - NotoSansThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "fork, span kept",
+  "font": "NotoSansThai",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/fork, span kept - NotoSansThai.pdf",
+  "png": "fork, span kept - NotoSansThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ต⁠ำ"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "issue",
+  "producer": "krilla main + rewrite",
+  "font": "NotoSansThai",
+  "mode": "default",
+  "source": [
+   "สา",
+   "ตำ"
+  ],
+  "pdf": "issue/krilla main - NotoSansThai + rewrite.pdf",
+  "png": "krilla main - NotoSansThai + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "สา",
+     "ตํา"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "สา",
+     "ตำ"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1",
+  "font": "Niramit",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 - Niramit.pdf",
+  "png": "Typst 0.15.1 - Niramit.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่ซึ่งก กครั้ขึ้งก",
+     "กขึ้น ครั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่\u0003ซึ่งก กขึ้\u0003ขึ้ นก กสิ่ซึ่งก กครั้\u000eขึ้งก",
+     "ก\u000eขึ้น ครั้\u000eขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่ซึ่ งก กขึ้ขึ้นก กสิ่สิ่ งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้งก",
+     "กั้้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1",
+  "font": "Niramit",
+  "mode": "ua-1",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 ua-1 - Niramit.pdf",
+  "png": "Typst 0.15.1 ua-1 - Niramit.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้ นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่ซึ่ งก กขึ้ขึ้นก กสิ่สิ่ งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้งก",
+     "กั้้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1 + rewrite",
+  "font": "Niramit",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 - Niramit + rewrite.pdf",
+  "png": "Typst 0.15.1 - Niramit + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่งก กขึ้ นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่่ งก กขึ้้นก กสิ่สิ่ งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่่งก กขึ้้นก กสิ่่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "krilla main",
+  "font": "Niramit",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/krilla main - Niramit.pdf",
+  "png": "krilla main - Niramit.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กน ครั้ง"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่\u0004งก กครั้\u000e\bงก",
+     "ก\u000e\bน ครั้\u000e\bง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่ งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "krilla main + rewrite",
+  "font": "Niramit",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/krilla main - Niramit + rewrite.pdf",
+  "png": "krilla main - Niramit + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่ งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1",
+  "font": "Sarabun",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 - Sarabun.pdf",
+  "png": "Typst 0.15.1 - Sarabun.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่ซึ่งก กครั้ขึ้งก",
+     "กขึ้น ครั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่\u0003ซึ่ งก กขึ้\u0003ขึ้ นก กสิ่ซึ่ งก กครั้\u000eขึ้งก",
+     "ก\u000eขึ้น ครั้\u000eขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้รั้้งก",
+     "กั้กั้้น ครั้รั้้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1",
+  "font": "Sarabun",
+  "mode": "ua-1",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 ua-1 - Sarabun.pdf",
+  "png": "Typst 0.15.1 ua-1 - Sarabun.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่ซึ่ซึ่ งก กขึ้ซึ่ขึ้ นก กสิ่สิ่ซึ่ งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้รั้้งก",
+     "กั้ั้กั้้น ครั้รั้้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1 + rewrite",
+  "font": "Sarabun",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 - Sarabun + rewrite.pdf",
+  "png": "Typst 0.15.1 - Sarabun + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่ งก กขึ้ นก กสิ่ งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     false,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่่งก กขึ้้นก กสิ่่งก กครั้้งก",
+     "กั้้น ครั้้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "krilla main",
+  "font": "Sarabun",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/krilla main - Sarabun.pdf",
+  "png": "krilla main - Sarabun.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กน ครั้ง"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่\u0004งก กครั้\u000e\bงก",
+     "ก\u000e\bน ครั้\u000e\bง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "krilla main + rewrite",
+  "font": "Sarabun",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/krilla main - Sarabun + rewrite.pdf",
+  "png": "krilla main - Sarabun + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1",
+  "font": "NotoSansThai",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 - NotoSansThai.pdf",
+  "png": "Typst 0.15.1 - NotoSansThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่สิ่งก กขึ้รั้นก กสิ่สิ่งก กครั้รั้งก",
+     "กรั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่\u0003สิ่งก กขึ้\u0003รั้นก กสิ่สิ่ งก กครั้\u000eรั้งก",
+     "ก\u000eรั้น ครั้\u000eรั้ ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กค สิ่ รั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้น",
+     "กั้ ครั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้ั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1",
+  "font": "NotoSansThai",
+  "mode": "ua-1",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 ua-1 - NotoSansThai.pdf",
+  "png": "Typst 0.15.1 ua-1 - NotoSansThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่ งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กค สิ่ รั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้น",
+     "กั้ ครั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่สิ่่งก กครั้รั้้งก",
+     "กั้ั้กั้้น ครั้รั้้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1 + rewrite",
+  "font": "NotoSansThai",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 - NotoSansThai + rewrite.pdf",
+  "png": "Typst 0.15.1 - NotoSansThai + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่ งก กครั้งก",
+     "กั้น ครั้ ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กค ่ รั้งก้",
+     "กั้น ค กั้ รั้ง้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่่งก กครั้้งก",
+     "กั้น",
+     "กั้ ครั้ง้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่่งก กครั้้งก",
+     "กั้้น ครั้้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "krilla main",
+  "font": "NotoSansThai",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/krilla main - NotoSansThai.pdf",
+  "png": "krilla main - NotoSansThai.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กน ครั้ง"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่\u0004งก กครั้\u000e\bงก",
+     "ก\u000e\bน ครั้\u000e\bง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กค สิ่ รั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "krilla main + rewrite",
+  "font": "NotoSansThai",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/krilla main - NotoSansThai + rewrite.pdf",
+  "png": "krilla main - NotoSansThai + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กค สิ่ รั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1",
+  "font": "IBMPlexSansThaiLooped",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 - IBMPlexSansThaiLooped.pdf",
+  "png": "Typst 0.15.1 - IBMPlexSansThaiLooped.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่ซึ่งก กครั้ขึ้งก",
+     "กขึ้น ครั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่\u0003ซึ่งก กขึ้\u0003ขึ้นก กสิ่ซึ่งก กครั้\u000eขึ้งก",
+     "ก\u000eขึ้น ครั้\u000eขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้นก ก ขึ้ สิ่สิ่งก กครั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ ขึ้นก กสิ่สิ่ งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้รั้้งก",
+     "กั้กั้้น ครั้รั้้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1",
+  "font": "IBMPlexSansThaiLooped",
+  "mode": "ua-1",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 ua-1 - IBMPlexSansThaiLooped.pdf",
+  "png": "Typst 0.15.1 ua-1 - IBMPlexSansThaiLooped.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้นก ก ขึ้ สิ่สิ่งก กครั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ ขึ้นก กสิ่สิ่ งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้รั้้งก",
+     "กั้ั้กั้้น ครั้รั้้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "Typst 0.15.1 + rewrite",
+  "font": "IBMPlexSansThaiLooped",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/Typst 0.15.1 - IBMPlexSansThaiLooped + rewrite.pdf",
+  "png": "Typst 0.15.1 - IBMPlexSansThaiLooped + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่่งก กขึ้นก ก ้ สิ่สิ่งก กครั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่่งก กขึ้ ้นก กสิ่สิ่ งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่่งก กขึ้้นก กสิ่่งก กครั้้งก",
+     "กั้้น ครั้้ง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "krilla main",
+  "font": "IBMPlexSansThaiLooped",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/krilla main - IBMPlexSansThaiLooped.pdf",
+  "png": "krilla main - IBMPlexSansThaiLooped.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กน ครั้ง"
+    ],
+    "exact": [
+     true,
+     false
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่\u0004งก กครั้\u000e\bงก",
+     "ก\u000e\bน ครั้\u000e\bง"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก ก ขึ้ สิ่งก กครั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ },
+ {
+  "case": "megacare",
+  "producer": "krilla main + rewrite",
+  "font": "IBMPlexSansThaiLooped",
+  "mode": "default",
+  "source": [
+   "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+   "กั้น ครั้ง"
+  ],
+  "pdf": "megacare/krilla main - IBMPlexSansThaiLooped + rewrite.pdf",
+  "png": "krilla main - IBMPlexSansThaiLooped + rewrite.png",
+  "readers": {
+   "PDFKit": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "pdf.js": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "PDFium": {
+    "lines": [
+     "กซึ่งก กขึ้นก ก ขึ้ สิ่งก กครั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ],
+    "exact": [
+     false,
+     false
+    ]
+   },
+   "poppler": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   },
+   "MuPDF": {
+    "lines": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ],
+    "exact": [
+     true,
+     true
+    ]
+   }
+  }
+ }
+]

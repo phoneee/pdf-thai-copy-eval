@@ -1,0 +1,45 @@
+{
+ "study": "typst-4225",
+ "id": "20261206-0450-62e151fde",
+ "started": "2026-12-06T04:50:31+00:00",
+ "harness": {
+  "commit": "62e151fde",
+  "dirty": false
+ },
+ "platform": "macOS 27.2.1 arm64",
+ "readers": {
+  "PDFKit (Preview)": "macOS 27.2.1",
+  "pdf.js (Firefox)": "6.5.438",
+  "PDFium (Chrome)": "pypdfium2 5.15.1",
+  "poppler": "pdftotext version 26.11.0",
+  "MuPDF": "1.28.6 (PyMuPDF 2.1)",
+  "Ghostscript": "10.08.0",
+  "pypdf": "7.0.0",
+  "pdfminer.six": "20260107"
+ },
+ "tools": {
+  "typst (installed)": "typst 0.15.1 (unknown commit)",
+  "LibreOffice": "LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b",
+  "Chrome": "Google Chrome 158.0.8127.108",
+  "XeTeX": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
+  "LuaHBTeX": "This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)",
+  "veraPDF": "veraPDF 1.30.0"
+ },
+ "builds": {
+  "typst-main": {
+   "repo": "https://github.com/typst/typst",
+   "commit": "695ff9bbe3b5f24a28e57d147338c1cfc6f967b2",
+   "binary_sha256": "f987fbb585749ddb1261cafc249eca756c1394b1401eaa4c834a681f91f39eac",
+   "binary": "/Users/phoneee/.cache/pdf-thai-copy-eval/bin/typst-main"
+  },
+  "typst-main-patch": {
+   "repo": "https://github.com/typst/typst",
+   "commit": "695ff9bbe3b5f24a28e57d147338c1cfc6f967b2",
+   "patch": "tools/typst/keep-clusters-in-one-text-item.patch",
+   "patch_sha256": "c826ddf6f58341bfc43584831d3d84b6710084be3cad9c6a1f9e4a8b9698758e",
+   "binary_sha256": "b73123da0d3d0a879fe0af2f76d734d1a738e02352cb5edeffc70b501299d5d9",
+   "binary": "/Users/phoneee/.cache/pdf-thai-copy-eval/bin/typst-main-patch"
+  }
+ },
+ "note": ""
+}

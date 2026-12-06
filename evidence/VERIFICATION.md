@@ -133,7 +133,7 @@ Thai corpus (23 lines) and demo sentences (9). Results are Preview / pdf.js / PD
   - Bugzilla 709791 (Devanagari), with a patch replacing strlen by fz_utflen; maintainer on 2026-12-03: patches in testing.
   - Bugzilla 709961 (Arabic) also names it.
   - No new report is needed. At most, add the Thai repro.
-- **pdf.js 6.5.438**: still ignores /ActualText. This is pdf.js#12237, with open PRs #22315 and #20014 (the latter approved).
+- **pdf.js 6.5.438** (latest release, 2026-11-01): ignores /ActualText, which is what the measurements here use. Update 2026-12-06: pdf.js#12237 was closed on 2026-12-05 by #22686 ("Use the ActualText of a marked-content sequence in the text content", merged into master as `6e0c4dd10`). #22315 and #20014 were closed without merging. Firefox will read /ActualText once this ships in a release; not yet measured.
 - **poppler**: #1798 (RTL marks before their base), #426 and #173 (ActualText placement and spaces) are all open.
 
 ## D. Clean krilla branch for linking (2026-12-06)

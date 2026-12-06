@@ -100,7 +100,7 @@ Evidence that the constraints in section 5 can be met. Describe the result, not 
 
 ## 7. Limits (state them)
 
-- **Readers that use only ToUnicode (pypdf, pdfminer; also Preview and Firefox).**
+- **Readers that use only ToUnicode (pypdf, pdfminer; also Preview, and Firefox up to pdf.js 6.5.438; pdf.js master reads /ActualText since #22686, 2026-12-05).**
   - With the mark inside the span, krilla gives it no ToUnicode entry, so these readers read an unmapped code (`\x07`, `(cid:7)`) instead of a duplicate. Both are wrong.
   - That part is krilla's (krilla#411).
   - With a per-glyph ToUnicode on top, the Thai cases are exact in every reader tested except PDFium with Noto Sans Thai.

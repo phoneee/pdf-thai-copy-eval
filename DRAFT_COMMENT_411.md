@@ -47,6 +47,8 @@ To test whether the policy alone explains the difference, I rewrote only the ToU
 
 In everyday sentences (9 lines in Sarabun, copied in the real apps), the rewrite takes Preview from 0/9 to 7/9 and the pdf.js viewer from 0/9 to 8/9. Many of krilla main's errors are other real words: ป่า (forest) → ป้า (aunt), ไม่ (not) → ไม้ (wood), น้ำ (water) → นา (rice field).
 
+A note on Firefox: pdf.js merged `/ActualText` support into master on 5 Dec (mozilla/pdf.js#22686, closing #12237). All Firefox numbers here are from the latest release, 6.5.438, which reads only ToUnicode. Once that ships, Firefox should behave like Chrome for spanned text, and the ToUnicode policy matters mainly for Preview, pypdf/pdfminer and older Firefox versions.
+
 <!-- optional: drag report/github/demo-apps.png here -->
 
 ### 3. @megacare-dev's doubling: it's Typst

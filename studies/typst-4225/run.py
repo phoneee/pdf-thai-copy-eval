@@ -5,7 +5,8 @@ builds (main, and main with each cluster kept in one text item) and read every P
   make typst-4225     (or: python studies/typst-4225/run.py)
 
 Both Typst builds come from builds.json (typst-main, typst-main-patch). Fonts: fonts/ only.
-Writes a new run: runs/<id>/run.json, cases/*.typ|pdf and results.json; prints one row per case and build.
+Writes a new run: runs/<id>/run.json, cases/*.typ|pdf, results.json and results.md (the same as tables).
+`run.py --md runs/<id>` rewrites results.md from an existing results.json.
 """
 import json
 import re
@@ -132,7 +133,34 @@ def main():
                          "build": build, "readers": res})
             print(f"{cid:26} {build:13}", " ".join(f"{k}:{v['exact']}/{v['of']},{v['cer']:.2f}" for k, v in res.items()), flush=True)
     (run / "results.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_md(run, rows)
+
+
+def write_md(run, rows):
+    """results.md: per case, lines copied exactly with each build, main -> patch per reader."""
+    by = {}
+    for r in rows:
+        by.setdefault(r["case"], {})[r["build"]] = r
+    out = [f"# typst-4225 results, run {run.name}", "",
+           "Lines copied exactly, out of the lines in the case. `main` → `patch` (cluster kept in one text item).",
+           "Preview and pypdf read only ToUnicode; `+rewrite` (Thai only) adds the krilla ToUnicode fix on top.", "",
+           "| Case | Reported in | Font | " + " | ".join(READERS) + " |",
+           "|---|---|---|" + "---|" * len(READERS)]
+    for cid, b in by.items():
+        m = b["main"]
+        font = m["font"] + (f" ({m['standard']})" if m["standard"] else "")
+        for tag, a, z in [("", "main", "patch"), (" +rewrite", "main+rewrite", "patch+rewrite")]:
+            if a not in b:
+                continue
+            cells = [f"{b[a]['readers'][k]['exact']} → {b[z]['readers'][k]['exact']} of {b[a]['readers'][k]['of']}" for k in READERS]
+            out.append(f"| {cid}{tag} | {m['source']} | {font} | " + " | ".join(cells) + " |")
+    out += ["", "What each reader copied is in results.json (`got`)."]
+    (run / "results.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["--md"]:
+        run = Path(sys.argv[2])
+        write_md(run, json.loads((run / "results.json").read_text(encoding="utf-8")))
+    else:
+        main()

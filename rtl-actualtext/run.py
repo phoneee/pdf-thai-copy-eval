@@ -58,6 +58,10 @@ def codes(s):
     return [b[i:i + 2] for i in range(0, len(b), 2)]  # krilla writes Identity-H, 2-byte codes
 
 
+def is_rtl_ligature(text):
+    return len(text) > 1 and bool(RTL.search(text))
+
+
 def op(name, *operands):
     return pikepdf.ContentStreamInstruction(list(operands), pikepdf.Operator(name))
 
@@ -66,75 +70,94 @@ def actual_text(text):
     return op("BDC", pikepdf.Name("/Span"), pikepdf.Dictionary(ActualText=pikepdf.String(text)))
 
 
+def shown_strings(ins):
+    """The byte strings a Tj or TJ draws."""
+    items = ins.operands[0] if str(ins.operator) == "TJ" else [ins.operands[0]]
+    return [it for it in items if isinstance(it, pikepdf.String)]
+
+
+def reverse_entries(pdf, page, fonts):
+    """rev-entry: write each right-to-left ligature's ToUnicode text backwards."""
+    for key, font in page.Resources.Font.items():
+        if key not in fonts:
+            continue
+        cmap = font["/ToUnicode"].read_bytes().decode("latin-1")
+        for code, text in fonts[key].items():
+            if is_rtl_ligature(text):
+                hexcode = code.hex().upper()
+                cmap = cmap.replace(f"<{hexcode}> <{text.encode('utf-16-be').hex().upper()}>",
+                                    f"<{hexcode}> <{text[::-1].encode('utf-16-be').hex().upper()}>")
+        font["/ToUnicode"] = pikepdf.Stream(pdf, cmap.encode("latin-1"))
+
+
+def wrap_ligatures(ins, font):
+    """glyph-at: split one Tj/TJ so each right-to-left ligature is drawn on its own, in /ActualText."""
+    out, pending, plain = [], [], b""
+    items = list(ins.operands[0]) if str(ins.operator) == "TJ" else [ins.operands[0]]
+    for it in items:
+        if not isinstance(it, pikepdf.String):
+            pending.append(it)  # a kerning number
+            continue
+        for c in codes(it):
+            text = font.get(c, "")
+            if not is_rtl_ligature(text):
+                plain += c
+                continue
+            if plain:
+                pending.append(pikepdf.String(plain))
+                plain = b""
+            if pending:
+                out.append(op("TJ", pikepdf.Array(pending)))
+                pending = []
+            out += [actual_text(text), op("TJ", pikepdf.Array([pikepdf.String(c)])), op("EMC")]
+        if plain:
+            pending.append(pikepdf.String(plain))
+            plain = b""
+    if pending:
+        out.append(op("TJ", pikepdf.Array(pending)))
+    return out
+
+
+def wrap_run(run, font):
+    """run-at: one /ActualText with the run's text in reading order, in place of /ReversedChars."""
+    drawn = [c for ins in run if str(ins.operator) in ("TJ", "Tj") for s in shown_strings(ins) for c in codes(s)]
+    return [actual_text("".join(font.get(c, "") for c in reversed(drawn))), *run, op("EMC")]
+
+
+def rewrite_content(pdf, page, fonts, variant):
+    out, font, stack, run = [], None, [], None
+    for ins in pikepdf.parse_content_stream(page):
+        name = str(ins.operator)
+        if name == "Tf":
+            font = fonts.get(str(ins.operands[0]), {})
+        inside_reversed = "R" in stack
+        if name == "BMC" and str(ins.operands[0]) == "/ReversedChars":
+            stack.append("R")
+            if variant == "run-at":
+                run = []  # collect the run, write it out at its EMC
+                continue
+        elif name in ("BMC", "BDC"):
+            stack.append("other")
+        elif name == "EMC" and stack.pop() == "R" and variant == "run-at":
+            out += wrap_run(run, font)
+            run = None
+            continue
+        if run is not None:
+            run.append(ins)
+        elif variant == "glyph-at" and inside_reversed and name in ("TJ", "Tj"):
+            out += wrap_ligatures(ins, font)
+        else:
+            out.append(ins)
+    page.Contents = pdf.make_stream(pikepdf.unparse_content_stream(out))
+
+
 def rewrite(pdf, variant):
     for page in pdf.pages:
         fonts = {k: tounicode(f) for k, f in page.Resources.Font.items() if "/ToUnicode" in f}
         if variant == "rev-entry":
-            for k, f in page.Resources.Font.items():
-                tu = fonts.get(k)
-                if not tu:
-                    continue
-                s = f["/ToUnicode"].read_bytes().decode("latin-1")
-                for c, t in tu.items():
-                    if len(t) > 1 and RTL.search(t):
-                        old = f"<{c.hex().upper()}> <{t.encode('utf-16-be').hex().upper()}>"
-                        new = f"<{c.hex().upper()}> <{t[::-1].encode('utf-16-be').hex().upper()}>"
-                        s = s.replace(old, new)
-                f["/ToUnicode"] = pikepdf.Stream(pdf, s.encode("latin-1"))
-            continue
-        out, font, stack, run = [], None, [], None
-        for ins in pikepdf.parse_content_stream(page):
-            name = str(ins.operator)
-            if name == "Tf":
-                font = fonts.get(str(ins.operands[0]), {})
-            in_rev = "R" in stack
-            if name == "BMC" and str(ins.operands[0]) == "/ReversedChars":
-                stack.append("R")
-                if variant == "run-at":
-                    run = []  # collect the run, emit it at EMC
-                    continue
-            elif name in ("BMC", "BDC"):
-                stack.append("o")
-            elif name == "EMC":
-                top = stack.pop()
-                if top == "R" and variant == "run-at":
-                    shown = [c for i in run if str(i.operator) in ("TJ", "Tj")
-                             for s in (i.operands[0] if str(i.operator) == "TJ" else [i.operands[0]])
-                             if isinstance(s, pikepdf.String) for c in codes(s)]
-                    logical = "".join(font.get(c, "") for c in reversed(shown))
-                    out += [actual_text(logical), *run, op("EMC")]
-                    run = None
-                    continue
-            if run is not None:
-                run.append(ins)
-                continue
-            if variant == "glyph-at" and in_rev and name in ("TJ", "Tj"):
-                items = list(ins.operands[0]) if name == "TJ" else [ins.operands[0]]
-                pending = []
-                for it in items:
-                    if not isinstance(it, pikepdf.String):
-                        pending.append(it)
-                        continue
-                    plain = b""
-                    for c in codes(it):
-                        t = font.get(c, "")
-                        if len(t) > 1 and RTL.search(t):
-                            if plain:
-                                pending.append(pikepdf.String(plain))
-                                plain = b""
-                            if pending:
-                                out.append(op("TJ", pikepdf.Array(pending)))
-                                pending = []
-                            out += [actual_text(t), op("TJ", pikepdf.Array([pikepdf.String(c)])), op("EMC")]
-                        else:
-                            plain += c
-                    if plain:
-                        pending.append(pikepdf.String(plain))
-                if pending:
-                    out.append(op("TJ", pikepdf.Array(pending)))
-                continue
-            out.append(ins)
-        page.Contents = pdf.make_stream(pikepdf.unparse_content_stream(out))
+            reverse_entries(pdf, page, fonts)
+        else:
+            rewrite_content(pdf, page, fonts, variant)
 
 
 def main():

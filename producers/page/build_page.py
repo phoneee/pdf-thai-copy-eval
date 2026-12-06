@@ -379,9 +379,9 @@ def typst_data():
 
 
 RTL = runinfo.current("rtl-actualtext")  # rtl-actualtext: Arabic ligatures copied reversed, three PDF rewrites
-RTL_VARIANTS = [("as-is", "As Typst made it"), ("glyph-at", "Each ligature in its own /ActualText"),
-                ("run-at", "Each run as one /ActualText, no /ReversedChars"),
-                ("rev-entry", "Ligature text reversed in ToUnicode")]
+RTL_VARIANTS = [("as-is", "As Typst made it"), ("rev-entry", "Ligature text stored backwards"),
+                ("glyph-at", "Each ligature given its own text with /ActualText"),
+                ("run-at", "Each run given its text with /ActualText, no /ReversedChars")]
 
 
 def rtl_data():

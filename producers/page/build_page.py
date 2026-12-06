@@ -347,6 +347,35 @@ def thread_data():
     return out
 
 
+TYPST = runinfo.current("typst-4225")  # typst-4225: every case reported on typst#4225, #7610, #8767, krilla#411
+TYPST_READERS = ["Preview", "pdf.js", "PDFium", "poppler", "MuPDF", "pypdf"]
+SCRIPT = {"th": "Thai", "hi": "Devanagari", "km": "Khmer", "bn": "Bengali", "ar": "Arabic", "fa": "Persian",
+          "ur": "Urdu", "de": "Latin (DIN 91379)", "fr": "Latin (Monégasque)"}
+
+
+def typst_data():
+    """Typst main vs. main with each cluster kept in one text item, per reported case and reader."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("typst4225", ROOT.parent / "typst-4225" / "run.py")
+    t = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(t)
+    lang = {c[0]: c[2] for c in t.CASES}
+    by = {}
+    for r in json.loads((TYPST / "results.json").read_text(encoding="utf-8")):
+        by.setdefault(r["case"], {})[r["build"]] = r
+    rows = []
+    for case, b in by.items():
+        m = b["main"]
+        for tag, a, z in [("", "main", "patch"), ("+ ToUnicode rewrite", "main+rewrite", "patch+rewrite")]:
+            if a in b:
+                ref = m["source"].split()[0] + (", first post" if " OP" in m["source"] else "")
+                rows.append({"script": SCRIPT[lang[case]], "source": ref, "extra": tag,
+                             "font": m["font"] + (f" ({m['standard'].upper()})" if m["standard"] else ""),
+                             "cells": [[b[a]["readers"][k]["exact"], b[z]["readers"][k]["exact"], b[a]["readers"][k]["of"]]
+                                       for k in TYPST_READERS]})
+    return {"readers": ["PDFKit (Preview)", "pdf.js (Firefox)", "PDFium (Chrome)", "poppler", "MuPDF", "pypdf"], "run": runinfo.run_id(TYPST), "rows": rows}
+
+
 def main():
     (HERE / "figures").mkdir(exist_ok=True)
     (HERE / "pdf").mkdir(exist_ok=True)
@@ -358,6 +387,7 @@ def main():
         "glyphs": glyph_view(),
         "showcase": showcase(),
         "thread": thread_data(),
+        "typst": typst_data(),
         "strict": score_table(thai, "strict"),
         "chars": score_table(thai, "chars"),
         "latin": score_table(["LibertinusSerif"], "strict"),

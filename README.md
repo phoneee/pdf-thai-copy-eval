@@ -30,10 +30,10 @@ I write Thai documents with Typst. When I copy text out of the PDF, some words c
 ## What I checked myself, and what I didn't
 
 - I used Claude Opus 5.5 to investigate and to write the scripts.
-- I checked the Thai results myself. Thai is my language.
-- The other scripts (Lao, Khmer, Devanagari, Bengali, Myanmar, Arabic, Urdu, Latin with marks)
-  are checked only by script, against their source text. I can't read them. If you can, please
-  open an issue.
+- I checked the Thai results myself. Thai is my language. I also checked the Latin ones
+  (DIN 91379, Monégasque).
+- The other scripts (Lao, Khmer, Devanagari, Bengali, Arabic, Persian, Urdu) are checked only by
+  script, against their source text. I can't read them. If you can, please open an issue.
 - Which app reads which part of the PDF was found by testing each app with the scripts. I did
   not read the apps' source code myself.
 

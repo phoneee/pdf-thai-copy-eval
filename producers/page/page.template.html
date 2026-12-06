@@ -390,7 +390,7 @@ ToUnicode
   <figcaption>Fig. 6. Thai lines copied exactly, out of 115, per reader. In readers that ignore <code>/ActualText</code>, the rewrite gets close to XeLaTeX. In readers that use it, the rewrite keeps krilla's scores, while XeLaTeX (no <code>/ActualText</code>) drops to 20 in MuPDF. Where two dots overlap only the top one shows; the numbers are in Fig. 5.</figcaption>
 
   <h2>6. Other scripts</h2>
-  <p>Lines copied exactly. Latin is the DIN 91379 sequences plus a Monégasque line in Libertinus Serif (the case from typst#8767). Devanagari is in Noto Serif Devanagari, Khmer in Khmer Sangam MN. I can't read these scripts; they are only compared with the source text.</p>
+  <p>Lines copied exactly. Latin is the DIN 91379 sequences plus a Monégasque line in Libertinus Serif (the case from typst#8767). Devanagari is in Noto Serif Devanagari, Khmer in Khmer Sangam MN. I checked the Latin lines myself; Devanagari and Khmer are only compared with the source text. Section 8 has every script people reported to Typst, including Arabic, Persian, Urdu and Bengali.</p>
   <div class="scroll"><table id="other"></table></div>
 
   <h2>7. Systematic cases and real text</h2>
@@ -426,6 +426,11 @@ ToUnicode
   </div>
   <div class="scroll"><table class="heat" id="mxLao"></table></div>
   <figcaption>Fig. 11. Lao Wikipedia, <span id="mxNLao"></span> lines in Noto Sans Lao and Lao Sangam MN. Most Lao failures, in every tool and reader, are spaces the reader adds inside words (ຄົ ນ for ຄົນ). Lao Sangam MN draws ◌ໍ + ◌່ as one glyph that the font also reaches from ◌່ alone. The rewrite gives it the ligature text when that completes the cluster, which krilla can do because it knows the cluster. A lookup in the font alone (◌່) would break 5 lines in MuPDF. I can't read Lao; these lines are only compared with the source.</figcaption>
+
+  <h2 id="typst">8. Every script reported to Typst</h2>
+  <p>The cases people posted on typst#4225, #7610, #8767 and krilla#411, each made with Typst main and with Typst main changed to keep each cluster in one text item. The change is a local test, not a pull request. Each cell is lines copied exactly, Typst main → changed. Thai also has rows with krilla's ToUnicode rewrite on top. The first #4225 post used Siddhanta, which isn't free, so that case uses Noto Sans Devanagari.</p>
+  <div class="scroll"><table id="typstAll"></table></div>
+  <figcaption id="typstCap">Fig. 12. Keeping the cluster together fixes the doubling in poppler and MuPDF for Thai and the DIN 91379 lines, fixes Khmer in poppler and PDFium, and helps the Devanagari example. Preview and pypdf read only ToUnicode, so they also need the krilla change: with both, the Thai cases copy exactly in every reader here, except PDFium with Noto Sans Thai, which splits clusters for every producer. The Arabic, Persian and Urdu cases in PDF/UA-1 and PDF/A-2a barely change, so they have another cause. I checked the Thai and Latin lines myself; the others are compared with the source text only.</figcaption>
 
   <h2>Limits</h2>
   <ul class="notes">
@@ -746,6 +751,18 @@ ToUnicode
   DATA.latin.forEach((r, ri) => otb.append(el("tr", {}, el("td", {}, r.label),
     ...OTHER.flatMap(([k]) => OCOLS.map(c => el("td", { class: "num" }, String(DATA[k][ri].cells[READERS.indexOf(c)])))))));
   ot.append(otb);
+
+  /* Section 8 */
+  const TY = DATA.typst, ty = document.getElementById("typstAll");
+  ty.append(el("thead", {}, el("tr", {}, el("th", {}, "Script"), el("th", {}, "Case, font"),
+    ...TY.readers.map(r => el("th", { class: "num" }, r)))));
+  const tyb = el("tbody");
+  TY.rows.forEach(r => tyb.append(el("tr", {},
+    el("td", {}, r.script),
+    el("td", {}, el("div", { class: "pl" }, r.source + (r.extra ? ", " + r.extra : "")), el("div", { class: "fnt" }, r.font)),
+    ...r.cells.map(([a, z, n]) => el("td", { class: "num", style: "white-space: nowrap" }, z === n ? el("b", {}, `${a} → ${z}`) : `${a} → ${z}`, el("span", { class: "muted" }, ` /${n}`))))));
+  ty.append(tyb);
+  document.getElementById("typstCap").append(` Data: typst-4225/results/, run ${TY.run}.`);
 
   /* Section 7 */
   const MX = DATA.mx;

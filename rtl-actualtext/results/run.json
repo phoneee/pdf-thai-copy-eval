@@ -1,9 +1,9 @@
 {
  "study": "rtl-actualtext",
- "id": "20261206-1825-07affeaba",
- "started": "2026-12-06T18:25:44+00:00",
+ "id": "20261206-1958-573a15415",
+ "started": "2026-12-06T19:58:12+00:00",
  "harness": {
-  "commit": "07affeaba",
+  "commit": "573a15415",
   "dirty": false
  },
  "platform": "macOS 27.2.1 arm64",

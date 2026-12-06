@@ -1,4 +1,4 @@
-# rtl-actualtext results, run 20261206-1825-07affeaba
+# rtl-actualtext results, run 20261206-1958-573a15415
 
 PDFs from typst-4225 run `20261206-0450-62e151fde`, rewritten. Lines copied exactly.
 

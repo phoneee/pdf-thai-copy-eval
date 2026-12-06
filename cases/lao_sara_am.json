@@ -1,0 +1,162 @@
+[
+ {
+  "set": "lao_sara_am",
+  "text": "ກັຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EB1 U+0EB3",
+  "id": "lao_sara_am-000"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກິຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EB4 U+0EB3",
+  "id": "lao_sara_am-001"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກີຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EB5 U+0EB3",
+  "id": "lao_sara_am-002"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກືຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EB7 U+0EB3",
+  "id": "lao_sara_am-003"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກົຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EBB U+0EB3",
+  "id": "lao_sara_am-004"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກ໊ຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0ECA U+0EB3",
+  "id": "lao_sara_am-005"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກ໋ຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0ECB U+0EB3",
+  "id": "lao_sara_am-006"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກ໌ຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0ECC U+0EB3",
+  "id": "lao_sara_am-007"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກໍຳ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0ECD U+0EB3",
+  "id": "lao_sara_am-008"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກັໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EB1 U+0ECD U+0EB2",
+  "id": "lao_sara_am-009"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກິໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EB4 U+0ECD U+0EB2",
+  "id": "lao_sara_am-010"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກີໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EB5 U+0ECD U+0EB2",
+  "id": "lao_sara_am-011"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກືໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EB7 U+0ECD U+0EB2",
+  "id": "lao_sara_am-012"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກົໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EBB U+0ECD U+0EB2",
+  "id": "lao_sara_am-013"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກ່ໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EC8 U+0ECD U+0EB2",
+  "id": "lao_sara_am-014"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກ້ໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0EC9 U+0ECD U+0EB2",
+  "id": "lao_sara_am-015"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກ໊ໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0ECA U+0ECD U+0EB2",
+  "id": "lao_sara_am-016"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກ໋ໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0ECB U+0ECD U+0EB2",
+  "id": "lao_sara_am-017"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກ໌ໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0ECC U+0ECD U+0EB2",
+  "id": "lao_sara_am-018"
+ },
+ {
+  "set": "lao_sara_am",
+  "text": "ກໍໍາ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E81 U+0ECD U+0ECD U+0EB2",
+  "id": "lao_sara_am-019"
+ }
+]

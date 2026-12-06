@@ -1,0 +1,218 @@
+[
+ {
+  "set": "thai_sara_am",
+  "text": "กัำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E31 U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-000"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กิำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E34 U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-001"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กีำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E35 U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-002"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กึำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E36 U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-003"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กืำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E37 U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-004"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก็ำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E47 U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-005"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก๊ำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4A U+0E33",
+  "wtt_strict": true,
+  "id": "thai_sara_am-006"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก๋ำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4B U+0E33",
+  "wtt_strict": true,
+  "id": "thai_sara_am-007"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก์ำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4C U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-008"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กํำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4D U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-009"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก๎ำ",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4E U+0E33",
+  "wtt_strict": false,
+  "id": "thai_sara_am-010"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กัํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E31 U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-011"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กิํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E34 U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-012"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กีํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E35 U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-013"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กึํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E36 U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-014"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กืํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E37 U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-015"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก็ํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E47 U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-016"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก่ํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E48 U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-017"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก้ํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E49 U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-018"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก๊ํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4A U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-019"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก๋ํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4B U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-020"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก์ํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4C U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-021"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "กํํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4D U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-022"
+ },
+ {
+  "set": "thai_sara_am",
+  "text": "ก๎ํา",
+  "cons_class": "base",
+  "stack": "HarfBuzz sara-am.tests",
+  "codepoints": "U+0E01 U+0E4E U+0E4D U+0E32",
+  "wtt_strict": false,
+  "id": "thai_sara_am-023"
+ }
+]

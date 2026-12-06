@@ -1,0 +1,386 @@
+[
+ {
+  "set": "lao_matrix",
+  "text": "ກ່",
+  "cons_class": "base",
+  "stack": "T",
+  "codepoints": "U+0E81 U+0EC8",
+  "id": "lao_matrix-000"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກ້",
+  "cons_class": "base",
+  "stack": "T",
+  "codepoints": "U+0E81 U+0EC9",
+  "id": "lao_matrix-001"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກ໊",
+  "cons_class": "base",
+  "stack": "T",
+  "codepoints": "U+0E81 U+0ECA",
+  "id": "lao_matrix-002"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກ໋",
+  "cons_class": "base",
+  "stack": "T",
+  "codepoints": "U+0E81 U+0ECB",
+  "id": "lao_matrix-003"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກັ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E81 U+0EB1",
+  "id": "lao_matrix-004"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກິ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E81 U+0EB4",
+  "id": "lao_matrix-005"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກີ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E81 U+0EB5",
+  "id": "lao_matrix-006"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກຶ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E81 U+0EB6",
+  "id": "lao_matrix-007"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກື",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E81 U+0EB7",
+  "id": "lao_matrix-008"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກົ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E81 U+0EBB",
+  "id": "lao_matrix-009"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກໍ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E81 U+0ECD",
+  "id": "lao_matrix-010"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກັ້",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E81 U+0EB1 U+0EC9",
+  "id": "lao_matrix-011"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກິ່",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E81 U+0EB4 U+0EC8",
+  "id": "lao_matrix-012"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກີ້",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E81 U+0EB5 U+0EC9",
+  "id": "lao_matrix-013"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກຶ່",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E81 U+0EB6 U+0EC8",
+  "id": "lao_matrix-014"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກື້",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E81 U+0EB7 U+0EC9",
+  "id": "lao_matrix-015"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກຸ",
+  "cons_class": "base",
+  "stack": "BV",
+  "codepoints": "U+0E81 U+0EB8",
+  "id": "lao_matrix-016"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກູ",
+  "cons_class": "base",
+  "stack": "BV",
+  "codepoints": "U+0E81 U+0EB9",
+  "id": "lao_matrix-017"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກຼ",
+  "cons_class": "base",
+  "stack": "BV",
+  "codepoints": "U+0E81 U+0EBC",
+  "id": "lao_matrix-018"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກຸ່",
+  "cons_class": "base",
+  "stack": "BV+T",
+  "codepoints": "U+0E81 U+0EB8 U+0EC8",
+  "id": "lao_matrix-019"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກູ້",
+  "cons_class": "base",
+  "stack": "BV+T",
+  "codepoints": "U+0E81 U+0EB9 U+0EC9",
+  "id": "lao_matrix-020"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກຳ",
+  "cons_class": "base",
+  "stack": "AM",
+  "codepoints": "U+0E81 U+0EB3",
+  "id": "lao_matrix-021"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກ່ຳ",
+  "cons_class": "base",
+  "stack": "AM",
+  "codepoints": "U+0E81 U+0EC8 U+0EB3",
+  "id": "lao_matrix-022"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ກ້ຳ",
+  "cons_class": "base",
+  "stack": "AM",
+  "codepoints": "U+0E81 U+0EC9 U+0EB3",
+  "id": "lao_matrix-023"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປ່",
+  "cons_class": "base",
+  "stack": "T",
+  "codepoints": "U+0E9B U+0EC8",
+  "id": "lao_matrix-024"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປ້",
+  "cons_class": "base",
+  "stack": "T",
+  "codepoints": "U+0E9B U+0EC9",
+  "id": "lao_matrix-025"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປ໊",
+  "cons_class": "base",
+  "stack": "T",
+  "codepoints": "U+0E9B U+0ECA",
+  "id": "lao_matrix-026"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປ໋",
+  "cons_class": "base",
+  "stack": "T",
+  "codepoints": "U+0E9B U+0ECB",
+  "id": "lao_matrix-027"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປັ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E9B U+0EB1",
+  "id": "lao_matrix-028"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປິ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E9B U+0EB4",
+  "id": "lao_matrix-029"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປີ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E9B U+0EB5",
+  "id": "lao_matrix-030"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປຶ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E9B U+0EB6",
+  "id": "lao_matrix-031"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປື",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E9B U+0EB7",
+  "id": "lao_matrix-032"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປົ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E9B U+0EBB",
+  "id": "lao_matrix-033"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປໍ",
+  "cons_class": "base",
+  "stack": "AV",
+  "codepoints": "U+0E9B U+0ECD",
+  "id": "lao_matrix-034"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປັ້",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E9B U+0EB1 U+0EC9",
+  "id": "lao_matrix-035"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປິ່",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E9B U+0EB4 U+0EC8",
+  "id": "lao_matrix-036"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປີ້",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E9B U+0EB5 U+0EC9",
+  "id": "lao_matrix-037"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປຶ່",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E9B U+0EB6 U+0EC8",
+  "id": "lao_matrix-038"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປື້",
+  "cons_class": "base",
+  "stack": "AV+T",
+  "codepoints": "U+0E9B U+0EB7 U+0EC9",
+  "id": "lao_matrix-039"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປຸ",
+  "cons_class": "base",
+  "stack": "BV",
+  "codepoints": "U+0E9B U+0EB8",
+  "id": "lao_matrix-040"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປູ",
+  "cons_class": "base",
+  "stack": "BV",
+  "codepoints": "U+0E9B U+0EB9",
+  "id": "lao_matrix-041"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປຼ",
+  "cons_class": "base",
+  "stack": "BV",
+  "codepoints": "U+0E9B U+0EBC",
+  "id": "lao_matrix-042"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປຸ່",
+  "cons_class": "base",
+  "stack": "BV+T",
+  "codepoints": "U+0E9B U+0EB8 U+0EC8",
+  "id": "lao_matrix-043"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປູ້",
+  "cons_class": "base",
+  "stack": "BV+T",
+  "codepoints": "U+0E9B U+0EB9 U+0EC9",
+  "id": "lao_matrix-044"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປຳ",
+  "cons_class": "base",
+  "stack": "AM",
+  "codepoints": "U+0E9B U+0EB3",
+  "id": "lao_matrix-045"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປ່ຳ",
+  "cons_class": "base",
+  "stack": "AM",
+  "codepoints": "U+0E9B U+0EC8 U+0EB3",
+  "id": "lao_matrix-046"
+ },
+ {
+  "set": "lao_matrix",
+  "text": "ປ້ຳ",
+  "cons_class": "base",
+  "stack": "AM",
+  "codepoints": "U+0E9B U+0EC9 U+0EB3",
+  "id": "lao_matrix-047"
+ }
+]

@@ -1,0 +1,1217 @@
+[
+ {
+  "set": "thai_matrix",
+  "text": "ก่",
+  "cons_class": "NC",
+  "stack": "T",
+  "codepoints": "U+0E01 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-000"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ก้",
+  "cons_class": "NC",
+  "stack": "T",
+  "codepoints": "U+0E01 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-001"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ก๊",
+  "cons_class": "NC",
+  "stack": "T",
+  "codepoints": "U+0E01 U+0E4A",
+  "wtt_strict": true,
+  "id": "thai_matrix-002"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ก๋",
+  "cons_class": "NC",
+  "stack": "T",
+  "codepoints": "U+0E01 U+0E4B",
+  "wtt_strict": true,
+  "id": "thai_matrix-003"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ก์",
+  "cons_class": "NC",
+  "stack": "T",
+  "codepoints": "U+0E01 U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-004"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กั",
+  "cons_class": "NC",
+  "stack": "AV",
+  "codepoints": "U+0E01 U+0E31",
+  "wtt_strict": true,
+  "id": "thai_matrix-005"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กิ",
+  "cons_class": "NC",
+  "stack": "AV",
+  "codepoints": "U+0E01 U+0E34",
+  "wtt_strict": true,
+  "id": "thai_matrix-006"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กี",
+  "cons_class": "NC",
+  "stack": "AV",
+  "codepoints": "U+0E01 U+0E35",
+  "wtt_strict": true,
+  "id": "thai_matrix-007"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กึ",
+  "cons_class": "NC",
+  "stack": "AV",
+  "codepoints": "U+0E01 U+0E36",
+  "wtt_strict": true,
+  "id": "thai_matrix-008"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กื",
+  "cons_class": "NC",
+  "stack": "AV",
+  "codepoints": "U+0E01 U+0E37",
+  "wtt_strict": true,
+  "id": "thai_matrix-009"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ก็",
+  "cons_class": "NC",
+  "stack": "AV",
+  "codepoints": "U+0E01 U+0E47",
+  "wtt_strict": true,
+  "id": "thai_matrix-010"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กํ",
+  "cons_class": "NC",
+  "stack": "AV",
+  "codepoints": "U+0E01 U+0E4D",
+  "wtt_strict": true,
+  "id": "thai_matrix-011"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ก๎",
+  "cons_class": "NC",
+  "stack": "AV",
+  "codepoints": "U+0E01 U+0E4E",
+  "wtt_strict": true,
+  "id": "thai_matrix-012"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กั้",
+  "cons_class": "NC",
+  "stack": "AV+T",
+  "codepoints": "U+0E01 U+0E31 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-013"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กิ่",
+  "cons_class": "NC",
+  "stack": "AV+T",
+  "codepoints": "U+0E01 U+0E34 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-014"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กี้",
+  "cons_class": "NC",
+  "stack": "AV+T",
+  "codepoints": "U+0E01 U+0E35 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-015"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กึ่",
+  "cons_class": "NC",
+  "stack": "AV+T",
+  "codepoints": "U+0E01 U+0E36 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-016"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กื้",
+  "cons_class": "NC",
+  "stack": "AV+T",
+  "codepoints": "U+0E01 U+0E37 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-017"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กิ์",
+  "cons_class": "NC",
+  "stack": "AV+T",
+  "codepoints": "U+0E01 U+0E34 U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-018"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กุ",
+  "cons_class": "NC",
+  "stack": "BV",
+  "codepoints": "U+0E01 U+0E38",
+  "wtt_strict": true,
+  "id": "thai_matrix-019"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กู",
+  "cons_class": "NC",
+  "stack": "BV",
+  "codepoints": "U+0E01 U+0E39",
+  "wtt_strict": true,
+  "id": "thai_matrix-020"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กฺ",
+  "cons_class": "NC",
+  "stack": "BV",
+  "codepoints": "U+0E01 U+0E3A",
+  "wtt_strict": true,
+  "id": "thai_matrix-021"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กุ่",
+  "cons_class": "NC",
+  "stack": "BV+T",
+  "codepoints": "U+0E01 U+0E38 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-022"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กู้",
+  "cons_class": "NC",
+  "stack": "BV+T",
+  "codepoints": "U+0E01 U+0E39 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-023"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "กำ",
+  "cons_class": "NC",
+  "stack": "AM",
+  "codepoints": "U+0E01 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-024"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ก่ำ",
+  "cons_class": "NC",
+  "stack": "AM",
+  "codepoints": "U+0E01 U+0E48 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-025"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ก้ำ",
+  "cons_class": "NC",
+  "stack": "AM",
+  "codepoints": "U+0E01 U+0E49 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-026"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป่",
+  "cons_class": "AC",
+  "stack": "T",
+  "codepoints": "U+0E1B U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-027"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป้",
+  "cons_class": "AC",
+  "stack": "T",
+  "codepoints": "U+0E1B U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-028"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป๊",
+  "cons_class": "AC",
+  "stack": "T",
+  "codepoints": "U+0E1B U+0E4A",
+  "wtt_strict": true,
+  "id": "thai_matrix-029"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป๋",
+  "cons_class": "AC",
+  "stack": "T",
+  "codepoints": "U+0E1B U+0E4B",
+  "wtt_strict": true,
+  "id": "thai_matrix-030"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป์",
+  "cons_class": "AC",
+  "stack": "T",
+  "codepoints": "U+0E1B U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-031"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปั",
+  "cons_class": "AC",
+  "stack": "AV",
+  "codepoints": "U+0E1B U+0E31",
+  "wtt_strict": true,
+  "id": "thai_matrix-032"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปิ",
+  "cons_class": "AC",
+  "stack": "AV",
+  "codepoints": "U+0E1B U+0E34",
+  "wtt_strict": true,
+  "id": "thai_matrix-033"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปี",
+  "cons_class": "AC",
+  "stack": "AV",
+  "codepoints": "U+0E1B U+0E35",
+  "wtt_strict": true,
+  "id": "thai_matrix-034"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปึ",
+  "cons_class": "AC",
+  "stack": "AV",
+  "codepoints": "U+0E1B U+0E36",
+  "wtt_strict": true,
+  "id": "thai_matrix-035"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปื",
+  "cons_class": "AC",
+  "stack": "AV",
+  "codepoints": "U+0E1B U+0E37",
+  "wtt_strict": true,
+  "id": "thai_matrix-036"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป็",
+  "cons_class": "AC",
+  "stack": "AV",
+  "codepoints": "U+0E1B U+0E47",
+  "wtt_strict": true,
+  "id": "thai_matrix-037"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปํ",
+  "cons_class": "AC",
+  "stack": "AV",
+  "codepoints": "U+0E1B U+0E4D",
+  "wtt_strict": true,
+  "id": "thai_matrix-038"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป๎",
+  "cons_class": "AC",
+  "stack": "AV",
+  "codepoints": "U+0E1B U+0E4E",
+  "wtt_strict": true,
+  "id": "thai_matrix-039"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปั้",
+  "cons_class": "AC",
+  "stack": "AV+T",
+  "codepoints": "U+0E1B U+0E31 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-040"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปิ่",
+  "cons_class": "AC",
+  "stack": "AV+T",
+  "codepoints": "U+0E1B U+0E34 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-041"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปี้",
+  "cons_class": "AC",
+  "stack": "AV+T",
+  "codepoints": "U+0E1B U+0E35 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-042"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปึ่",
+  "cons_class": "AC",
+  "stack": "AV+T",
+  "codepoints": "U+0E1B U+0E36 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-043"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปื้",
+  "cons_class": "AC",
+  "stack": "AV+T",
+  "codepoints": "U+0E1B U+0E37 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-044"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปิ์",
+  "cons_class": "AC",
+  "stack": "AV+T",
+  "codepoints": "U+0E1B U+0E34 U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-045"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปุ",
+  "cons_class": "AC",
+  "stack": "BV",
+  "codepoints": "U+0E1B U+0E38",
+  "wtt_strict": true,
+  "id": "thai_matrix-046"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปู",
+  "cons_class": "AC",
+  "stack": "BV",
+  "codepoints": "U+0E1B U+0E39",
+  "wtt_strict": true,
+  "id": "thai_matrix-047"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปฺ",
+  "cons_class": "AC",
+  "stack": "BV",
+  "codepoints": "U+0E1B U+0E3A",
+  "wtt_strict": true,
+  "id": "thai_matrix-048"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปุ่",
+  "cons_class": "AC",
+  "stack": "BV+T",
+  "codepoints": "U+0E1B U+0E38 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-049"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปู้",
+  "cons_class": "AC",
+  "stack": "BV+T",
+  "codepoints": "U+0E1B U+0E39 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-050"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ปำ",
+  "cons_class": "AC",
+  "stack": "AM",
+  "codepoints": "U+0E1B U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-051"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป่ำ",
+  "cons_class": "AC",
+  "stack": "AM",
+  "codepoints": "U+0E1B U+0E48 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-052"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ป้ำ",
+  "cons_class": "AC",
+  "stack": "AM",
+  "codepoints": "U+0E1B U+0E49 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-053"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ่",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "T",
+  "codepoints": "U+0E2C U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-054"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ้",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "T",
+  "codepoints": "U+0E2C U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-055"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ๊",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "T",
+  "codepoints": "U+0E2C U+0E4A",
+  "wtt_strict": true,
+  "id": "thai_matrix-056"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ๋",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "T",
+  "codepoints": "U+0E2C U+0E4B",
+  "wtt_strict": true,
+  "id": "thai_matrix-057"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ์",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "T",
+  "codepoints": "U+0E2C U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-058"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬั",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV",
+  "codepoints": "U+0E2C U+0E31",
+  "wtt_strict": true,
+  "id": "thai_matrix-059"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬิ",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV",
+  "codepoints": "U+0E2C U+0E34",
+  "wtt_strict": true,
+  "id": "thai_matrix-060"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬี",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV",
+  "codepoints": "U+0E2C U+0E35",
+  "wtt_strict": true,
+  "id": "thai_matrix-061"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬึ",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV",
+  "codepoints": "U+0E2C U+0E36",
+  "wtt_strict": true,
+  "id": "thai_matrix-062"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬื",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV",
+  "codepoints": "U+0E2C U+0E37",
+  "wtt_strict": true,
+  "id": "thai_matrix-063"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ็",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV",
+  "codepoints": "U+0E2C U+0E47",
+  "wtt_strict": true,
+  "id": "thai_matrix-064"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬํ",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV",
+  "codepoints": "U+0E2C U+0E4D",
+  "wtt_strict": true,
+  "id": "thai_matrix-065"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ๎",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV",
+  "codepoints": "U+0E2C U+0E4E",
+  "wtt_strict": true,
+  "id": "thai_matrix-066"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬั้",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV+T",
+  "codepoints": "U+0E2C U+0E31 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-067"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬิ่",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV+T",
+  "codepoints": "U+0E2C U+0E34 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-068"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬี้",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV+T",
+  "codepoints": "U+0E2C U+0E35 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-069"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬึ่",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV+T",
+  "codepoints": "U+0E2C U+0E36 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-070"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬื้",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV+T",
+  "codepoints": "U+0E2C U+0E37 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-071"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬิ์",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AV+T",
+  "codepoints": "U+0E2C U+0E34 U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-072"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬุ",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "BV",
+  "codepoints": "U+0E2C U+0E38",
+  "wtt_strict": true,
+  "id": "thai_matrix-073"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬู",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "BV",
+  "codepoints": "U+0E2C U+0E39",
+  "wtt_strict": true,
+  "id": "thai_matrix-074"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬฺ",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "BV",
+  "codepoints": "U+0E2C U+0E3A",
+  "wtt_strict": true,
+  "id": "thai_matrix-075"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬุ่",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "BV+T",
+  "codepoints": "U+0E2C U+0E38 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-076"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬู้",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "BV+T",
+  "codepoints": "U+0E2C U+0E39 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-077"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬำ",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AM",
+  "codepoints": "U+0E2C U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-078"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ่ำ",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AM",
+  "codepoints": "U+0E2C U+0E48 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-079"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฬ้ำ",
+  "cons_class": "NC, tall (AC commented out in HarfBuzz)",
+  "stack": "AM",
+  "codepoints": "U+0E2C U+0E49 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-080"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ่",
+  "cons_class": "RC",
+  "stack": "T",
+  "codepoints": "U+0E0D U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-081"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ้",
+  "cons_class": "RC",
+  "stack": "T",
+  "codepoints": "U+0E0D U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-082"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ๊",
+  "cons_class": "RC",
+  "stack": "T",
+  "codepoints": "U+0E0D U+0E4A",
+  "wtt_strict": true,
+  "id": "thai_matrix-083"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ๋",
+  "cons_class": "RC",
+  "stack": "T",
+  "codepoints": "U+0E0D U+0E4B",
+  "wtt_strict": true,
+  "id": "thai_matrix-084"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ์",
+  "cons_class": "RC",
+  "stack": "T",
+  "codepoints": "U+0E0D U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-085"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญั",
+  "cons_class": "RC",
+  "stack": "AV",
+  "codepoints": "U+0E0D U+0E31",
+  "wtt_strict": true,
+  "id": "thai_matrix-086"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญิ",
+  "cons_class": "RC",
+  "stack": "AV",
+  "codepoints": "U+0E0D U+0E34",
+  "wtt_strict": true,
+  "id": "thai_matrix-087"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญี",
+  "cons_class": "RC",
+  "stack": "AV",
+  "codepoints": "U+0E0D U+0E35",
+  "wtt_strict": true,
+  "id": "thai_matrix-088"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญึ",
+  "cons_class": "RC",
+  "stack": "AV",
+  "codepoints": "U+0E0D U+0E36",
+  "wtt_strict": true,
+  "id": "thai_matrix-089"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญื",
+  "cons_class": "RC",
+  "stack": "AV",
+  "codepoints": "U+0E0D U+0E37",
+  "wtt_strict": true,
+  "id": "thai_matrix-090"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ็",
+  "cons_class": "RC",
+  "stack": "AV",
+  "codepoints": "U+0E0D U+0E47",
+  "wtt_strict": true,
+  "id": "thai_matrix-091"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญํ",
+  "cons_class": "RC",
+  "stack": "AV",
+  "codepoints": "U+0E0D U+0E4D",
+  "wtt_strict": true,
+  "id": "thai_matrix-092"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ๎",
+  "cons_class": "RC",
+  "stack": "AV",
+  "codepoints": "U+0E0D U+0E4E",
+  "wtt_strict": true,
+  "id": "thai_matrix-093"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญั้",
+  "cons_class": "RC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0D U+0E31 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-094"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญิ่",
+  "cons_class": "RC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0D U+0E34 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-095"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญี้",
+  "cons_class": "RC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0D U+0E35 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-096"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญึ่",
+  "cons_class": "RC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0D U+0E36 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-097"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญื้",
+  "cons_class": "RC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0D U+0E37 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-098"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญิ์",
+  "cons_class": "RC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0D U+0E34 U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-099"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญุ",
+  "cons_class": "RC",
+  "stack": "BV",
+  "codepoints": "U+0E0D U+0E38",
+  "wtt_strict": true,
+  "id": "thai_matrix-100"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญู",
+  "cons_class": "RC",
+  "stack": "BV",
+  "codepoints": "U+0E0D U+0E39",
+  "wtt_strict": true,
+  "id": "thai_matrix-101"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญฺ",
+  "cons_class": "RC",
+  "stack": "BV",
+  "codepoints": "U+0E0D U+0E3A",
+  "wtt_strict": true,
+  "id": "thai_matrix-102"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญุ่",
+  "cons_class": "RC",
+  "stack": "BV+T",
+  "codepoints": "U+0E0D U+0E38 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-103"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญู้",
+  "cons_class": "RC",
+  "stack": "BV+T",
+  "codepoints": "U+0E0D U+0E39 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-104"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญำ",
+  "cons_class": "RC",
+  "stack": "AM",
+  "codepoints": "U+0E0D U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-105"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ่ำ",
+  "cons_class": "RC",
+  "stack": "AM",
+  "codepoints": "U+0E0D U+0E48 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-106"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ญ้ำ",
+  "cons_class": "RC",
+  "stack": "AM",
+  "codepoints": "U+0E0D U+0E49 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-107"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ่",
+  "cons_class": "DC",
+  "stack": "T",
+  "codepoints": "U+0E0E U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-108"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ้",
+  "cons_class": "DC",
+  "stack": "T",
+  "codepoints": "U+0E0E U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-109"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ๊",
+  "cons_class": "DC",
+  "stack": "T",
+  "codepoints": "U+0E0E U+0E4A",
+  "wtt_strict": true,
+  "id": "thai_matrix-110"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ๋",
+  "cons_class": "DC",
+  "stack": "T",
+  "codepoints": "U+0E0E U+0E4B",
+  "wtt_strict": true,
+  "id": "thai_matrix-111"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ์",
+  "cons_class": "DC",
+  "stack": "T",
+  "codepoints": "U+0E0E U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-112"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎั",
+  "cons_class": "DC",
+  "stack": "AV",
+  "codepoints": "U+0E0E U+0E31",
+  "wtt_strict": true,
+  "id": "thai_matrix-113"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎิ",
+  "cons_class": "DC",
+  "stack": "AV",
+  "codepoints": "U+0E0E U+0E34",
+  "wtt_strict": true,
+  "id": "thai_matrix-114"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎี",
+  "cons_class": "DC",
+  "stack": "AV",
+  "codepoints": "U+0E0E U+0E35",
+  "wtt_strict": true,
+  "id": "thai_matrix-115"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎึ",
+  "cons_class": "DC",
+  "stack": "AV",
+  "codepoints": "U+0E0E U+0E36",
+  "wtt_strict": true,
+  "id": "thai_matrix-116"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎื",
+  "cons_class": "DC",
+  "stack": "AV",
+  "codepoints": "U+0E0E U+0E37",
+  "wtt_strict": true,
+  "id": "thai_matrix-117"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ็",
+  "cons_class": "DC",
+  "stack": "AV",
+  "codepoints": "U+0E0E U+0E47",
+  "wtt_strict": true,
+  "id": "thai_matrix-118"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎํ",
+  "cons_class": "DC",
+  "stack": "AV",
+  "codepoints": "U+0E0E U+0E4D",
+  "wtt_strict": true,
+  "id": "thai_matrix-119"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ๎",
+  "cons_class": "DC",
+  "stack": "AV",
+  "codepoints": "U+0E0E U+0E4E",
+  "wtt_strict": true,
+  "id": "thai_matrix-120"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎั้",
+  "cons_class": "DC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0E U+0E31 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-121"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎิ่",
+  "cons_class": "DC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0E U+0E34 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-122"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎี้",
+  "cons_class": "DC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0E U+0E35 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-123"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎึ่",
+  "cons_class": "DC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0E U+0E36 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-124"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎื้",
+  "cons_class": "DC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0E U+0E37 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-125"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎิ์",
+  "cons_class": "DC",
+  "stack": "AV+T",
+  "codepoints": "U+0E0E U+0E34 U+0E4C",
+  "wtt_strict": true,
+  "id": "thai_matrix-126"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎุ",
+  "cons_class": "DC",
+  "stack": "BV",
+  "codepoints": "U+0E0E U+0E38",
+  "wtt_strict": true,
+  "id": "thai_matrix-127"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎู",
+  "cons_class": "DC",
+  "stack": "BV",
+  "codepoints": "U+0E0E U+0E39",
+  "wtt_strict": true,
+  "id": "thai_matrix-128"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎฺ",
+  "cons_class": "DC",
+  "stack": "BV",
+  "codepoints": "U+0E0E U+0E3A",
+  "wtt_strict": true,
+  "id": "thai_matrix-129"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎุ่",
+  "cons_class": "DC",
+  "stack": "BV+T",
+  "codepoints": "U+0E0E U+0E38 U+0E48",
+  "wtt_strict": true,
+  "id": "thai_matrix-130"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎู้",
+  "cons_class": "DC",
+  "stack": "BV+T",
+  "codepoints": "U+0E0E U+0E39 U+0E49",
+  "wtt_strict": true,
+  "id": "thai_matrix-131"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎำ",
+  "cons_class": "DC",
+  "stack": "AM",
+  "codepoints": "U+0E0E U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-132"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ่ำ",
+  "cons_class": "DC",
+  "stack": "AM",
+  "codepoints": "U+0E0E U+0E48 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-133"
+ },
+ {
+  "set": "thai_matrix",
+  "text": "ฎ้ำ",
+  "cons_class": "DC",
+  "stack": "AM",
+  "codepoints": "U+0E0E U+0E49 U+0E33",
+  "wtt_strict": true,
+  "id": "thai_matrix-134"
+ }
+]

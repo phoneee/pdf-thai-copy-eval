@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thai PDF Copy Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Sans+Thai+Looped:wght@400;600&family=Noto+Sans+Lao:wght@400;600&family=Noto+Sans+Mono&display=swap">
+<style>
+:root {
+  --bg: #fcfcfb; --surface: #ffffff; --ink: #0b0b0b; --ink-2: #52514e; --ink-3: #6f6e69;
+  --rule: #e1e0d9; --rule-strong: #c9c8c0;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a;
+  --good: #0ca30c; --bad: #d03b3b; --bad-tint: rgba(208, 59, 59, .14);
+  --q0: #cde2fb; --q1: #b7d3f6; --q2: #9ec5f4; --q3: #6da7ec; --q4: #3987e5;
+  --q5: #2a78d6; --q6: #256abf; --q7: #184f95; --q8: #0d366b;
+  --qi-lo: #0b0b0b; --qi-hi: #ffffff;
+  --paper: #ffffff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1a1a19; --surface: #222220; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #9a998f;
+    --rule: #2c2c2a; --rule-strong: #3d3d3a;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70;
+    --bad-tint: rgba(208, 59, 59, .28);
+    --q0: #0d366b; --q1: #104281; --q2: #184f95; --q3: #256abf; --q4: #3987e5;
+    --q5: #6da7ec; --q6: #9ec5f4; --q7: #b7d3f6; --q8: #cde2fb;
+    --qi-lo: #f0efec; --qi-hi: #0b0b0b;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1a1a19; --surface: #222220; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #9a998f;
+  --rule: #2c2c2a; --rule-strong: #3d3d3a;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70;
+  --bad-tint: rgba(208, 59, 59, .28);
+  --q0: #0d366b; --q1: #104281; --q2: #184f95; --q3: #256abf; --q4: #3987e5;
+  --q5: #6da7ec; --q6: #9ec5f4; --q7: #b7d3f6; --q8: #cde2fb;
+  --qi-lo: #f0efec; --qi-hi: #0b0b0b;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.55 "Noto Sans", "Noto Sans Thai Looped", "Noto Sans Lao", system-ui, sans-serif;
+}
+main { max-width: 1080px; margin: 0 auto; padding: 40px 16px 80px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 14px; font-weight: 600; letter-spacing: -.01em; }
+h2 { font-size: 21px; margin: 56px 0 8px; font-weight: 600; }
+h3 { font-size: 16px; margin: 28px 0 8px; font-weight: 600; }
+p, li { max-width: 74ch; }
+.eyebrow { color: var(--ink-2); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+.lead { font-size: 18px; color: var(--ink-2); }
+.th { font-family: "Noto Sans Thai Looped", sans-serif; }
+code, .mono { font-family: "Noto Sans Mono", ui-monospace, Menlo, monospace; font-size: .88em; }
+a { color: var(--s1); }
+.muted { color: var(--ink-2); }
+.small { font-size: 13px; }
+
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 28px 0 8px; }
+.tile { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px; }
+.tile .k { font-size: 13px; color: var(--ink-2); }
+.tile .v { font-size: 34px; font-weight: 600; line-height: 1.1; margin-top: 6px; }
+.tile .v span { font-size: 15px; font-weight: 400; color: var(--ink-2); }
+.tile.hl { border-color: var(--s1); }
+@media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.answers { padding-left: 20px; }
+.answers li { margin: 6px 0; }
+
+figure { margin: 18px 0 0; }
+figcaption { color: var(--ink-2); font-size: 14px; margin-top: 10px; max-width: 80ch; }
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: middle; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+thead th { font-size: 13px; font-weight: 600; color: var(--ink-2); border-bottom: 1px solid var(--rule-strong); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Fig 1 */
+.real { display: grid; grid-template-columns: 9em repeat(2, minmax(0, 1fr)); gap: 10px 14px; align-items: start; }
+.real .rh { font-weight: 600; font-size: 14px; padding-top: 6px; }
+.real .rh span { display: block; font-weight: 400; color: var(--ink-2); font-size: 13px; }
+.real .ch { font-size: 13px; font-weight: 600; color: var(--ink-2); border-bottom: 1px solid var(--rule-strong); padding-bottom: 4px; }
+.real img { display: block; width: 100%; height: auto; border: 1px solid var(--rule-strong); border-radius: 6px; }
+.real .clip { font-family: "Noto Sans Thai Looped", sans-serif; font-size: 16px; line-height: 1.7; margin-top: 6px; }
+.real .clip .k { font-family: inherit; font-size: 12px; color: var(--ink-2); }
+@media (max-width: 760px) { .real { grid-template-columns: 1fr; } .real .ch { display: none; } .real .rh { padding-top: 14px; } }
+
+/* Fig 2 */
+.copy td:first-child { width: 1%; }
+.copy td.txt { width: 30%; }
+.copy .pl { font-weight: 600; font-size: 14px; margin-bottom: 4px; white-space: nowrap; }
+.copy td.txt { font-family: "Noto Sans Thai Looped", sans-serif; font-size: 17px; min-width: 12em; }
+.crop { display: block; box-sizing: content-box; background: var(--paper); border: 1px solid var(--rule-strong); border-radius: 4px; max-width: none; }
+.src { font-family: "Noto Sans Thai Looped", sans-serif; font-size: 20px; }
+mark { background: var(--bad-tint); color: inherit; border-bottom: 2px solid var(--bad); border-radius: 2px; padding: 0 1px; }
+mark.miss { padding: 0 3px; }
+.st { display: inline-block; width: 1.3em; font-weight: 600; }
+.st.ok { color: var(--good); } .st.no { color: var(--bad); }
+
+/* Fig 3 */
+.gl { margin: 22px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); }
+.gl .src { font-size: 20px; }
+.gl .src b { font-family: "Noto Sans", sans-serif; font-size: 14px; color: var(--ink-3); margin-right: 8px; }
+.gl .gloss { color: var(--ink-2); font-size: 14px; }
+.strip { display: flex; flex-wrap: wrap; gap: 4px; margin: 10px 0 8px; align-items: flex-start; }
+.cl { border: 1px solid var(--rule-strong); border-radius: 6px; padding: 4px 3px 2px; background: var(--surface); }
+.cl.bad { border-color: var(--bad); background: var(--bad-tint); }
+.cl svg, .key .sp { display: block; margin: 0 auto; color: var(--ink); }
+.cl .tag, .key .tag { font-size: 10.5px; line-height: 14px; height: 14px; color: var(--ink-3); text-align: center; white-space: nowrap; }
+.cl .gs { display: flex; gap: 3px; border-top: 1px dashed var(--rule-strong); margin-top: 2px; padding-top: 2px; }
+.gc { text-align: center; min-width: 24px; }
+.gc svg { color: var(--ink-2); }
+.gc .e, .key .e { font-family: "Noto Sans Thai Looped", sans-serif; font-size: 14px; line-height: 21px; height: 21px; white-space: nowrap; }
+.gc .e.none { font-family: "Noto Sans", sans-serif; font-size: 11px; color: var(--ink-3); }
+.gc .e.wrong { color: var(--bad); font-weight: 600; }
+.gc .e.none.wrong { color: var(--bad); }
+.gc .e.r { color: var(--ink-2); }
+.gc .n, .key .n { font-size: 10px; line-height: 13px; height: 13px; color: var(--ink-3); white-space: nowrap; }
+.key { font-size: 11px; color: var(--ink-3); text-align: right; padding: 5px 4px 2px 0; }
+.key .e { font-family: "Noto Sans", sans-serif; font-size: 11px; }
+.key .gsp { border-top: 1px dashed transparent; margin-top: 2px; padding-top: 2px; }
+.glcopy { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 2px 12px; align-items: baseline; }
+.glcopy .k { font-size: 13px; color: var(--ink-2); }
+.glcopy .t { font-family: "Noto Sans Thai Looped", sans-serif; font-size: 17px; }
+@media (max-width: 760px) { .glcopy { grid-template-columns: 1fr; } .glcopy .t { margin-bottom: 6px; } }
+
+/* Fig 4 */
+.mech { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.mech .panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 14px 6px; }
+.mech h3 { margin: 0 0 4px; font-size: 15px; }
+.mech svg { width: 100%; height: auto; display: block; color: var(--ink); }
+@media (max-width: 760px) { .mech { grid-template-columns: 1fr; } }
+
+/* Fig 5 */
+.ctrl { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 8px; overflow: hidden; margin: 6px 0 12px; }
+.ctrl button { font: inherit; font-size: 14px; background: transparent; color: var(--ink-2); border: 0; padding: 6px 12px; cursor: pointer; }
+.ctrl button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.heat td.cell { text-align: center; font-variant-numeric: tabular-nums; font-size: 14px; padding: 0; border-bottom: 2px solid var(--bg); border-right: 2px solid var(--bg); }
+.heat td.cell div { padding: 8px 4px; border-radius: 3px; }
+.heat td.cell:hover div, .heat td.cell:focus div { outline: 2px solid var(--ink); outline-offset: -2px; }
+.heat td.cell:focus { outline: none; }
+.heat .div { border-left: 3px solid var(--bg); }
+.heat td.div div { box-shadow: -3px 0 0 var(--ink-3); }
+.heat thead th { text-align: center; }
+.heat thead th:first-child { text-align: left; }
+.heat tr.group td { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); padding-top: 14px; border-bottom: 1px solid var(--rule); }
+.heat .prop td:first-child { font-weight: 600; }
+.qscale { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); margin-top: 10px; }
+.qscale i { display: inline-block; width: 22px; height: 12px; border-radius: 2px; }
+
+/* Fig 6 */
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; color: var(--ink-2); margin: 4px 0 6px; }
+.legend span.ring::before { background: transparent; border: 2px solid var(--c); width: 8px; height: 8px; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; background: var(--c); vertical-align: -1px; }
+#dots { width: 100%; height: auto; display: block; }
+#dots text { fill: var(--ink-2); font-size: 13px; }
+#dots .rowhit { fill: transparent; }
+#dots .rowhit:hover, #dots .rowhit:focus { fill: var(--rule); outline: none; }
+
+#tip { position: fixed; pointer-events: none; z-index: 10; background: var(--surface); color: var(--ink); border: 1px solid var(--rule-strong);
+  border-radius: 8px; padding: 8px 10px; font-size: 13px; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: none; max-width: 280px; }
+#tip .t { color: var(--ink-2); margin-bottom: 4px; }
+#tip .r { display: flex; align-items: center; gap: 8px; }
+#tip .r b { font-variant-numeric: tabular-nums; min-width: 3.2em; }
+#tip .r i { display: inline-block; width: 12px; height: 2px; background: var(--c); }
+
+.notes li { margin: 8px 0; }
+#fresh { width: 100%; height: auto; display: block; }
+#fresh text { fill: var(--ink-2); font-size: 13px; }
+#fresh .rowhit { fill: transparent; }
+#fresh .rowhit:hover, #fresh .rowhit:focus { fill: var(--rule); outline: none; }
+.ex td.txt { font-family: "Noto Sans Thai Looped", sans-serif; font-size: 17px; }
+.ex td:first-child { white-space: nowrap; font-size: 14px; }
+.reg td.bad { color: var(--bad); font-weight: 600; }
+.status td:first-child { white-space: nowrap; font-weight: 600; }
+.status td.res b { color: var(--good); } .status td.res b.no { color: var(--ink-3); }
+.copy td.two div + div { margin-top: 4px; padding-top: 4px; border-top: 1px dashed var(--rule); }
+.copy .fnt { font-weight: 400; color: var(--ink-2); font-size: 13px; white-space: nowrap; }
+pre.ops { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 12px; overflow-x: auto; font-size: 13px; line-height: 1.6; }
+pre.ops .th { font-size: 15px; }
+.opsgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.opsgrid pre { margin: 0; }
+@media (max-width: 760px) { .opsgrid { grid-template-columns: 1fr; } }
+pre.ops i { font-style: normal; color: var(--bad); font-weight: 600; }
+pre.versions { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 12px; overflow-x: auto; font-size: 12.5px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">krilla#411 · measurement, not a guess</div>
+  <h1>How PDF producers map Thai glyphs to text, and what you get when you copy it</h1>
+  <p class="lead">The question on krilla#411: how do LibreOffice and LaTeX handle a glyph whose text depends on context, and do they modify the font to do it? Same Thai text, 5 fonts, 13 producer setups (krilla main and krilla 0.8.2 among them), 8 text readers. A line counts only if the extracted text equals the typed text exactly. Sections 1 to 6 use a hand-written corpus; section 7 repeats the comparison on cases derived from HarfBuzz's Thai shaper, on Thai and Lao Wikipedia text, and with PDF/A-2u and PDF/UA-1.</p>
+
+  <div class="tiles" id="tiles" aria-label="Exact Thai lines in PDFKit (Preview), out of 115"></div>
+  <p class="small muted">Tiles: exact lines out of 115 (23 lines × 5 Thai fonts) as read by PDFKit, the text layer of Preview and Safari.</p>
+
+  <h3>Short answer</h3>
+  <ol class="answers">
+    <li><b>Nobody modifies the font.</b> Matching every embedded glyph outline against the original font, LibreOffice, XeLaTeX, LuaLaTeX, Chrome and Quartz emit 0 glyphs under a second code. Only my fork does.</li>
+    <li><b>LibreOffice 26.8 breaks the same way krilla does.</b> It writes the same ToUnicode entries (the cluster text goes on the first glyph, first use wins) and relies on <code>/ActualText</code>. Readers that ignore <code>/ActualText</code> get the same wrong text from both.</li>
+    <li><b>XeLaTeX copies well without <code>/ActualText</code>.</b> xdvipdfmx gives each glyph its own character (reverse cmap, then reverse GSUB, PUA last).</li>
+    <li><b>The difference that matters is the ToUnicode policy, not font modification.</b> Rewriting only the ToUnicode entries of glyphs krilla already wraps in <code>/ActualText</code> takes Preview from 6 to 86 of 115, with no change in MuPDF, PDFium or poppler (simulated on krilla's own PDFs). On Thai Wikipedia text: 1% → 74% of lines exact in Preview, 98% if SARA AM counts as equal.</li>
+    <li><b>PDF/A-2u and PDF/UA-1 make it worse today.</b> They give every glyph of a cluster the whole cluster text: 0% exact in Preview, Firefox and pypdf, and 5% in MuPDF through a MuPDF bug. The same rewrite fixes both (section 7).</li>
+  </ol>
+
+  <h2 id="thread">0. The cases posted on this issue, re-run</h2>
+  <p>Every case from the thread, re-run on 5 December 2026 against current krilla main (<code>b34af92</code>), krilla main with the ToUnicode rewrite, the fork, and Typst 0.15.1. Read with PDFKit (Preview), pdf.js 6.5.438 (Firefox), PDFium (Chrome), poppler (<code>pdftotext</code>) and MuPDF. Built by <code>thread_cases.py</code> in the harness.</p>
+  <div class="scroll"><table class="status">
+    <thead><tr><th>Posted by</th><th>Case</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td>issue report</td><td><span class="th">ตำ</span> drawn after a standalone <span class="th">า</span> copies as <span class="th">ตำา</span> in Preview and Firefox</td><td class="res"><b>Reproduced</b> on current main in all 5 fonts (Fig. A)</td></tr>
+      <tr><td>LaurenzV</td><td>How do LibreOffice and LaTeX handle it, and do they modify the font?</td><td class="res"><b>Answered</b> in the short answer above and sections 3 to 7. Current main writes the same content, font and ToUnicode streams as the <code>67b44f7</code> build behind them, for all 10 corpus fonts; only the object order differs.</td></tr>
+      <tr><td>megacare-dev</td><td>Typst doubles part of a syllable in <code>pdftotext</code></td><td class="res"><b>Reproduced</b> exactly, with every font and word named. The cause is in Typst (Fig. B and C)</td></tr>
+      <tr><td>khaledhosny</td><td>Type3 glyphs for mappings ToUnicode can't express</td><td class="res"><b class="no">Not tested</b>. Where it would matter: see Limits</td></tr>
+    </tbody>
+  </table></div>
+  <div id="threadIssue"></div>
+  <div id="threadMega"></div>
+  <figure>
+    <div class="opsgrid" role="img" aria-label="Content stream of the first word: Typst draws the tone mark outside the ActualText span, krilla main inside it">
+<pre class="ops"><b>Typst 0.15.1</b>
+BT
+  Tj &lt;1&gt;              <span class="th">ก</span>
+  BDC /ActualText (<span class="th">ซึ่</span>)
+    TJ &lt;2&gt; &lt;3&gt;        <span class="th">ซ ◌ึ</span>
+  EMC
+ET
+BT
+  TJ &lt;4&gt;              <span class="th">◌่</span>  <i>outside the span</i>
+ET
+
+ToUnicode
+  1 → <span class="th">ก</span>   2 → <span class="th">ซึ่</span>   3 → none   <i>4 → <span class="th">ซึ่</span></i></pre>
+<pre class="ops"><b>krilla main, same font and text</b>
+BT
+  Tj &lt;1&gt;              <span class="th">ก</span>
+  BDC /ActualText (<span class="th">ซึ่</span>)
+    TJ &lt;2&gt; &lt;3&gt;        <span class="th">ซ ◌ึ</span>
+    TJ &lt;4&gt;            <span class="th">◌่</span>
+  EMC
+ET
+
+
+
+ToUnicode
+  1 → <span class="th">ก</span>   2 → <span class="th">ซึ่</span>   3 → none   4 → none</pre>
+    </div>
+    <figcaption>Fig. C. The first word of megacare-dev's line in Niramit, from the two PDFs' content streams (text operators only). Typst hands the tone mark ◌่ to krilla in a separate draw call, so it lands in its own text object outside the <code>/ActualText</code> span. krilla then sees it as the first glyph of a cluster and gives it the whole cluster text <span class="th">ซึ่</span> in ToUnicode. A reader that honors the span reads <span class="th">ซึ่</span> from the span and <span class="th">ซึ่</span> again from the mark: <span class="th">กซึ่ซึ่งก</span>. Driving krilla directly keeps the mark inside the span. The rewrite gives the mark its own character, which shrinks the doubling to a doubled tone mark (<span class="th">กซึ่่งก</span>) but cannot move the glyph back into the span, so this part belongs in how Typst passes glyph runs to krilla.</figcaption>
+  </figure>
+
+  <h2>1. What you see vs. what you copy</h2>
+  <p>Screenshots from the apps themselves. Nine everyday Thai sentences in Sarabun, one of the fonts from the report on the issue. Together they hit the places where Sarabun swaps glyphs in common words: tone marks and upper vowels on ascender consonants (ป, ฝ), a tone mark or thanthakhat above an upper vowel, ญ without its tail before a below vowel, and the MAI THO + NIKHAHIT ligature in น้ำ. The other clusters keep their default glyphs, and many of them break in krilla main too. Each PDF was opened in the app, then Select All and Copy; under each screenshot is the text that landed on the clipboard, line by line. Highlighted clusters differ from the source; hover them for code points. Section 2 takes the same PDF apart glyph by glyph.</p>
+  <p id="dl"></p>
+  <p class="small muted">Open them in Preview or Firefox, Select All, Copy and paste, then compare with the nine lines in Fig. 3. Chrome reads <code>/ActualText</code> and copies both correctly. The rewrite PDF is krilla main's PDF with only its ToUnicode entries rewritten (<code>sim_perglyph.py</code>).</p>
+  <div class="real" id="real"></div>
+  <figcaption id="realCap"></figcaption>
+
+  <p>Each row is one producer's PDF of the same line in Niramit, one of the fonts from the report on the issue. The image is the page as rendered. The text cells are what each reader extracts. Highlighted clusters differ from the source; hover them for code points.</p>
+  <div id="showcase"></div>
+
+  <h2>2. Why: what each glyph maps to</h2>
+  <p>The PDF behind Fig. 1, taken apart: every glyph krilla main drew, and the text the PDF gives it. Each box is one cluster as krilla marked it, either an <code>/ActualText</code> span or a single glyph. Under each glyph is krilla main's ToUnicode entry, then the entry after the rewrite. A red box means the entries do not spell the cluster, so a reader that uses only ToUnicode gets it wrong. Hover a glyph for its name in Sarabun and its code points.</p>
+  <div id="glyphs"></div>
+  <figcaption id="glyphCap"></figcaption>
+
+  <p>The same mechanism in one word, <span class="th">ขึ้น</span>, from the content stream and the font's ToUnicode CMap. LibreOffice's PDF has the same entries.</p>
+  <div class="mech">
+    <div class="panel">
+      <h3>krilla main, LibreOffice 26.8</h3>
+      <div class="small muted">Cluster text on the first glyph, first use wins</div>
+      <svg viewBox="0 0 480 300" role="img" aria-label="krilla and LibreOffice: glyph ข carries the ToUnicode text ขำ from its first use, the two marks have no entry, น carries นำ. Readers that ignore ActualText produce ขำนำ.">
+        <defs><marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+        <g font-size="12" fill="currentColor" opacity=".7">
+          <text x="0" y="24">/ActualText</text><text x="0" y="74">glyph</text><text x="0" y="160">ToUnicode</text><text x="0" y="181" font-size="10">U+ hex</text>
+        </g>
+        <g fill="none" stroke="currentColor" stroke-width="1.5" opacity=".75">
+          <path d="M92 32 V24 H362 V32"/><path d="M380 32 V24 H456 V32"/>
+        </g>
+        <g font-size="13" fill="currentColor" text-anchor="middle">
+          <text x="227" y="17" class="th">"ขึ้"</text><text x="418" y="17" class="th">"น"</text>
+        </g>
+        <g fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="90" y="40" width="80" height="56" rx="6"/><rect x="186" y="40" width="80" height="56" rx="6"/>
+          <rect x="282" y="40" width="80" height="56" rx="6"/><rect x="378" y="40" width="80" height="56" rx="6"/>
+        </g>
+        <g font-size="30" fill="currentColor" text-anchor="middle" font-family="Noto Sans Thai Looped, sans-serif">
+          <text x="130" y="80">ข</text><text x="226" y="80">◌ึ</text><text x="322" y="80">◌้</text><text x="418" y="80">น</text>
+        </g>
+        <g stroke="currentColor" stroke-width="1.5" marker-end="url(#arA)">
+          <line x1="130" y1="98" x2="130" y2="132"/><line x1="226" y1="98" x2="226" y2="132"/>
+          <line x1="322" y1="98" x2="322" y2="132"/><line x1="418" y1="98" x2="418" y2="132"/>
+        </g>
+        <g stroke-width="1.5">
+          <rect x="90" y="136" width="80" height="52" rx="6" fill="var(--bad-tint)" stroke="var(--bad)"/>
+          <rect x="186" y="136" width="80" height="52" rx="6" fill="none" stroke="currentColor" opacity=".45"/>
+          <rect x="282" y="136" width="80" height="52" rx="6" fill="none" stroke="currentColor" opacity=".45"/>
+          <rect x="378" y="136" width="80" height="52" rx="6" fill="var(--bad-tint)" stroke="var(--bad)"/>
+        </g>
+        <g font-size="20" fill="currentColor" text-anchor="middle" font-family="Noto Sans Thai Looped, sans-serif">
+          <text x="130" y="161">ขำ</text><text x="418" y="161">นำ</text>
+        </g>
+        <g font-size="13" fill="currentColor" text-anchor="middle" opacity=".7">
+          <text x="226" y="166">no entry</text><text x="322" y="166">no entry</text>
+          <text x="130" y="207">from ขำ earlier</text><text x="418" y="207">from นำ earlier</text>
+        </g>
+        <g font-size="10" fill="currentColor" text-anchor="middle" opacity=".7" font-family="Noto Sans Mono, monospace">
+          <text x="130" y="181">0E02 0E33</text><text x="418" y="181">0E19 0E33</text>
+        </g>
+        <line x1="0" y1="218" x2="480" y2="218" stroke="currentColor" opacity=".2"/>
+        <g font-size="13" fill="currentColor" opacity=".75">
+          <text x="0" y="240">honors /ActualText</text><text x="0" y="256" font-size="11">MuPDF, PDFium, poppler</text>
+          <text x="0" y="282">ToUnicode only</text><text x="0" y="298" font-size="11">Preview, Firefox, pypdf…</text>
+        </g>
+        <g font-size="22" font-family="Noto Sans Thai Looped, sans-serif">
+          <text x="250" y="248" fill="currentColor">ขึ้น</text><text x="330" y="248" fill="var(--good)" font-size="15">✓ exact</text>
+          <text x="250" y="290" fill="currentColor">ขำนำ</text><text x="330" y="290" fill="var(--bad)" font-size="15">✗ wrong</text>
+        </g>
+      </svg>
+    </div>
+    <div class="panel">
+      <h3>XeLaTeX, and krilla + ToUnicode rewrite</h3>
+      <div class="small muted">Each glyph maps to its own character</div>
+      <svg viewBox="0 0 480 300" role="img" aria-label="XeLaTeX and the proposed rewrite: each glyph maps to its own character, so readers that ignore ActualText produce ขึ้น.">
+        <defs><marker id="arB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+        <g font-size="12" fill="currentColor" opacity=".7">
+          <text x="0" y="24">/ActualText</text><text x="0" y="74">glyph</text><text x="0" y="160">ToUnicode</text><text x="0" y="181" font-size="10">U+ hex</text>
+        </g>
+        <g font-size="12" fill="currentColor" opacity=".7">
+          <text x="90" y="24">rewrite: unchanged spans · XeLaTeX: none by default</text>
+        </g>
+        <g fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="90" y="40" width="80" height="56" rx="6"/><rect x="186" y="40" width="80" height="56" rx="6"/>
+          <rect x="282" y="40" width="80" height="56" rx="6"/><rect x="378" y="40" width="80" height="56" rx="6"/>
+        </g>
+        <g font-size="30" fill="currentColor" text-anchor="middle" font-family="Noto Sans Thai Looped, sans-serif">
+          <text x="130" y="80">ข</text><text x="226" y="80">◌ึ</text><text x="322" y="80">◌้</text><text x="418" y="80">น</text>
+        </g>
+        <g stroke="currentColor" stroke-width="1.5" marker-end="url(#arB)">
+          <line x1="130" y1="98" x2="130" y2="132"/><line x1="226" y1="98" x2="226" y2="132"/>
+          <line x1="322" y1="98" x2="322" y2="132"/><line x1="418" y1="98" x2="418" y2="132"/>
+        </g>
+        <g fill="none" stroke="var(--good)" stroke-width="1.5">
+          <rect x="90" y="136" width="80" height="52" rx="6"/><rect x="186" y="136" width="80" height="52" rx="6"/>
+          <rect x="282" y="136" width="80" height="52" rx="6"/><rect x="378" y="136" width="80" height="52" rx="6"/>
+        </g>
+        <g font-size="20" fill="currentColor" text-anchor="middle" font-family="Noto Sans Thai Looped, sans-serif">
+          <text x="130" y="161">ข</text><text x="226" y="161">◌ึ</text><text x="322" y="161">◌้</text><text x="418" y="161">น</text>
+        </g>
+        <g font-size="10" fill="currentColor" text-anchor="middle" opacity=".7" font-family="Noto Sans Mono, monospace">
+          <text x="130" y="181">0E02</text><text x="226" y="181">0E36</text><text x="322" y="181">0E49</text><text x="418" y="181">0E19</text>
+        </g>
+        <g font-size="13" fill="currentColor" text-anchor="middle" opacity=".7">
+          <text x="274" y="207">reverse cmap → reverse GSUB → PUA last</text>
+        </g>
+        <line x1="0" y1="218" x2="480" y2="218" stroke="currentColor" opacity=".2"/>
+        <g font-size="13" fill="currentColor" opacity=".75">
+          <text x="0" y="240">honors /ActualText</text><text x="0" y="256" font-size="11">MuPDF, PDFium, poppler</text>
+          <text x="0" y="282">ToUnicode only</text><text x="0" y="298" font-size="11">Preview, Firefox, pypdf…</text>
+        </g>
+        <g font-size="22" font-family="Noto Sans Thai Looped, sans-serif">
+          <text x="250" y="248" fill="currentColor">ขึ้น</text><text x="330" y="248" fill="var(--good)" font-size="15">✓ exact</text>
+          <text x="250" y="290" fill="currentColor">ขึ้น</text><text x="330" y="290" fill="var(--good)" font-size="15">✓ exact</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <figcaption>Fig. 4. Left: ข and น first appear on the page in ขำ and นำ, so their single ToUnicode entries hold that text; the marks get none. Text is right only where <code>/ActualText</code> is read. Right: one character per glyph. The limit is sara am: HarfBuzz draws it as ◌ํ + า, so per-glyph text gives U+0E4D U+0E32, which looks the same as U+0E33 and is NFKC-equal but not NFC-equal (the highlighted <span class="th">กํา</span> cells in Fig. 2).</figcaption>
+
+  <h2>3. Does anyone modify the font?</h2>
+  <p>Per producer, summed over the 5 Thai fonts. The last column is the font-modification test: every embedded glyph outline is hashed and matched against the original font, so a glyph that appears under two codes is caught whatever the subsetter did.</p>
+  <div class="scroll"><table id="internals"></table></div>
+
+  <h2>4. Every producer × every reader</h2>
+  <p>Exact Thai lines out of 115. Columns left of the divider ignore <code>/ActualText</code> and read ToUnicode only; MuPDF, PDFium and poppler honor it.</p>
+  <div class="ctrl" role="group" aria-label="Scoring">
+    <button type="button" data-tier="strict" aria-pressed="true">Exact text</button>
+    <button type="button" data-tier="chars" aria-pressed="false">Ignore whitespace, NFKC</button>
+  </div>
+  <div class="scroll"><table class="heat" id="heat"></table></div>
+  <div class="qscale" id="qscale"></div>
+  <figcaption>Fig. 5. "Ignore whitespace, NFKC" removes whitespace and treats ◌ํ + า as equal to ำ, so it separates spacing and sara am from wrong letters. The rewrite rows are simulations: krilla's or Typst's own PDF with only the ToUnicode entries of glyphs drawn inside <code>/ActualText</code> spans rewritten. Fonts, content streams and spans are untouched.</figcaption>
+
+  <h2>5. What the ToUnicode rewrite changes for krilla</h2>
+  <div class="legend" id="legend"></div>
+  <svg id="dots" role="img" aria-label="Exact Thai lines per reader for krilla main, XeLaTeX, and krilla with the ToUnicode rewrite"></svg>
+  <figcaption>Fig. 6. Exact Thai lines out of 115 per reader. On readers that ignore <code>/ActualText</code> the rewrite lands near XeLaTeX. On readers that honor it, the rewrite keeps krilla's scores, where XeLaTeX without <code>/ActualText</code> falls to 20 in MuPDF. Where two dots coincide only the top one shows; values are in Fig. 5.</figcaption>
+
+  <h2>6. Other scripts</h2>
+  <p>Exact lines. Latin is DIN 91379 sequences plus Monégasque in Libertinus Serif (the case from typst#8767); Devanagari in Noto Serif Devanagari; Khmer in Khmer Sangam MN.</p>
+  <div class="scroll"><table id="other"></table></div>
+
+  <h2>7. Systematic cases and real text</h2>
+  <p>The hand corpus above could be accused of picking cases. This section uses sets with a stated source. The cases are consonant class (NC, AC, RC, DC from HarfBuzz's Thai shaper) × above vowel / below vowel / tone mark / SARA AM, plus every input of HarfBuzz's <code>sara-am.tests</code>: <span id="mxCases"></span> cases × 5 fonts. The real text is 120 lines of Thai Wikipedia × 5 fonts. Percentages are lines (or cases) extracted exactly.</p>
+
+  <h3>Real text, Thai</h3>
+  <div class="ctrl" role="group" aria-label="Scoring for the real-text table" id="mxRealCtrl">
+    <button type="button" data-tier="strict" aria-pressed="true">Exact text</button>
+    <button type="button" data-tier="am" aria-pressed="false">SARA AM counted as equal</button>
+    <button type="button" data-tier="chars" aria-pressed="false">Also ignore whitespace</button>
+  </div>
+  <div class="scroll"><table class="heat" id="mxReal"></table></div>
+  <figcaption>Fig. 7. Thai Wikipedia, <span id="mxNReal"></span> lines. "SARA AM counted as equal" treats ◌ํ + า as ำ, including the mark order HarfBuzz produces (กํ่า for ก่ำ). The gap between the first two views is what an exact SARA AM would add.</figcaption>
+
+  <h3>The first use decides: one case per PDF vs all cases in one PDF</h3>
+  <div class="legend" id="freshLegend"></div>
+  <svg id="fresh" role="img" aria-label="Exact cases in Preview with one case per PDF versus all cases in one PDF. krilla main drops from 100% to 6%, LibreOffice from 84% to 4%; XeLaTeX and the rewrite do not change."></svg>
+  <figcaption>Fig. 8. PDFKit (Preview); a dot inside a ring means both are the same. In a PDF with one case, every glyph is at its first use, so first-use ToUnicode entries happen to be right; in a document that holds all cases they are not. XeLaTeX and the rewrite map each glyph to its own character and do not depend on order. In MuPDF, which reads <code>/ActualText</code>, krilla main is 100% either way.</figcaption>
+
+  <h3>PDF standards that require a mapping for every glyph</h3>
+  <div class="scroll"><table class="heat" id="mxModes"></table></div>
+  <div class="scroll" style="margin-top:18px"><table class="copy ex" id="mxA2u"></table></div>
+  <figcaption>Fig. 9. Thai Wikipedia, exact lines. Under PDF/A-1a, 2a, 2u, 3a, 3u, 4 and PDF/UA-1, krilla gives every glyph in a cluster the full cluster text (<code>text/group.rs</code>), so ToUnicode-only readers repeat it. MuPDF honors <code>/ActualText</code> but trips over the same entries: it matches the glyphs' text against both ends of the span and bounds the flush of the middle with a byte count instead of a character count, so for Thai the matched end comes out twice. That is a MuPDF bug (<code>mupdf-repro/make.py</code> in the harness reproduces it without krilla). The rewrite still gives every used glyph an entry, and veraPDF 1.30 passes all 952 PDF/A-2u files with and without it (a control with one entry removed fails rule 6.2.11.7.2).</figcaption>
+
+  <h3>Does the rewrite break anything krilla main gets right?</h3>
+  <div class="scroll"><table class="reg" id="mxReg"></table></div>
+  <figcaption>Fig. 10. Thai, cases or lines × 5 fonts. Broken: krilla main exact, rewrite not. Fixed: the reverse. In a single-case PDF the cluster text on the first glyph is the right answer, so Preview loses there: mostly SARA AM as ◌ํ + า (11 left if SARA AM counts as equal, mostly Preview inserting a space inside a Kinnari cluster). In the reverse-order document one Kinnari case comes out with tone and vowel swapped, which is canonically equivalent.</figcaption>
+
+  <h3>Lao</h3>
+  <div class="ctrl" role="group" aria-label="Scoring for the Lao table" id="mxLaoCtrl">
+    <button type="button" data-tier="strict" aria-pressed="true">Exact text</button>
+    <button type="button" data-tier="chars" aria-pressed="false">Ignore whitespace</button>
+  </div>
+  <div class="scroll"><table class="heat" id="mxLao"></table></div>
+  <figcaption>Fig. 11. Lao Wikipedia, <span id="mxNLao"></span> lines in Noto Sans Lao and Lao Sangam MN. Most Lao failures, in every producer and reader, are spaces the reader inserts inside words (ຄົ ນ for ຄົນ). Lao Sangam MN draws ◌ໍ + ◌່ as one glyph that GSUB also reaches from ◌່ alone. The rewrite gives it the ligature text when that completes the cluster at the glyph's first use, as krilla can since it knows the cluster; a font-only lookup (◌່) would break 5 lines in MuPDF.</figcaption>
+
+  <h2>Limits</h2>
+  <ul class="notes">
+    <li><b>Reordering scripts stay broken without <code>/ActualText</code>, for every producer.</b> Devanagari is 0/4 in Preview and Firefox everywhere and Khmer reaches at most 2/4. Per-glyph text gives visual order (េក for កេ). In Preview, krilla main gets 1 Khmer line right and the rewrite gets 0. Only <code>/ActualText</code> fixes that, as today.</li>
+    <li><b>Pure reverse mapping has two known misses:</b> sara am as ◌ํ + า, and an i that ccmp turned dotless comes out as ı in the DIN lines. xdvipdfmx has both. Inside krilla the cluster text is known, so it could pick the source character instead of reversing the font. An exact sara am in ToUnicode needs a duplicate CID, which is the font-modification step and can stay a separate decision.</li>
+    <li><b>Typst adds a doubling in poppler.</b> The third-party report on the issue reproduces exactly with Niramit. The rewrite reduces it but does not remove it, which points at how Typst hands glyph runs to krilla. That is a separate issue.</li>
+    <li><b>My fork is not the thing to merge.</b> Its alias CIDs plus U+2060 score below the simpler rewrite, U+2060 ends up inside copied words, and it misses PUA tone-mark variants (ไม่ → ไม in TH Sarabun New and Kinnari).</li>
+    <li><b>Ligature glyphs need the cluster text.</b> When GSUB reaches a glyph both by a single substitution and by a ligature (Lao Sangam MN's ◌ໍ + ◌່), a font-only reverse lookup picks one. The simulation takes the ligature text when it completes the cluster at the glyph's first use. It never picks a single-substitution alternative: Kinnari's SARA AA glyph is also reached from SARA AM, and picking ◌ำ for it would change every later ◌า.</li>
+    <li>Acrobat was not measured; its automation bridge did not respond on this machine. PDFKit text is <code>PDFPage.string</code>, pdf.js text is <code>getTextContent()</code> joined on <code>hasEOL</code>.</li>
+  </ul>
+
+  <h2>Method</h2>
+  <ul class="notes">
+    <li><b>Text:</b> 23 Thai lines (sara am, tone marks over upper vowels, ascender consonants, descender removal, thanthakhat stacks, pangrams, and the exact cases from the report on the issue), 6 Latin, 4 Devanagari, 4 Khmer.</li>
+    <li><b>Thai fonts:</b> Noto Sans Thai, TH Sarabun New (glyf), Kinnari (CFF), Niramit and Sarabun (from the report on the issue).</li>
+    <li><b>Layout:</b> 900 × 1000 pt page, 40 pt margin, 16 pt text, one corpus line per output line in every producer. Line images are rendered with MuPDF at 216 dpi.</li>
+    <li><b>Scoring:</b> a corpus line passes if some extracted line equals it after collapsing whitespace runs. Unmatched lines are paired with the closest extracted line for display only.</li>
+    <li><b>Section 7:</b> case sets from HarfBuzz <code>hb-ot-shaper-thai.cc</code> and <code>sara-am.tests</code> at 9644ff2a, WTT 2.0 validity per libthai <code>th_isaccept</code>, Wikipedia revision ids in the harness. "Mixed" documents put a native-digit marker before each case so readers that join short lines are not counted as mapping failures. Built by <code>cases.py</code> and <code>matrix.py</code>; all tables in MATRIX.md.</li>
+    <li><b>pdf.js version:</b> the scores use pdfjs-dist 4.10.38, which has the regular-expression bug described under Fig. 1. Re-extracting every PDF with pdf.js 6.5.438 moves no line from pass to fail; it adds at most 8 lines per producer in the matrix (of 3,463; Lao real text and Kinnari) and at most 2 in the hand corpus (of 137), and the conclusions above stay the same.</li>
+    <li><b>Source reading:</b> SOURCES.md in the harness pins the LibreOffice, texlive, luaotfload, Skia, cairo and HarfBuzz revisions behind each claim above.</li>
+  </ul>
+  <pre class="versions" id="versions"></pre>
+</main>
+<div id="tip" role="tooltip"></div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(() => {
+  const DATA = JSON.parse(document.getElementById("data").textContent);
+  const el = (tag, attrs = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === "class") n.className = v; else if (k === "style") n.style.cssText = v; else n.setAttribute(k, v);
+    }
+    for (const kid of kids) n.append(kid);
+    return n;
+  };
+  const byId = (rows, p) => rows.find(r => r.producer === p);
+  const READERS = DATA.readers;
+  const READER_NOTE = { PDFKit: "Preview, Safari", "pdf.js": "Firefox", PDFium: "Chrome viewer" };
+
+  /* tiles */
+  const tiles = document.getElementById("tiles");
+  [["krilla-upstream", "krilla main"], ["libreoffice", "LibreOffice 26.8"], ["xelatex", "XeLaTeX"], ["krilla-sim", "krilla + ToUnicode rewrite"]]
+    .forEach(([p, label]) => {
+      const r = byId(DATA.strict, p);
+      tiles.append(el("div", { class: "tile" + (p === "krilla-sim" ? " hl" : "") },
+        el("div", { class: "k" }, label),
+        el("div", { class: "v" }, String(r.cells[0]), el("span", {}, ` / ${r.n}`))));
+    });
+
+  /* Fig 1 */
+  const rs = DATA.real, real = document.getElementById("real");
+  /* The two PDFs, as plain download links */
+  const dl = document.getElementById("dl");
+  dl.append(el("b", {}, "Try it yourself: "),
+    ...rs.files.flatMap((f, i) => [i ? " · " : "", el("a", { href: f.href, download: f.href.split("/").pop() }, `${f.label} PDF (${f.kb} KB)`)]));
+  real.append(el("div", {}), ...rs.pdfs.map(p => el("div", { class: "ch" }, p)));
+  rs.rows.forEach(row => {
+    real.append(el("div", { class: "rh" }, row.label, el("span", {}, row.reads)));
+    row.cells.forEach((c, ci) => {
+      const clip = el("div", { class: "clip" }, el("div", { class: "k" }, `${rs.pdfs[ci]}, copied (${c.exact} of ${c.n} lines exact)`));
+      c.lines.forEach(l => {
+        const line = el("div", {}, el("span", { class: "st " + (l.ok ? "ok" : "no"), "aria-label": l.ok ? "exact" : "differs" }, l.ok ? "✓" : "✗"));
+        l.segs.forEach(([text, wrong, cps]) => line.append(wrong ? el("mark", { class: text ? "" : "miss", title: cps }, text || "‸") : text));
+        clip.append(line);
+      });
+      real.append(el("div", {}, el("img", { src: c.img.src, width: c.img.w, height: c.img.h,
+        alt: `${row.label} showing ${rs.pdfs[ci]}'s PDF with all text selected` }), clip));
+    });
+  });
+  document.getElementById("realCap").textContent = "Fig. 1. Preview and the pdf.js viewer read only ToUnicode, and in krilla main's PDF every one of the nine lines comes out wrong. In Preview many errors are other Thai words: ป่า (forest) → ป้า (aunt), เสื่อ (mat) → เสือ (tiger), ไม่ (not) → ไม้ (wood), แม่ (mother) → แม้ (even if), น้ำ (water) → นา (rice field). pdf.js copies a glyph that has no ToUnicode entry as the character whose code is the glyph's CID: control characters such as ⟨U+0002⟩, punctuation such as \" $ % / and even digits. The stray spaces and the 12 lines for 9 come from pdf.js 4.10.38 itself: its test for a zero-width mark, /^(\\s)|(\\p{Mn})|(\\p{Cf})$/u, is unanchored in the middle, so an entry such as ช่ counts as a mark and loses its width. pdf.js anchored it in October 2026 (issue 21890). With only that change, the text pdf.js 4.10.38 extracts from this PDF is byte-identical to what pdf.js 6.5.438 extracts: nine lines, no stray spaces, the same control characters, still 0 of 9 right. Chrome reads /ActualText and copies both PDFs exactly. With the rewrite, what remains is SARA AM, which comes out as ◌ํ + า in both apps (line 4), and a space Preview inserts in ฝั่ง (line 8). Captured by screenshots/capture.sh on " + rs.versions.join(", ") + "; pdf.js is the viewer Firefox has built in, run here in Chrome for Testing.";
+
+/* Fig 3 */
+  {  // own block: Fig 6 below also declares NS and draw
+  const gv = DATA.glyphs, gh = document.getElementById("glyphs");
+  const NS = "http://www.w3.org/2000/svg", KD = 2.1, KG = 1.6, PAD = 1.2;  // px per pt: cluster, single glyph
+  const cps = t => [...(t || "")].map(c => "U+" + c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0")).join(" ");
+  const disp = t => (/^\p{M}/u.test(t) ? "◌" : "") + t;
+  const draw = (glyphs, k) => {  // glyphs: [{cid, dx, dy}] in pt from the cluster origin, baseline at y = 0
+    const x0 = Math.min(...glyphs.map(g => g.dx + gv.outlines[g.cid].x0 * gv.s)) - PAD;
+    const x1 = Math.max(x0 + 6, ...glyphs.map(g => g.dx + gv.outlines[g.cid].x1 * gv.s)) + PAD;
+    const y0 = gv.top - PAD, h = gv.bottom - gv.top + 2 * PAD;
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", `${x0} ${y0} ${x1 - x0} ${h}`);
+    svg.setAttribute("width", ((x1 - x0) * k).toFixed(1)); svg.setAttribute("height", (h * k).toFixed(1));
+    const base = document.createElementNS(NS, "line");
+    Object.entries({ x1: x0, x2: x1, y1: 0, y2: 0, stroke: "currentColor", "stroke-width": 0.4, "stroke-dasharray": "1.5 1.5", opacity: 0.35 })
+      .forEach(([a, v]) => base.setAttribute(a, v));
+    svg.append(base);
+    glyphs.forEach(g => {
+      const p = document.createElementNS(NS, "path");
+      p.setAttribute("d", gv.outlines[g.cid].d); p.setAttribute("fill", "currentColor");
+      p.setAttribute("transform", `translate(${g.dx} ${g.dy}) scale(${gv.s} ${-gv.s})`);
+      svg.append(p);
+    });
+    return svg;
+  };
+  const spacer = (h, cls = "sp") => el("div", { class: cls, style: `height:${h.toFixed(1)}px` });
+  const hD = (gv.bottom - gv.top + 2 * PAD) * KD, hG = (gv.bottom - gv.top + 2 * PAD) * KG;
+  gv.lines.forEach((line, li) => {
+    const strip = el("div", { class: "strip" });
+    strip.append(el("div", { class: "key", "aria-hidden": "true" }, spacer(hD), el("div", { class: "tag" }, "context"),
+      el("div", { class: "gsp" }, spacer(hG), el("div", { class: "e" }, "krilla main"), el("div", { class: "e" }, "rewrite"),
+        el("div", { class: "n" }, ""))));
+    line.clusters.forEach(c => {
+      const gs = el("div", { class: "gs" });
+      c.glyphs.forEach(g => {
+        const o = gv.outlines[g.cid], wrong = !c.ok && g.main !== g.rew;
+        const cell = el("div", { class: "gc", title: `${o.name}, CID ${g.cid}. krilla main: ${g.main ? cps(g.main) : "no entry"}. Rewrite: ${cps(g.rew)}` },
+          draw([{ ...g, dx: 0 }], KG),
+          el("div", { class: "e m" + (g.main ? "" : " none") + (wrong ? " wrong" : "") }, g.main ? disp(g.main) : "none"),
+          el("div", { class: "e r" }, disp(g.rew)), el("div", { class: "n" }, g.note));
+        cell.firstChild.setAttribute("aria-hidden", "true");
+        gs.append(cell);
+      });
+      const svg = draw(c.glyphs, KD);
+      svg.setAttribute("role", "img"); svg.setAttribute("aria-label", `cluster ${c.text}`);
+      strip.append(el("div", { class: "cl" + (c.ok ? "" : " bad") }, svg, el("div", { class: "tag" }, c.tag), gs));
+    });
+    const copy = el("div", { class: "glcopy" });
+    [["Preview copies, krilla main", line.copies[0]], ["Preview copies, rewrite", line.copies[1]]].forEach(([k, cp]) => {
+      const t = el("div", { class: "t" }, el("span", { class: "st " + (cp.ok ? "ok" : "no"), "aria-label": cp.ok ? "exact" : "differs" }, cp.ok ? "✓" : "✗"));
+      cp.segs.forEach(([text, wrong, cpts]) => t.append(wrong ? el("mark", { class: text ? "" : "miss", title: cpts }, text || "‸") : text));
+      copy.append(el("div", { class: "k" }, k), t);
+    });
+    gh.append(el("div", { class: "gl" }, el("div", { class: "src" }, el("b", {}, String(li + 1)), line.text),
+      el("div", { class: "gloss" }, line.gloss), strip, copy));
+  });
+  document.getElementById("glyphCap").textContent = "Fig. 3. Read from the content stream and ToUnicode CMap of krilla main's PDF in Fig. 1 by report/glyphs.py; the cluster texts of every line join back to the source line. The tag under a cluster is its consonant class + marks, in the classes of HarfBuzz's Thai shaper; the nine lines cover " + gv.tags.join(", ") + ". DC+BV (ฎุ, ฏุ) is missing: it occurs in a handful of dictionary words such as กุฎุมพี and ตรีกฏุก (7 of the 38,818 words in PyThaiNLP 5.4.0's ORST word list), not in everyday text; the systematic cases in section 7 cover it. HarfBuzz itself uses these classes only for fonts without Thai GSUB lookups. Sarabun has its own and swaps in a variant glyph in " + gv.varTags.join(", ") + ": names ending in .narrow are shifted left past an ascender, .small sits above an upper vowel, .less has no descender, and uni0E4D0E49 is a ligature of NIKHAHIT and MAI THO. The other multi-glyph clusters keep the default glyphs, and " + gv.plainBad + " of those " + gv.plain + " are red as well: the problem is not limited to context-dependent glyphs. krilla gives a glyph the cluster text the first time the glyph starts a cluster, so ป keeps ป้ from ป้า in line 1 and passes it on to ป่า, ปี and ปู. Preview's copy of krilla main follows one rule on all nine lines: it joins the entries, but keeps the extra characters of a multi-character entry only when the next glyph on the line has no entry. That is why ไป copies correctly although its box is red, and why ปี copies as ป้. The rule is fitted to these lines, not taken from PDFKit: on the rewrite it misses น้ำ, where Preview keeps both marks of the ligature's entry.";
+  }
+
+  /* Fig 2 */
+  const sc = DATA.showcase, host = document.getElementById("showcase");
+  sc.lines.forEach((line, li) => {
+    const head = el("tr", {}, el("th", {}, "Producer, page as rendered"),
+      ...sc.readers.map(r => el("th", {}, r)));
+    const body = el("tbody");
+    line.rows.forEach(row => {
+      const img = el("img", { class: "crop", src: row.img.src, width: row.img.w, height: row.img.h,
+        alt: `${row.label}: the line as rendered`, loading: "lazy" });
+      const tr = el("tr", {}, el("td", {}, el("div", { class: "pl" }, row.label), img));
+      row.cells.forEach(c => {
+        const td = el("td", { class: "txt" },
+          el("span", { class: "st " + (c.ok ? "ok" : "no"), "aria-label": c.ok ? "exact" : "differs" }, c.ok ? "✓" : "✗"));
+        c.segs.forEach(([text, wrong, cps]) => {
+          if (!wrong) { td.append(text); return; }
+          td.append(el("mark", { class: text ? "" : "miss", title: cps }, text || "‸"));
+        });
+        tr.append(td);
+      });
+      body.append(tr);
+    });
+    const fig = el("figure", {},
+      el("div", { class: "small muted" }, `Source line, ${sc.font}`),
+      el("div", { class: "src" }, line.expected),
+      el("div", { class: "scroll" }, el("table", { class: "copy" }, el("thead", {}, head), body)));
+    host.append(fig);
+  });
+  host.append(el("figcaption", {}, "Fig. 2. The first line is the one from the third-party report on the issue. The rendering looks the same in every producer; the text layer is what differs. ⟨U+001A⟩-style tokens are control characters pdf.js emits for glyphs that have no ToUnicode entry. pdf.js also splits krilla's and LibreOffice's lines apart, so those cells show the closest extracted line. ‸ marks a missing cluster, ␣ an inserted space."));
+
+  /* Fig A, B: the cases from the thread */
+  const segLine = (c) => {
+    const d = el("div", {}, el("span", { class: "st " + (c.ok ? "ok" : "no"), "aria-label": c.ok ? "exact" : "differs" }, c.ok ? "✓" : "✗"));
+    c.segs.forEach(([text, wrong, cps]) => d.append(wrong ? el("mark", { class: text ? "" : "miss", title: cps }, text || "‸") : text));
+    return d;
+  };
+  const threadFig = (id, t, lineIdx, intro, caption) => {
+    const head = el("tr", {}, el("th", {}, "Producer, font"), ...DATA.thread.readers.map(r => el("th", {}, r)));
+    const body = el("tbody");
+    t.rows.forEach(row => body.append(el("tr", {},
+      el("td", {}, el("div", { class: "pl" }, row.label), el("div", { class: "fnt" }, row.font)),
+      ...row.cells.map(lines => el("td", { class: "txt two" }, ...lineIdx.map(i => segLine(lines[i])))))));
+    document.getElementById(id).append(el("figure", {},
+      el("div", { class: "small muted" }, intro),
+      el("div", { class: "src" }, lineIdx.map(i => t.source[i]).join("  /  ")),
+      el("img", { class: "crop", src: t.img.src, width: t.img.w, height: t.img.h, alt: "The page as rendered", loading: "lazy" }),
+      el("div", { class: "scroll" }, el("table", { class: "copy" }, el("thead", {}, head), body)),
+      el("figcaption", {}, caption)));
+  };
+  threadFig("threadIssue", DATA.thread.issue, [1],
+    "The issue's own example: line 1 a standalone า, line 2 ต + ำ. Shown: line 2, as copied. Image: krilla main, Sarabun.",
+    "Fig. A. Line 1 (สา) copies correctly everywhere. krilla main: Preview and Firefox copy ตำา in every font, glyf and CFF alike; readers that use /ActualText copy ตำ. The rewrite gives ตํา (◌ํ + า): NFKC-equal to ำ but not exact, because the SARA AA glyph is shared with า and one ToUnicode entry can't hold both. Exact ำ needs a second code for that glyph. The fork copies ตำ exactly only in pdf.js. In glyf fonts it puts U+2060 WORD JOINER between ต and ำ (shown as ⟨U+2060⟩) in Preview and in the three readers that copy krilla main correctly. In Kinnari (CFF) it behaves like krilla main, as the issue said it would.");
+  threadFig("threadMega", DATA.thread.megacare, [0, 1],
+    "megacare-dev's Typst source (default page, #set text(font: …, lang: \"th\")) with their line and the two words they name for Sarabun. Image: Typst 0.15.1, Niramit.",
+    "Fig. B. Typst 0.15.1 doubles in poppler exactly as reported: กซึ่ซึ่ งก กขึ้ขึ้นก กสิ่สิ่ งก กครั้งก with Niramit, กั้กั้น ครั้รั้ง with Sarabun, more with Noto Sans Thai. PDF/UA-1 leaves poppler's text as it is and makes Preview worse. krilla main, given the same font and text, never doubles in poppler or MuPDF, and with the rewrite it is exact in Preview and Firefox for all four fonts. IBM Plex Sans Thai is the Looped cut, the one installed here. PDFium's text order splits clusters in Noto Sans Thai and IBM Plex for every producer, rewrite included, so those cells say nothing about ToUnicode.");
+
+  /* internals */
+  const it = document.getElementById("internals");
+  it.append(el("thead", {}, el("tr", {}, el("th", {}, "Producer"), el("th", {}, "Font program"),
+    el("th", { class: "num" }, "/ActualText spans"), el("th", { class: "num" }, "ToUnicode entries with >1 code point"),
+    el("th", { class: "num" }, "used glyphs without ToUnicode"), el("th", { class: "num" }, "glyphs emitted under >1 code"))));
+  const itb = el("tbody");
+  DATA.internals.forEach(r => itb.append(el("tr", {},
+    el("td", {}, r.label), el("td", { class: "small" }, r.kinds.join(", ")),
+    el("td", { class: "num" }, String(r.spans)), el("td", { class: "num" }, String(r.multichar)),
+    el("td", { class: "num" }, String(r.missing)),
+    el("td", { class: "num", style: "font-weight:600" }, String(r.reencoded)))));
+  it.append(itb);
+
+  /* tooltip */
+  const tip = document.getElementById("tip");
+  const showTip = (evt, title, rows) => {
+    tip.replaceChildren(el("div", { class: "t" }, title),
+      ...rows.map(([v, label, color]) => el("div", { class: "r" },
+        ...(color ? [el("i", { style: `--c:${color}` })] : []), el("b", {}, v), el("span", {}, label))));
+    tip.style.display = "block";
+    const r = evt.target.getBoundingClientRect();
+    const x = evt.clientX ?? (r.left + r.width / 2), y = evt.clientY ?? r.top;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)) + "px";
+    tip.style.top = Math.max(8, y - h - 12) + "px";
+  };
+  const hideTip = () => { tip.style.display = "none"; };
+
+  /* Fig 4 heatmap */
+  const heat = document.getElementById("heat");
+  const PROD_GROUP = { false: "Existing producers", true: "Proposals: my fork, and the ToUnicode rewrite (simulated)" };
+  const bucket = (v, n) => Math.max(0, Math.min(8, Math.round(v / n * 8)));
+  const drawHeat = tier => {
+    const rows = DATA[tier];
+    const thead = el("thead", {},
+      el("tr", {}, el("th", {}, ""), el("th", { colspan: DATA.tuOnly }, "ignore /ActualText"),
+        el("th", { colspan: READERS.length - DATA.tuOnly, class: "div" }, "honor /ActualText")),
+      el("tr", {}, el("th", {}, "Producer"), ...READERS.map((r, i) =>
+        el("th", { class: i === DATA.tuOnly ? "div" : "" }, r))));
+    const tbody = el("tbody");
+    let lastGroup = null;
+    rows.forEach(r => {
+      if (r.proposal !== lastGroup) {
+        tbody.append(el("tr", { class: "group" }, el("td", { colspan: READERS.length + 1 }, PROD_GROUP[r.proposal])));
+        lastGroup = r.proposal;
+      }
+      const tr = el("tr", { class: r.proposal ? "prop" : "" }, el("td", {}, r.label));
+      r.cells.forEach((v, i) => {
+        const q = bucket(v, r.n);
+        const td = el("td", { class: "cell" + (i === DATA.tuOnly ? " div" : ""), tabindex: "0",
+          "aria-label": `${r.label}, ${READERS[i]}: ${v} of ${r.n}` },
+          el("div", { style: `background:var(--q${q});color:var(${q >= 5 ? "--qi-hi" : "--qi-lo"})` }, String(v)));
+        const tipFor = e => showTip(e, `${r.label} · ${READERS[i]}${READER_NOTE[READERS[i]] ? " (" + READER_NOTE[READERS[i]] + ")" : ""}`,
+          [[`${v} / ${r.n}`, `${Math.round(v / r.n * 100)}% of lines ${tier === "strict" ? "exact" : "match"}`]]);
+        td.addEventListener("pointermove", tipFor); td.addEventListener("focus", tipFor);
+        td.addEventListener("pointerleave", hideTip); td.addEventListener("blur", hideTip);
+        tr.append(td);
+      });
+      tbody.append(tr);
+    });
+    heat.replaceChildren(thead, tbody);
+  };
+  /* dark theme flips the ramp, so 0 always recedes toward the surface */
+  const qs = document.getElementById("qscale");
+  qs.append("0", ...Array.from({ length: 9 }, (_, i) => el("i", { style: `background:var(--q${i})` })), "115");
+  document.querySelectorAll(".ctrl button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".ctrl button").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+    drawHeat(b.dataset.tier);
+  }));
+  drawHeat("strict");
+
+  /* Fig 5 dot plot */
+  const SERIES = [["krilla-upstream", "krilla main", "--s1"], ["xelatex", "XeLaTeX", "--s3"], ["krilla-sim", "krilla + ToUnicode rewrite", "--s2"]];
+  const legend = document.getElementById("legend");
+  SERIES.forEach(([, label, c]) => legend.append(el("span", { style: `--c:var(${c})` }, label)));
+  const svg = document.getElementById("dots"), NS = "http://www.w3.org/2000/svg";
+  const s = (tag, attrs = {}, text) => {
+    const n = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    if (text != null) n.textContent = text;
+    return n;
+  };
+  const W = 760, L = 170, Rm = 24, T = 40, RH = 34, GAP = 22;
+  const N = byId(DATA.strict, "krilla-upstream").n;
+  const H = T + READERS.length * RH + GAP + 30;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const x = v => L + (W - L - Rm) * v / N;
+  const yOf = i => T + i * RH + (i >= DATA.tuOnly ? GAP : 0) + RH / 2;
+  const draw = () => {
+    svg.replaceChildren();
+    [0, 25, 50, 75, 100, N].forEach(t => {
+      svg.append(s("line", { x1: x(t), x2: x(t), y1: T - 6, y2: H - 26, stroke: `var(${t === N ? "--rule-strong" : "--rule"})`, "stroke-width": 1 }));
+      svg.append(s("text", { x: x(t), y: H - 8, "text-anchor": "middle" }, String(t)));
+    });
+    svg.append(s("text", { x: 0, y: T - 14, "font-weight": 600 }, "ignore /ActualText"));
+    svg.append(s("text", { x: 0, y: yOf(DATA.tuOnly) - RH / 2 - 6, "font-weight": 600 }, "honor /ActualText"));
+    READERS.forEach((rd, i) => {
+      const y = yOf(i);
+      const vals = SERIES.map(([p]) => byId(DATA.strict, p).cells[i]);
+      const hit = s("rect", { class: "rowhit", x: 0, y: y - RH / 2, width: W, height: RH, tabindex: 0,
+        "aria-label": `${rd}: ` + SERIES.map(([, l], k) => `${l} ${vals[k]}`).join(", ") });
+      const tipFor = e => showTip(e, `${rd}${READER_NOTE[rd] ? " (" + READER_NOTE[rd] + ")" : ""}, exact of ${N}`,
+        SERIES.map(([, l, c], k) => [String(vals[k]), l, `var(${c})`]));
+      hit.addEventListener("pointermove", tipFor); hit.addEventListener("focus", tipFor);
+      hit.addEventListener("pointerleave", hideTip); hit.addEventListener("blur", hideTip);
+      svg.append(hit);
+      svg.append(s("text", { x: 12, y: y + 4.5, fill: "var(--ink)" }, rd));
+      svg.append(s("line", { x1: x(Math.min(...vals)), x2: x(Math.max(...vals)), y1: y, y2: y,
+        stroke: "var(--rule-strong)", "stroke-width": 2, "pointer-events": "none" }));
+      SERIES.forEach(([, , c], k) => svg.append(s("circle", { cx: x(vals[k]), cy: y, r: 6.5, fill: `var(${c})`,
+        stroke: "var(--bg)", "stroke-width": 2, "pointer-events": "none" })));
+      if (i === 0) {  /* direct labels on the first row; anchors chosen so close dots don't collide */
+        const anchors = ["start", "end", "start"], dx = [10, -10, 10];
+        const short = ["krilla main", "XeLaTeX", "rewrite"];
+        SERIES.forEach((_, k) => svg.append(s("text", { x: x(vals[k]) + dx[k], y: y - 10,
+          "text-anchor": anchors[k], fill: "var(--ink-2)", "font-size": 12, "pointer-events": "none" }, short[k])));
+      }
+    });
+  };
+  draw();
+
+  /* other scripts */
+  const ot = document.getElementById("other");
+  const OTHER = [["latin", "Latin (DIN 91379)"], ["deva", "Devanagari"], ["khmer", "Khmer"]];
+  const OCOLS = ["PDFKit", "pdf.js", "MuPDF"];
+  ot.append(el("thead", {},
+    el("tr", {}, el("th", {}, ""), ...OTHER.map(([k, l]) => el("th", { colspan: OCOLS.length, class: "num" },
+      `${l}, ${DATA[k][0].n} lines`))),
+    el("tr", {}, el("th", {}, "Producer"), ...OTHER.flatMap(() => OCOLS.map(c => el("th", { class: "num" }, c))))));
+  const otb = el("tbody");
+  DATA.latin.forEach((r, ri) => otb.append(el("tr", {}, el("td", {}, r.label),
+    ...OTHER.flatMap(([k]) => OCOLS.map(c => el("td", { class: "num" }, String(DATA[k][ri].cells[READERS.indexOf(c)])))))));
+  ot.append(otb);
+
+  /* Section 7 */
+  const MX = DATA.mx;
+  document.getElementById("mxCases").textContent = String(MX.nCases);
+  document.getElementById("mxNReal").textContent = String(MX.nRealTh);
+  document.getElementById("mxNLao").textContent = String(MX.nRealLo);
+  const MX_GROUP = { false: "Existing producers", true: "ToUnicode rewrite (simulated)" };
+  const pctHeat = (table, rows, what) => {
+    const R = MX.readers, cut = MX.tuOnly;
+    const thead = el("thead", {},
+      el("tr", {}, el("th", {}, ""), el("th", { colspan: cut }, "ignore /ActualText"),
+        el("th", { colspan: R.length - cut, class: "div" }, "honor /ActualText")),
+      el("tr", {}, el("th", {}, "Producer"), ...R.map((r, i) => el("th", { class: i === cut ? "div" : "" }, r))));
+    const tbody = el("tbody");
+    let lastGroup = null;
+    rows.forEach(r => {
+      if (r.proposal !== lastGroup) {
+        tbody.append(el("tr", { class: "group" }, el("td", { colspan: R.length + 1 }, MX_GROUP[r.proposal])));
+        lastGroup = r.proposal;
+      }
+      const tr = el("tr", { class: r.proposal ? "prop" : "" }, el("td", {}, r.label));
+      r.cells.forEach((v, i) => {
+        const q = Math.max(0, Math.min(8, Math.round(v / 100 * 8)));
+        const td = el("td", { class: "cell" + (i === cut ? " div" : ""), tabindex: "0", "aria-label": `${r.label}, ${R[i]}: ${v}%` },
+          el("div", { style: `background:var(--q${q});color:var(${q >= 5 ? "--qi-hi" : "--qi-lo"})` }, v + "%"));
+        const tipFor = e => showTip(e, `${r.label} · ${R[i]}${READER_NOTE[R[i]] ? " (" + READER_NOTE[R[i]] + ")" : ""}`, [[v + "%", what]]);
+        td.addEventListener("pointermove", tipFor); td.addEventListener("focus", tipFor);
+        td.addEventListener("pointerleave", hideTip); td.addEventListener("blur", hideTip);
+        tr.append(td);
+      });
+      tbody.append(tr);
+    });
+    table.replaceChildren(thead, tbody);
+  };
+  const TIER_WHAT = { strict: "of lines exact", am: "match, SARA AM counted as equal", chars: "match, whitespace ignored" };
+  const withToggle = (ctrlId, tableId, byTier) => {
+    const table = document.getElementById(tableId), btns = document.querySelectorAll(`#${ctrlId} button`);
+    btns.forEach(b => b.addEventListener("click", () => {
+      btns.forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+      pctHeat(table, byTier[b.dataset.tier], TIER_WHAT[b.dataset.tier]);
+    }));
+    pctHeat(table, byTier.strict, TIER_WHAT.strict);
+  };
+  withToggle("mxRealCtrl", "mxReal", MX.real);
+  withToggle("mxLaoCtrl", "mxLao", MX.lao);
+  pctHeat(document.getElementById("mxModes"), MX.modes, TIER_WHAT.strict);
+
+  /* Fig 7 dumbbell: fresh vs mixed, PDFKit */
+  {
+    const S2 = [["freshPDFKit", "one case per PDF", "--s1"], ["mixedPDFKit", "all cases in one PDF", "--s2"]];
+    const lg = document.getElementById("freshLegend");
+    S2.forEach(([, label, c], k) => lg.append(el("span", { class: k === 0 ? "ring" : "", style: `--c:var(${c})` }, label)));
+    const svg = document.getElementById("fresh");
+    const rows = MX.fresh, W = 760, L = 230, Rm = 24, T = 24, RH = 30;
+    const H = T + rows.length * RH + 30;
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const x = v => L + (W - L - Rm) * v / 100;
+    [0, 25, 50, 75, 100].forEach(t => {
+      svg.append(s("line", { x1: x(t), x2: x(t), y1: T - 6, y2: H - 26, stroke: `var(${t === 100 ? "--rule-strong" : "--rule"})`, "stroke-width": 1 }));
+      svg.append(s("text", { x: x(t), y: H - 8, "text-anchor": "middle" }, t + "%"));
+    });
+    rows.forEach((r, i) => {
+      const y = T + i * RH + RH / 2, vals = S2.map(([k]) => r[k]);
+      const hit = s("rect", { class: "rowhit", x: 0, y: y - RH / 2, width: W, height: RH, tabindex: 0,
+        "aria-label": `${r.label}: one case per PDF ${vals[0]}%, all cases in one PDF ${vals[1]}%` });
+      const tipFor = e => showTip(e, `${r.label} · PDFKit (Preview)`,
+        [...S2.map(([, l, c], k) => [vals[k] + "%", l, `var(${c})`]), [`${r.freshMuPDF}% / ${r.mixedMuPDF}%`, "MuPDF, same two"]]);
+      hit.addEventListener("pointermove", tipFor); hit.addEventListener("focus", tipFor);
+      hit.addEventListener("pointerleave", hideTip); hit.addEventListener("blur", hideTip);
+      svg.append(hit);
+      svg.append(s("text", { x: 8, y: y + 4.5, fill: "var(--ink)", "font-weight": r.proposal ? 600 : 400 }, r.label));
+      svg.append(s("line", { x1: x(Math.min(...vals)), x2: x(Math.max(...vals)), y1: y, y2: y,
+        stroke: "var(--rule-strong)", "stroke-width": 2, "pointer-events": "none" }));
+      svg.append(s("circle", { cx: x(vals[1]), cy: y, r: 5.5, fill: `var(${S2[1][2]})`, "pointer-events": "none" }));
+      svg.append(s("circle", { cx: x(vals[0]), cy: y, r: 8.5, fill: "none", stroke: `var(${S2[0][2]})`, "stroke-width": 2.5, "pointer-events": "none" }));
+    });
+  }
+
+  /* Fig 8 examples */
+  {
+    const t = document.getElementById("mxA2u"), ex = MX.a2u;
+    const tb = el("tbody", {}, el("tr", {}, el("td", {}, `Source (${ex.font})`), el("td", { class: "txt" }, ex.src)));
+    ex.rows.forEach(r => {
+      const td = el("td", { class: "txt" }, el("span", { class: "st " + (r.ok ? "ok" : "no"), "aria-label": r.ok ? "exact" : "differs" }, r.ok ? "✓" : "✗"));
+      r.segs.forEach(([text, wrong, cps]) => { if (!wrong) td.append(text); else td.append(el("mark", { class: text ? "" : "miss", title: cps }, text || "‸")); });
+      tb.append(el("tr", {}, el("td", {}, `${r.label} · ${r.reader}`), td));
+    });
+    t.replaceChildren(el("thead", {}, el("tr", {}, el("th", {}, "PDF · reader"), el("th", {}, "Extracted text"))), tb);
+  }
+
+  /* Fig 9 regressions */
+  {
+    const t = document.getElementById("mxReg"), DOCS = ["One case per PDF", "All cases, in order", "All cases, reversed", "Real text"];
+    const tb = el("tbody");
+    MX.regress.forEach(r => tb.append(el("tr", {}, el("td", {}, r.reader),
+      ...r.cells.flatMap(([b, f]) => [el("td", { class: "num" + (b ? " bad" : "") }, String(b)), el("td", { class: "num" }, String(f))]))));
+    t.replaceChildren(el("thead", {},
+      el("tr", {}, el("th", {}, ""), ...DOCS.map((d, i) => el("th", { colspan: 2, class: "num" }, `${d} (${MX.regress[0].cells[i][2]})`))),
+      el("tr", {}, el("th", {}, "Reader"), ...DOCS.flatMap(() => [el("th", { class: "num" }, "broken"), el("th", { class: "num" }, "fixed")]))), tb);
+  }
+
+  document.getElementById("versions").textContent = DATA.versions.map(v => v.replace(/\t+/g, " ")).join("\n");
+})();
+</script>
+</body>
+</html>

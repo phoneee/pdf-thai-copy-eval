@@ -1,0 +1,15 @@
+# environments
+.venv/
+node_modules/
+__pycache__/
+# regenerable outputs (run_all.sh, matrix.py)
+out/
+out_matrix/
+text/
+text_matrix/
+results.json
+results_matrix.json
+# compiled extractors (built from the .swift sources)
+extractors/pdfkit_text
+extractors/pdfkit_batch
+.DS_Store

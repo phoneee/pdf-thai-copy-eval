@@ -2,14 +2,18 @@
 .venv/
 node_modules/
 __pycache__/
-# regenerable outputs (run_all.sh, matrix.py)
-out/
-out_matrix/
-text/
-text_matrix/
-results.json
-results_matrix.json
-# compiled extractors (built from the .swift sources)
-extractors/pdfkit_text
-extractors/pdfkit_batch
 .DS_Store
+# compiled tools (built from the .swift sources by studies/producers/run.sh)
+tools/quartz/quartz_pdf
+tools/extractors/pdfkit_text
+tools/extractors/pdfkit_batch
+# large run outputs that a run regenerates; run.json, results.json and reports are committed
+studies/producers/runs/*/out/
+studies/producers/runs/*/text/
+studies/producers/runs/*/out_matrix/
+studies/producers/runs/*/text_matrix/
+studies/producers/runs/*/results_matrix.json
+studies/producers/runs/legacy/
+studies/krilla-span/runs/*/pdf/
+studies/producers/screenshots/out/
+studies/readers/mupdf-repro/

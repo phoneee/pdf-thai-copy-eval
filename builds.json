@@ -1,0 +1,39 @@
+{
+  "krilla-main": {
+    "repo": "https://github.com/LaurenzV/krilla",
+    "commit": "b34af92d31c30e4ad2c18af7213fdd74d0079e88",
+    "kind": "krilla",
+    "note": "krilla main, 2026-12-04"
+  },
+  "krilla-0.8.2": {
+    "repo": "https://github.com/LaurenzV/krilla",
+    "commit": "3ffdf0588cf98050aad6edba51ca70162e1fb5b5",
+    "kind": "krilla",
+    "note": "latest release, tag krilla-v0.8.2"
+  },
+  "krilla-fork-old": {
+    "repo": "https://github.com/phoneee/krilla",
+    "commit": "976687543038dc2be8ee1d41ff1ebecb2f381670",
+    "kind": "krilla",
+    "note": "feat/complex-script-copy: per-glyph ToUnicode + alias CIDs, drops /ActualText on aliased clusters"
+  },
+  "krilla-branch": {
+    "repo": "https://github.com/phoneee/krilla",
+    "commit": "e36138f19dcc6c0406a368bdda139bbab31b408f",
+    "kind": "krilla",
+    "note": "complex-script-copy on main b34af92: per-glyph ToUnicode + alias CIDs, keeps /ActualText"
+  },
+  "typst-main": {
+    "repo": "https://github.com/typst/typst",
+    "commit": "695ff9bbe3b5f24a28e57d147338c1cfc6f967b2",
+    "kind": "typst",
+    "note": "typst main, 2026-12-05"
+  },
+  "typst-main-patch": {
+    "repo": "https://github.com/typst/typst",
+    "commit": "695ff9bbe3b5f24a28e57d147338c1cfc6f967b2",
+    "kind": "typst",
+    "patch": "tools/typst/keep-clusters-in-one-text-item.patch",
+    "note": "typst main with each cluster kept in one text item"
+  }
+}

@@ -1,16 +1,8 @@
 {
   "name": "pdf-thai-copy-eval",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "private": true,
+  "description": "pdf.js text extraction for the harness",
   "dependencies": {
-    "pdfjs-dist": "^4.10.38"
+    "pdfjs-dist": "6.5.438"
   }
 }

@@ -1,0 +1,3732 @@
+[
+ {
+  "case": "4225-op-devanagari",
+  "source": "typst#4225 OP (Siddhanta not free; Noto Sans Devanagari)",
+  "font": "Noto Sans Devanagari",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.385,
+    "got": [
+     "आ रु॒दि॒क्मैरा यु॒धा नरा ऋ॒दि॒ ष्वा ऋ॒दि॒ ष्टीरासृक्षत ।",
+     "अन्वानदि॒ अह॑ वि॒वादि॒द्युत मैदि॒रु॒तदि॒ जज्झ॑तरिराव भा॒दि॒नरातदि॒ त्मन दि॒दि॒वा ॥"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.692,
+    "got": [
+     "आ रु॒दि॒क्मै \u0007 रायु॒ धा नरा\u000f ऋ॒दि॒ष् वाऋ॒दि॒ष्टी \u0014 रा\u000fसृ\u0016क्ष त ।",
+     "अन् वा",
+     "\u000fन",
+     "दि॒ अह॑\u000f वि॒ वादि॒द्यु त!\u000f मैदि॒रु॒ त!दि॒ जज्झ॑ \u000f त\u0014रिरावा भा॒ दि॒ न रा\u000fत'दि॒ त्मै न \u000f दि॒ *दि॒ वा+ ॥"
+    ]
+   },
+   "PDFium": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.043,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नर॑ ऋ॒ष्वा ऋ॒ष्टीर॑सृक्षत ।",
+     "अन्वे॑नाँ॒ अह॑ वि॒द्युतो॑म॒रुतो॒ जज्झ॑तीरिव भा॒नुर॑र्त॒ त्मना॑ दि॒वः दि॒ ॥"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.051,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नर॑ ऋ॒ ष्वा ऋ॒ ष्टीर॑सृक्षत ।",
+     "अन्वे॑नाँ॒ अह॑ वि॒द्युतो॑ म॒रुतो॒ जज्झ॑तीरिव भा॒नुर॑र्त॒ त्मना॑ दि॒ दि॒वः ॥"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.034,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नर॑ ऋ॒ष्वा ऋ॒ष्टीर॑सृक्षत ।",
+     "अन्वे॑नाँ॒ अह॑ वि॒द्युतो॑म॒रुतो॒ जज्झ॑तीरिव भा॒नुर॑र्त॒ त्मना॑ दि॒दि॒वः ॥"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.06,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नर॑ ऋ॒ष्वा ऋ॒ष्टीर॑सृक्षत ।",
+     "अन्वे॑नाँ॒॒ अह॑ वि॒द्युतो॑ म॒॒रुतो॒॒ जज्झ॑तीरिव भा॒नुर॑र्त॒॒ त्मना॑ दि॒दि॒वः ॥"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.564,
+    "got": [
+     "आ रु॒दि॒क्मै\u0007रा यु॒",
+     "धा नरा\u000f ऋ॒ दि॒ष्वा ऋ॒ दि॒ष्टी\u0014रा\u000fसृ\u0016क्षत ।",
+     "अन्वा",
+     "\u000fन"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 2.308,
+    "got": [
+     "आ रु॒दि॒क्मै(cid:7)रा(cid:9) यु॒(cid:11)",
+     "(cid:12)धा(cid:9) नरा(cid:15) ऋ॒दि॒ ष्वा(cid:9) ऋ॒दि॒ ष्टी(cid:20)रा(cid:15)सृ(cid:22)क्षत ।",
+     "अन्वा(cid:28)",
+     "(cid:15)न(cid:9)(cid:29)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-op-devanagari",
+  "source": "typst#4225 OP (Siddhanta not free; Noto Sans Devanagari)",
+  "font": "Noto Sans Devanagari",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.239,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नरा ऋ॒ ष्वा ऋ॒ ष्टीरासृक्षत ।",
+     "अन्वान अह॑ वि॒वाद्युत मैरु॒त जज्झ॑तरिराव भा॒नरात त्मन दि॒वा ॥"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.607,
+    "got": [
+     "आ रु॒ \u0004क्मै \u0007 रायु॒ धा नरा\u000f ऋ॒ \u0004ष् वाऋ॒ \u0004ष्टी \u0014 रा\u000fसृ\u0016क्ष त ।",
+     "अन् वा",
+     "\u000fन",
+     "\u0004 अह॑\u000f वि॒ वा\u0004द्यु त!\u000f मै \u0004रु॒ त!\u0004 जज्झ॑ \u000f त\u0014रिरावा भा॒ \u0004 न रा\u000fत'\u0004 त्मै न \u000f दि॒ * \u0004 वा+ ॥"
+    ]
+   },
+   "PDFium": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.043,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नर॑ ऋ॒ष्वा ऋ॒ष्टीर॑सृक्षत ।",
+     "अन्वे॑नाँ॒ अह॑ वि॒द्युतो॑म॒रुतो॒ जज्झ॑तीरिव भा॒नुर॑र्त॒ त्मना॑ दि॒वः दि॒ ॥"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.017,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नर॑ ऋ॒ ष्वा ऋ॒ ष्टीर॑सृक्षत ।",
+     "अन्वे॑नाँ॒ अह॑ वि॒द्युतो॑ म॒रुतो॒ जज्झ॑तीरिव भा॒नुर॑र्त॒ त्मना॑ दि॒वः ॥"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.009,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नर॑ ऋ॒ष्वा ऋ॒ष्टीर॑सृक्षत ।",
+     "अन्वे॑नाँ॒ अह॑ वि॒द्युतो॑म॒रुतो॒ जज्झ॑तीरिव भा॒नुर॑र्त॒ त्मना॑ दि॒वः ॥"
+    ]
+   },
+   "MuPDF": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "आ रु॒क्मैरा यु॒धा नर॑ ऋ॒ष्वा ऋ॒ष्टीर॑सृक्षत ।",
+     "अन्वे॑नाँ॒ अह॑ वि॒द्युतो॑ म॒रुतो॒ जज्झ॑तीरिव भा॒नुर॑र्त॒ त्मना॑ दि॒वः ॥"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.436,
+    "got": [
+     "आ रु॒\u0004क्मै\u0007रा यु॒",
+     "धा नरा\u000f ऋ॒ \u0004ष्वा ऋ॒ \u0004ष्टी\u0014रा\u000fसृ\u0016क्षत ।",
+     "अन्वा",
+     "\u000fन"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 2.684,
+    "got": [
+     "आ रु॒(cid:4)क्मै(cid:7)रा(cid:9) यु॒(cid:11)",
+     "(cid:12)धा(cid:9) नरा(cid:15) ऋ॒(cid:4) ष्वा(cid:9) ऋ॒(cid:4) ष्टी(cid:20)रा(cid:15)सृ(cid:22)क्षत ।",
+     "अन्वा(cid:28)",
+     "(cid:15)न(cid:9)(cid:29)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "source": "typst#4225 Waelwindows",
+  "font": "Amiri",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.762,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.095,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.857,
+    "got": [
+     "مفرد »حيفةص« إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.857,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.857,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "source": "typst#4225 Waelwindows",
+  "font": "Amiri",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.762,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.095,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.857,
+    "got": [
+     "مفرد »حيفةص« إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.857,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.857,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "source": "typst#4225 Waelwindows",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.048,
+    "got": [
+     "نسبة إإلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.857,
+    "got": [
+     "مفرد «صحيفة» لىإ إ نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.143,
+    "got": [
+     "نسبة إإلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.095,
+    "got": [
+     "نسبة إ إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.81,
+    "got": [
+     "مفرد »«صحيفة إلىإ نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.952,
+    "got": [
+     "مفرد»صحيفة« لىإ إنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.905,
+    "got": [
+     "درفم »ةفيحص« ىلإإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "source": "typst#4225 Waelwindows",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.667,
+    "got": [
+     "لى «صحيفة» مفردإ \u000f نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.095,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.762,
+    "got": [
+     "مفرد »«صحيفة إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.905,
+    "got": [
+     "مفرد»صحيفة« لىإ\u000fنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.19,
+    "got": [
+     "درفم »ةفيحص« ىلإ(cid:15) ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-bengali-ua1",
+  "source": "typst#4225 EdgeGreg",
+  "font": "Noto Sans Bengali",
+  "standard": "ua-1",
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.267,
+    "got": [
+     "শিশিক্ষাক্ষার্থীর্থীর্থী র নাক্ষাম"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.333,
+    "got": [
+     "শিশিক্ষাক্ষার্থীর্থীর্থী র নাক্ষা ম"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.267,
+    "got": [
+     "শিক্ষার্থীর্থীর নাম"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.267,
+    "got": [
+     "শিক্ষার্থীর্থীর নাম"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.4,
+    "got": [
+     "শিক্ষার্থী র্থী র নাম"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.267,
+    "got": [
+     "শিক্ষার্থীর্থীর নাম"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.2,
+    "got": [
+     "শিশিক্ষাক্ষার্থীর্থীর্থীর নাক্ষাম"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.267,
+    "got": [
+     "শিশিক্ষাক্ষার্থীর্থীর্থী র নাক্ষাম"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-bengali-ua1",
+  "source": "typst#4225 EdgeGreg",
+  "font": "Noto Sans Bengali",
+  "standard": "ua-1",
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.267,
+    "got": [
+     "শিশিক্ষাক্ষার্থীর্থীর্থী র নাক্ষাম"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.333,
+    "got": [
+     "শিশিক্ষাক্ষার্থীর্থীর্থী র নাক্ষা ম"
+    ]
+   },
+   "PDFium": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "শিক্ষার্থীর নাম"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.067,
+    "got": [
+     "শিক্ষার্থী র নাম"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.067,
+    "got": [
+     "শিক্ষার্থী র নাম"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "শিক্ষার্থীর নাম"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.2,
+    "got": [
+     "শিশিক্ষাক্ষার্থীর্থীর্থীর নাক্ষাম"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.267,
+    "got": [
+     "শিশিক্ষাক্ষার্থীর্থীর্থী র নাক্ষাম"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "source": "typst#4225 EdgeGreg",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.8,
+    "got": [
+     "بالطالب اسم"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.2,
+    "got": [
+     "اسم ب الطالب"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.7,
+    "got": [
+     "ب الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.6,
+    "got": [
+     "ب الطالباسم"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.0,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "source": "typst#4225 EdgeGreg",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.3,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.4,
+    "got": [
+     "اسم بلاطلا"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "اسم الطالب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.7,
+    "got": [
+     "الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.1,
+    "got": [
+     "اسم الطال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.3,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.0,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "source": "typst#4225 EdgeGreg",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.4,
+    "got": [
+     "طاللبب ععللم کا نن ام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.533,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.933,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک ن"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.867,
+    "got": [
+     "ل عل",
+     "ب ع ل م کا ننام",
+     "طال ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.133,
+    "got": [
+     "امننکام",
+     "ل",
+     "ل"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.333,
+    "got": [
+     "طاللبب ععللم کا ننام"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.333,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.6,
+    "got": [
+     "ع",
+     "ماا",
+     "ل"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "source": "typst#4225 EdgeGreg",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.467,
+    "got": [
+     "طانلببب نعللم کا نننام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.533,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.667,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.667,
+    "got": [
+     "ل عل",
+     "م کا ن ام",
+     "طا ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.8,
+    "got": [
+     "امنکام",
+     "لع",
+     "بلطا"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.733,
+    "got": [
+     "علم کا نام طال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.333,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.6,
+    "got": [
+     "ل",
+     "ع",
+     "بببلنااطن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "source": "typst#4225 EdgeGreg",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.538,
+    "got": [
+     "ننام داننشش ‌آ‌آموزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.462,
+    "got": [
+     "زموزآ‌ آ‌ ششز نآ‌د امزن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.462,
+    "got": [
+     "ز",
+     "ن ششآ‌آ‌موز",
+     "ام دان"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.615,
+    "got": [
+     "نن ام دانن ششآ‌آ‌موزز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.231,
+    "got": [
+     "زآ‌موز‌آ ش شندان امنن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.154,
+    "got": [
+     "موزز‌آ‌آننام داننشش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.231,
+    "got": [
+     "زموز‌آ‌آششزن‌آ دامزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.154,
+    "got": [
+     "ززوم‌آ‌آ",
+     "ششزن‌آد مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "source": "typst#4225 EdgeGreg",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.462,
+    "got": [
+     "ننام داننشش‌آ‌آموزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.308,
+    "got": [
+     "ززموآ‌آ‌ ششز نآ‌ام دز ن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.077,
+    "got": [
+     "ز",
+     "شن‌آمو",
+     "ام اد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.308,
+    "got": [
+     "ن ام دان ش آ‌موز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.923,
+    "got": [
+     "زآ‌مو شندا امن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.077,
+    "got": [
+     "آ‌مو ز",
+     "ننام دانن ش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.077,
+    "got": [
+     "ززمو‌آ‌آششزن‌آام دزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.154,
+    "got": [
+     "ززوم‌آ‌آ",
+     "ششزن‌آد مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "source": "typst#4225 haazeem",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.056,
+    "got": [
+     "الإدارة المالية في",
+     "11",
+     "مهمة غير مسجّجّل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.75,
+    "got": [
+     "يف المالية اإلدارة11لّجّج مس غري مهمة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.278,
+    "got": [
+     "اإلدارة المالية يف 11 مهمة غري ّج مسّجل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.556,
+    "got": [
+     "ّج",
+     "مسّجل",
+     "اإلدارة المالية يف 11مهمة غري"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.694,
+    "got": [
+     "يف المالية اإلدارة 11 لّجمسّج غري مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.222,
+    "got": [
+     "اإلدارة المالية يف11 مهمة غري مسّجّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.667,
+    "got": [
+     "في الماليةالإدارة11لجّ مسجّ غير مهمة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.861,
+    "got": [
+     "ل جّجّسم يرغ ةمهم",
+     "11",
+     "في ةيلاملا ةرادلإا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "source": "typst#4225 haazeem",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.056,
+    "got": [
+     "الإدارة المالية في",
+     "11",
+     "مهمة غير مسجّجّل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.639,
+    "got": [
+     "يف المالية اإلدارة11لّجّج مهمة غري مس"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.222,
+    "got": [
+     "اإلدارة المالية يف 11 مهمة غري جسمّل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.25,
+    "got": [
+     "اإلدارة المالية يف 11مهمة غري مسّج ل"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.667,
+    "got": [
+     "يف المالية اإلدارة 11 لّجمس غري مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.222,
+    "got": [
+     "اإلدارة المالية يف11 مهمة غري مس ّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.611,
+    "got": [
+     "في الماليةالإدارة11لجّجّ مهمة غير مس"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.861,
+    "got": [
+     "ل جّجّسم يرغ ةمهم",
+     "11",
+     "في ةيلاملا ةرادلإا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-khmer",
+  "source": "typst#4225 / krilla#425 Sovichea",
+  "font": "Noto Sans Khmer",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.879,
+    "got": [
+     "ព្រះរាជាណាចព្រះកកម្ពុម្ពុម្ពុជា",
+     "ម្ពុម្ពុម្ពុ ព្រះស្ត្រីស្ត្រី"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.061,
+    "got": [
+     "ព្រះ\u0002\u0003 រាជាណាចព្រះក កម្ពុម្ពុម្ពុ ជាម្ពុម្ពុម្ពុ ព្រះ ស្ត្រីស្ត្រី"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.848,
+    "got": [
+     "ព្រះរាជាណាចក្រកម្ពុម្ពុម្ពុជា",
+     "ម្ពុម្ពុម្ពុ",
+     "ស្ត្រីស្ត្រីស្ត្រី"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.545,
+    "got": [
+     "ព្រះរាជាណាចក្រកម្ពុម្ពុជា",
+     "ម្ពុម្ពុម្ពុ ស្ត្រីស្ត្រី"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.848,
+    "got": [
+     "ព្រះរាជាណាចក្រកម្ពុម្ពុម្ពុជា",
+     "ម្ពុម្ពុម្ពុ ស្ត្រីស្ត្រីស្ត្រី"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.879,
+    "got": [
+     "ព្រះ",
+     "រាជាណាចក្រកម្ពុម្ពុម្ពុជា",
+     "ម្ពុម្ពុម្ពុ ស្ត្រីស្ត្រីស្ត្រី"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.97,
+    "got": [
+     "ព្រះ\u0002\u0003រាជាណាចព្រះកកម្ពុម្ពុម្ពុជា",
+     "ម្ពុម្ពុម្ពុ ព្រះ",
+     "ស្ត្រីស្ត្រី"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.636,
+    "got": [
+     "ព្រះ(cid:2)(cid:3)រាជាណាចព្រះកកម្ពុម្ពុ",
+     "ម្ពុជា",
+     "ម្ពុ ព្រះ(cid:13)ស្ត្រី",
+     "ម្ពុម្ពុ"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-khmer",
+  "source": "typst#4225 / krilla#425 Sovichea",
+  "font": "Noto Sans Khmer",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.212,
+    "got": [
+     "ព្រះរាជាណាចព្រះកកម្ពុជា",
+     "ម្ពុ ព្រះ"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.515,
+    "got": [
+     "ព្រះ\u0002\u0003 រាជាណាចព្រះក កម្ពុ ជាម្ពុព្រះ",
+     "\u000e",
+     "\u000f"
+    ]
+   },
+   "PDFium": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "ព្រះរាជាណាចក្រកម្ពុជា",
+     "ម្ពុ ស្ត្រី"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "ព្រះរាជាណាចក្រកម្ពុជា",
+     "ម្ពុ ស្ត្រី"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "ព្រះរាជាណាចក្រកម្ពុជា",
+     "ម្ពុ ស្ត្រី"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.03,
+    "got": [
+     "ព្រះ",
+     "រាជាណាចក្រកម្ពុជា",
+     "ម្ពុ ស្ត្រី"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.364,
+    "got": [
+     "ព្រះ\u0002\u0003រាជាណាចព្រះកកម្ពុ",
+     "ជា",
+     "ម្ពុ",
+     "ព្រះ"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 2.424,
+    "got": [
+     "ព្រះ(cid:2)(cid:3)រាជាណាចព្រះកកម្ពុ(cid:10)",
+     "(cid:11)ជា",
+     "(cid:11) ព្រះ(cid:13)(cid:14)",
+     "ម្ពុ(cid:10)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "8767-din91379",
+  "source": "typst#8767 vk-github18",
+  "font": "default",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.663,
+    "got": [
+     "A̋A̋ C̀C̀ C̀C̄ C̀C̆ C̀C̈ C̀C̕ C̀C̣ C̀C̦ C̀c̨̆C̨̆ D̂D̂ F̀C̀ F̀C̄ G̀C̀ H̄C̄ H̄C̦ H̄ J́J́ J́J̌ K̀C̀ K̀D̂ K̀C̄ K̀K̇ K̀C̕ K̀ K̀C̦ K̀H",
+     "K̀h L̂D̂ L̂L̥ L̂L̥C̄ L̂C̦ M̀C̀ M̀D̂ M̀C̆ M̀M̐ N̂D̂ N̂C̄ N̂C̆ N̂C̦ P̀C̀ P̀C̄ P̀C̕ P̀C̣ R̆C̆ R̆L̥ R̆L̥C̄ S̀C̀ S̀C̄ S̀C̄ S̀ T̀T̀ T̀C̄",
+     "T̀C̈ T̀C̕ T̀ U̇K̇ Z̀C̀ Z̀C̄ Z̀C̆ Z̀C̈ Z̀Z̧ a̋A̋ c̀T̀ c̀C̄ c̀C̨̆ c̀C̈ c̀C̕ c̀C̣ c̀C̦ c̀c̨̆C̨̆ d̂d̂ f̀T̀ f̀C̄ g̀T̀ hC̄ hC̦ j́j́ k̀T̀",
+     "k̀d̂ k̀C̄ k̀K̇ k̀C̕ k̀ k̀C̦ k̀h l̂d̂ l̂L̥ l̂L̥C̄ l̂ C̦ m̀T̀ m̀d̂ m̀C̨̆ m̀M̐ n̂d̂ n̂C̄ n̂C̨̆ n̂C̦ p̀T̀ p̀C̄ p̀C̕ p̀C̣ r̆C̨̆ r̆L̥ r̆L̥C̄",
+     "s̀T̀ s̀C̄ s̀C̄ s̀ t̀T̀ t̀C̄ t̀C̕ t̀ u̇K̇ z̀T̀ z̀C̄ z̀C̨̆ z̀C̈ z̀Z̧ Ç̆C̆ Û̄C̄ ç̆C̨̆ û̄C̄ ÿ́j́ Č̕C̕ Č̕C̣ č̕C̕ č̕C̣ ē̍ē̍ Ī́j́ ī́j́",
+     "ō̍ē̍ Ž̦C̦ Ž̦Z̧ ž̦C̦ ž̦Z̧ Ḳ̄C̄ ḳ̄C̄ Ṣ̄C̄ ṣ̄C̄ Ṭ̄C̄ ṭ̄C̄ Ạ̈C̈ ạ̈C̈ Ọ̈C̈ ọ̈C̈ Ụ̄C̄ Ụ̄C̈ ụ̄C̄ ụ̄C̈"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.713,
+    "got": [
+     "A̋A̋ C̀C̀ C̀C̄ C̀C̆ C̀C̈ C̀C̕ C̀C̣ C̀C̦ C̀c̨̆C̨̆ D̂D̂ F̀C̀ F̀C̄ G̀C̀ H̄C̄ H̄C̦ H̄\u0013 J́J́ J́J̌ K̀C̀ K̀D̂ K̀C̄ K̀K̇ K̀C̕ K̀\u0019 K̀C̦ K̀\u001aH̄K̀\u001ah L̂D̂ L̂L̥ L̂L̥C̄ L̂C̦ M̀C̀ M̀D̂ M̀C̆ M̀M̐ N̂D̂ N̂C̄ N̂C̆ N̂C̦ P̀C̀ P̀C̄ P̀C̕ P̀C̣ R̆C̆ R̆L̥ R̆L̥C̄ S̀C̀ S̀C̄ S̀ \u0019C̄ S̀ \u0013 T̀T̀ T̀C̄T̀C̈ T̀C̕ T̀",
+     "\u0019 U̇K̇ Z̀C̀ Z̀C̄ Z̀C̆ Z̀C̈ Z̀Z̧ a̋A̋ c̀T̀ c̀C̄ c̀C̨̆ c̀C̈ c̀C̕ c̀C̣ c̀C̦ c̀c̨̆C̨̆ d̂d̂ f̀T̀ f̀C̄ g̀T̀",
+     "hC̄ hC̦ j́j́ k̀T̀k̀d̂ k̀C̄ k̀K̇ k̀C̕ k̀",
+     "\u0019 k̀C̦ k̀",
+     "\u001a",
+     "h l̂d̂ l̂L̥ l̂L̥C̄ l̂C̦ m̀T̀ m̀d̂ m̀C̨̆ m̀M̐ n̂d̂ n̂C̄ n̂C̨̆ n̂C̦ p̀T̀ p̀C̄ p̀C̕ p̀C̣ r̆C̨̆ r̆L̥ r̆L̥C̄s̀T̀ s̀C̄ s̀",
+     "\u0019C̄ s̀",
+     "\u0013 t̀T̀ t̀C̄ t̀C̕ t̀"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.569,
+    "got": [
+     "A̋A̋ C̀C̀ C̄C̄C̆C̆C̈C̈C̕C̕C̣C̣ C̦C̦ C̨̆C̨̆ D̂D̂ F̀F̀F̄F̄",
+     "G̀G̀ H̄H̄ H̦H̦ H̱ J́J́J̌",
+     "J̌ K̀K̀ K̂K̂ K̄K̄K̇K̇ K̕K̛K̦K̦ K͟H",
+     "K͟h L̂L̂ L̥L̥L̥̄L̥̄",
+     "L̥̄ L̦L̦ M̀M̀ M̂M̂ M̆M̆ M̐M̐ N̂N̂ N̄N̄N̆N̆N̦N̦ P̀P̀P̄P̄P̕ P̣P̣ R̆R̆R̥R̥ R̥̄R̥̄",
+     "R̥̄",
+     "S̀S̀S̄S̄S̛̄S̛̄S̱ T̀T̀ T̄T̄",
+     "T̈T̈T̕T̛ U̇U̇ Z̀Z̀Z̄Z̄Z̆Z̆Z̈Z̈Z̧Z̧ a̋a̋ c̀c̀ c̄c̄c̆c̆c̈c̕ c̣c̣ c̦c̦c̨̆c̨̆ d̂c̨̆ d̂f̀f̄ g̀g̀ h̄h̄h̦h̦ j́ k̀j́"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.521,
+    "got": [
+     "A̋A̋ C̀C̀ C̄C̄ C̆C̆ C̈C̈ C̕ C̕ C̣C̣ C̦C̦ C̨̆C̨̆ D̂D̂ F̀F̀ F̄F̄ G̀G̀ H̄H̄ H̦H̦ H̱ J́ J́ J̌ J̌ K̀K̀ K̂K̂ K̄K̄ K̇K̇ K̕ K̛ K̦K̦ K͟H",
+     "K͟h L̂L̂ L̥L̥ L̥̄L̥̄L̥̄ L̦L̦ M̀M̀ M̂M̂ M̆M̆ M̐M̐ N̂N̂ N̄N̄ N̆N̆ N̦N̦ P̀P̀ P̄P̄ P̕ P̣P̣ R̆R̆ R̥R̥ R̥̄R̥̄R̥̄ S̀S̀ S̄S̄ S̛̄S̛̄ S̱ T̀T̀ T̄T̄",
+     "T̈T̈ T̕ T̛ U̇U̇ Z̀Z̀ Z̄Z̄ Z̆Z̆ Z̈Z̈ Z̧Z̧ a̋a̋ c̀c̀ c̄c̄ c̆c̆ c̈ c̕ c̣c̣ c̦c̦ c̨̆c̨̆ c̨̆ d̂d̂ f̀ f̄ g̀g̀ h̄h̄ h̦h̦ j́j́ k̀k̀",
+     "k̂k̂ k̄k̄ k̇k̇ k̕ k̛ k̦ k̦ k͟h l̂l̂ l̥l̥ l̥̄l̥̄l̥̄ l̦ l̦ m̀m̀ m̂m̂ m̆m̆ m̐m̐ n̂n̂ n̄n̄ n̆n̆ n̦n̦ p̀p̀ p̄p̄ p̕ p̣p̣ r̆r̆ r̥r̥ r̥̄r̥̄ r̥̄",
+     "s̀s̀ s̄s̄ s̛̄s̛̄ s̱ t̀ t̄ t̕ t̛ u̇u̇ z̀z̀ z̄z̄ z̆z̆ z̈z̈ z̧z̧ Ç̆Ç̆ Û̄Û̄ ç̆ç̆ û̄û̄ ÿ́ÿ́ Č̕ Č̣ č̕ č̣č̣ ē̍ē̍ Ī́ ī́",
+     "ō̍ō̍ Ž̦ Ž̧ ž̦ ž̧ Ḳ̄ ḳ̄ Ṣ̄ ṣ̄ Ṭ̄ ṭ̄ Ạ̈ ạ̈ Ọ̈ ọ̈ Ụ̄ Ụ̈ ụ̄ ụ̈"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.525,
+    "got": [
+     "A̋A̋ C̀C̀ C̄C̄ C̆C̆ C̈C̈ C̕C̕C̣C̣ C̦C̦ C̨̆C̨̆ D̂ D̂ F̀F̀ F̄F̄ G̀G̀ H̄H̄ H̦H̦ H̱ J́J́J̌J̌K̀K̀ K̂K̂ K̄K̄ K̇K̇ K̕ K̛ K̦K̦ K͟H",
+     "K͟h L̂ L̂ L̥L̥ L̥̄L̥̄L̥̄ L̦L̦ M̀ M̀ M̂ M̂ M̆ M̆ M̐M̐ N̂ N̂ N̄N̄ N̆N̆ N̦N̦ P̀P̀ P̄P̄ P̕ P̣P̣ R̆R̆ R̥R̥ R̥̄R̥̄R̥̄ S̀S̀ S̄S̄ S̛̄S̛̄ S̱ T̀T̀ T̄T̄",
+     "T̈T̈ T̕ T̛ U̇U̇ Z̀Z̀ Z̄Z̄ Z̆Z̆ Z̈Z̈ Z̧Z̧ a̋a̋ c̀c̀ c̄c̄ c̆c̆ c̈ c̕ c̣c̣ c̦c̦c̨̆c̨̆c̨̆ d̂d̂ f̀ f̄ g̀g̀ h̄h̄ h̦h̦ j́j́k̀k̀",
+     "k̂k̂ k̄k̄ k̇k̇ k̕ k̛ k̦k̦ k͟h l̂l̂ l̥l̥l̥̄l̥̄l̥̄l̦l̦m̀ m̀ m̂ m̂ m̆ m̆ m̐m̐ n̂n̂ n̄n̄ n̆n̆ n̦n̦ p̀p̀ p̄p̄ p̕ p̣p̣ r̆r̆ r̥r̥ r̥̄r̥̄r̥̄",
+     "s̀s̀ s̄s̄ s̛̄s̛̄ s̱t̀ t̄ t̕ t̛ u̇u̇ z̀z̀ z̄z̄ z̆z̆ z̈z̈ z̧z̧ Ç̆Ç̆ Û̄Û̄ ç̆ç̆ û̄û̄ ÿ́ÿ́ Č̕ Č̣ č̕ č̣č̣ ē̍ē̍ Ī́ ī́",
+     "ō̍ō̍ Ž̦ Ž̧ ž̦ ž̧ Ḳ̄ ḳ̄ Ṣ̄ ṣ̄ Ṭ̄ ṭ̄ Ạ̈ ạ̈ Ọ̈ ọ̈ Ụ̄ Ụ̈ ụ̄ ụ̈"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.729,
+    "got": [
+     "A̋A̋ C̀C̀ C̄C̄ C̆C̆ C̈C̈ C̕C̕ C̣C̣ C̦C̦ C̨̨̆̆C̨̆ D̂D̂ F̀F̀̀ F̄F̄̄ G̀G̀̀ H̄H̄̄ H̦H̦̦ H̱ J́J́ J̌J̌ K̀K̀̀ K̂K̂̂ K̄K̄̄ K̇K̇ K̕̕ K̛ K̦K̦̦ K͟H",
+     "K͟h L̂L̂̂ L̥L̥ L̥̄L̥̄L̥̄̄ L̦L̦̦ M̀M̀̀ M̂M̂̂ M̆M̆̆ M̐M̐ N̂N̂̂ N̄N̄̄ N̆N̆̆ N̦N̦̦ P̀P̀̀ P̄P̄̄ P̕̕ P̣P̣̣ R̆R̆̆ R̥R̥̥ R̥̄R̥̄R̥̄̄ S̀S̀̀ S̄S̄̄ S̛̄S̛̄̄ S̱ T̀T̀ T̄T̄̄",
+     "T̈T̈̈ T̕̕ T̛ U̇U̇̇ Z̀Z̀̀ Z̄Z̄̄ Z̆Z̆̆ Z̈Z̈̈ Z̧Z̧ a̋a̋̋ c̀c̀̀ c̄c̄̄ c̆c̆̆ c̈̈ c̕̕ c̣c̣̣ c̦c̦̦ c̨̆c̨̆c̨̨̆̆ d̂d̂ f̀ f̄̄ g̀g̀̀ h̄h̄̄ h̦h̦̦ j́j́ k̀k̀̀",
+     "k̂k̂̂ k̄k̄̄ k̇k̇̇ k̕̕ k̛ k̦k̦̦ k͟h l̂l̂̂ l̥l̥̥ l̥̄l̥̄l̥̄̄ l̦l̦̦ m̀m̀̀ m̂m̂̂ m̆m̆̆ m̐m̐̐ n̂n̂̂ n̄n̄̄ n̆n̆̆ n̦n̦̦ p̀p̀̀ p̄p̄̄ p̕̕ p̣p̣̣ r̆r̆̆ r̥r̥̥ r̥̄r̥̄r̥̄̄",
+     "s̀s̀̀ s̄s̄̄ s̛̄s̛̄̄ s̱ t̀ t̄̄ t̕̕ t̛ u̇u̇̇ z̀z̀̀ z̄z̄̄ z̆z̆̆ z̈z̈̈ z̧z̧̧ Ç̆Ç̆̆ Û̄Û̄̄ ç̆ç̆̆ û̄û̄̄ ÿ́ÿ́́ Č̕ Č̣̣ č̕ č̣č̣̣ ē̍ē̍ Ī́ ī́",
+     "ō̍ō̍̍ Ž̦ Ž̧̧ ž̦ ž̧̧ Ḳ̄ ḳ̄ Ṣ̄ ṣ̄ Ṭ̄ ṭ̄ Ạ̈ ạ̈ Ọ̈ ọ̈ Ụ̄ Ụ̈̈ ụ̄ ụ̈̈"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.691,
+    "got": [
+     "A̋A̋ C̀C̀ C̀C̄ C̀C̆ C̀C̈ C̀C̕ C̀C̣ C̀C̦ C̀c̨̆C̨̆ D̂D̂ F̀C̀ F̀C̄ G̀C̀ H̄C̄ H̄C̦ H̄ \u0013 J́J́ J́J̌ K̀C̀ K̀D̂ K̀C̄ K̀K̇ K̀C̕ K̀\u0019 K̀C̦ K̀\u001aH̄",
+     "K̀\u001ah L̂D̂ L̂L̥ L̂L̥C̄ L̂C̦ M̀C̀ M̀D̂ M̀C̆ M̀M̐ N̂D̂ N̂C̄ N̂C̆ N̂C̦ P̀C̀ P̀C̄ P̀C̕ P̀C̣ R̆C̆ R̆L̥ R̆L̥C̄ S̀C̀ S̀C̄ S̀\u0019C̄ S̀\u0013 T̀T̀ T̀C̄",
+     "T̀C̈ T̀C̕ T̀\u0019 U̇K̇ Z̀C̀ Z̀C̄ Z̀C̆ Z̀C̈ Z̀Z̧ a̋A̋ c̀T̀ c̀C̄ c̀C̨̆ c̀C̈ c̀C̕ c̀C̣ c̀C̦ c̀c̨̆C̨̆ d̂d̂ f̀T̀ f̀C̄ g̀T̀ hC̄ hC̦ j́j́ k̀T̀",
+     "k̀d̂ k̀C̄ k̀K̇ k̀C̕ k̀\u0019 k̀C̦ k̀\u001ah l̂d̂ l̂L̥ l̂L̥C̄ l̂C̦ m̀T̀ m̀d̂ m̀C̨̆ m̀M̐ n̂d̂ n̂C̄ n̂C̨̆ n̂C̦ p̀T̀ p̀C̄ p̀C̕ p̀C̣ r̆C̨̆ r̆L̥ r̆L̥C̄",
+     "s̀T̀ s̀C̄ s̀\u0019C̄ s̀\u0013 t̀T̀ t̀C̄ t̀C̕ t̀\u0019 u̇K̇ z̀T̀ z̀C̄ z̀C̨̆ z̀C̈ z̀Z̧ Ç̆C̆ Û̄C̄ ç̆C̨̆ û̄C̄ ÿ́j́ Č̕C̕ Č̕C̣ č̕C̕ č̕C̣ ē̍ē̍ Ī́j́ ī́j́",
+     "ō̍ē̍ Ž̦C̦ Ž̦Z̧ ž̦C̦ ž̦Z̧ Ḳ̄C̄ ḳ̄C̄ Ṣ̄C̄ ṣ̄C̄ Ṭ̄C̄ ṭ̄C̄ Ạ̈C̈ ạ̈C̈ Ọ̈C̈ ọ̈C̈ Ụ̄C̄ Ụ̄C̈ ụ̄C̄ ụ̄C̈"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.963,
+    "got": [
+     "A̋A̋ C̀C̀ C̀C̄ C̀C̆ C̀C̈ C̀C̕ C̀C̣ C̀C̦ C̀c̨̆",
+     "C̨̆ D̂D̂ F̀C̀ F̀C̄ G̀C̀ H̄C̄ H̄C̦ H̄(cid:19) J́J́ J́J̌ K̀C̀ K̀D̂ K̀C̄ K̀K̇ K̀C̕ K̀(cid:25) K̀C̦ K̀(cid:26)H̄",
+     "K̀(cid:26)h L̂D̂ L̂L̥ L̂L̥",
+     "C̄ L̂C̦ M̀C̀ M̀D̂ M̀C̆ M̀M̐ N̂D̂ N̂C̄ N̂C̆ N̂C̦ P̀C̀ P̀C̄ P̀C̕ P̀C̣ R̆C̆ R̆L̥ R̆L̥",
+     "C̄ S̀C̀ S̀C̄ S̀(cid:25)",
+     "C̄ S̀(cid:19) T̀T̀ T̀C̄",
+     "T̀C̈ T̀C̕ T̀(cid:25) U̇K̇ Z̀C̀ Z̀C̄ Z̀C̆ Z̀C̈ Z̀Z̧ a̋A̋ c̀T̀ c̀C̄ c̀C̨̆ c̀C̈ c̀C̕ c̀C̣ c̀C̦ c̀ c̨̆",
+     "k̀d̂ k̀C̄ k̀K̇ k̀C̕ k̀(cid:25) k̀C̦ k̀(cid:26)h l̂d̂ l̂L̥ l̂L̥"
+    ]
+   }
+  }
+ },
+ {
+  "case": "8767-din91379",
+  "source": "typst#8767 vk-github18",
+  "font": "default",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.217,
+    "got": [
+     "A̋ C̀ C̀ C̀ C̀ C̀ C̀ C̀ C̀ D̂ F̀ F̀ G̀ H̄ H̄ H̄ J́ J́ K̀ K̀ K̀ K̀ K̀ K̀ K̀ K̀H",
+     "K̀h L̂ L̂ L̂ L̂ M̀ M̀ M̀ M̀ N̂ N̂ N̂ N̂ P̀ P̀ P̀ P̀ R̆ R̆ R̆ S̀ S̀ S̀ S̀ T̀ T̀",
+     "T̀ T̀ T̀ U̇ Z̀ Z̀ Z̀ Z̀ Z̀ a̋ c̀ c̀ c̀ c̀ c̀ c̀ c̀ c̀ d̂ f̀ f̀ g̀ h h j́ k̀",
+     "k̀ k̀ k̀ k̀ k̀ k̀ k̀h l̂ l̂ l̂ l̂ m̀ m̀ m̀ m̀ n̂ n̂ n̂ n̂ p̀ p̀ p̀ p̀ r̆ r̆ r̆",
+     "s̀ s̀ s̀ s̀ t̀ t̀ t̀ t̀ u̇ z̀ z̀ z̀ z̀ z̀ Ç̆ Û̄ ç̆ û̄ ÿ́ Č̕ Č̕ č̕ č̕ ē̍ Ī́ ī́",
+     "ō̍ Ž̦ Ž̦ ž̦ ž̦ Ḳ̄ ḳ̄ Ṣ̄ ṣ̄ Ṭ̄ ṭ̄ Ạ̈ ạ̈ Ọ̈ ọ̈ Ụ̄ Ụ̄ ụ̄ ụ̄"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.689,
+    "got": [
+     "A̋\u0002 C̀\u0005 C̀\u0006 C̀\u0007 C̀\b C̀C̀C̀C̀D̂\u000f F̀\u0005 F̀\u0006 G̀\u0005 H̄\u0006 H̄H̄\u0013 J́\u0015 J́\u0016 K̀\u0005 K̀\u000f K̀\u0006 K̀\u0018 K̀K̀\u0019 K̀K̀\u001aH̄K̀\u001ah L̂ \u000f L̂",
+     "L̂",
+     "\u0006 L̂M̀ \u0005 M̀ \u000f M̀ \u0007 M̀ N̂ \u000f N̂ \u0006 N̂ \u0007 N̂P̀ \u0005 P̀ \u0006 P̀P̀R̆ \u0007 R̆",
+     "R̆",
+     "\u0006 S̀ \u0005 S̀ \u0006 S̀ \u0019 \u0006 S̀ \u0013 T̀ % T̀ \u0006T̀",
+     "\b T̀T̀",
+     "\u0019 U̇",
+     "\u0018 Z̀"
+    ]
+   },
+   "PDFium": {
+    "exact": 1,
+    "of": 6,
+    "cer": 0.072,
+    "got": [
+     "A̋ C̀ C̄ C̆ C̈ C̕ C̣ C̦ C̨̆D̂ F̀ F̄ G̀ H̄ H̦ H̱J́ J̌ K̀ K̂ K̄ K̇ K̕K̛K̦ K͟H",
+     "K͟h L̂ L̥ L̥̄ L̦ M̀ M̂ M̆ M̐ N̂ N̄ N̆ N̦ P̀ P̄ P̕ P̣ R̆ R̥ R̥̄ S̀ S̄ S̛̄ S̱T̀ T̄",
+     "T̈ T̕T̛U̇ Z̀ Z̄ Z̆ Z̈ Z̧ a̋ c̀ c̄ c̆ c̈c̕ c̣ c̦ c̨̆ d̂ f̀f̄g̀ h̄ h̦ j́ k̀",
+     "k̂ k̄ k̇ k̕ k̛ k̦ k͟h l̂ l̥ l̥̄ l̦ m̀ m̂ m̆ m̐ n̂ n̄ n̆ n̦ p̀ p̄ p̕ p̣ r̆ r̥ r̥̄",
+     "s̀ s̄ s̛̄s̱t̀t̄t̕t̛ u̇ z̀ z̄ z̆ z̈ z̧ Ç̆ Û̄ ç̆ û̄ ÿ́ Č̕Č̣ č̕ č̣ ē̍ Ī́ī́",
+     "ō̍ Ž̦Ž̧ž̦ ž̧Ḳ̄ḳ̄Ṣ̄ṣ̄Ṭ̄ṭ̄Ạ̈ạ̈Ọ̈ọ̈Ụ̄Ụ̈ụ̄ụ̈"
+    ]
+   },
+   "poppler": {
+    "exact": 6,
+    "of": 6,
+    "cer": 0.0,
+    "got": [
+     "A̋ C̀ C̄ C̆ C̈ C̕ C̣ C̦ C̨̆ D̂ F̀ F̄ G̀ H̄ H̦ H̱ J́ J̌ K̀ K̂ K̄ K̇ K̕ K̛ K̦ K͟H",
+     "K͟h L̂ L̥ L̥̄ L̦ M̀ M̂ M̆ M̐ N̂ N̄ N̆ N̦ P̀ P̄ P̕ P̣ R̆ R̥ R̥̄ S̀ S̄ S̛̄ S̱ T̀ T̄",
+     "T̈ T̕ T̛ U̇ Z̀ Z̄ Z̆ Z̈ Z̧ a̋ c̀ c̄ c̆ c̈ c̕ c̣ c̦ c̨̆ d̂ f̀ f̄ g̀ h̄ h̦ j́ k̀",
+     "k̂ k̄ k̇ k̕ k̛ k̦ k͟h l̂ l̥ l̥̄ l̦ m̀ m̂ m̆ m̐ n̂ n̄ n̆ n̦ p̀ p̄ p̕ p̣ r̆ r̥ r̥̄",
+     "s̀ s̄ s̛̄ s̱ t̀ t̄ t̕ t̛ u̇ z̀ z̄ z̆ z̈ z̧ Ç̆ Û̄ ç̆ û̄ ÿ́ Č̕ Č̣ č̕ č̣ ē̍ Ī́ ī́",
+     "ō̍ Ž̦ Ž̧ ž̦ ž̧ Ḳ̄ ḳ̄ Ṣ̄ ṣ̄ Ṭ̄ ṭ̄ Ạ̈ ạ̈ Ọ̈ ọ̈ Ụ̄ Ụ̈ ụ̄ ụ̈"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 3,
+    "of": 6,
+    "cer": 0.018,
+    "got": [
+     "A̋ C̀ C̄ C̆ C̈ C̕C̣ C̦ C̨̆ D̂ F̀ F̄ G̀ H̄ H̦ H̱ J́J̌K̀ K̂ K̄ K̇ K̕ K̛ K̦ K͟H",
+     "K͟h L̂ L̥ L̥̄ L̦ M̀ M̂ M̆ M̐ N̂ N̄ N̆ N̦ P̀ P̄ P̕ P̣ R̆ R̥ R̥̄ S̀ S̄ S̛̄ S̱ T̀ T̄",
+     "T̈ T̕ T̛ U̇ Z̀ Z̄ Z̆ Z̈ Z̧ a̋ c̀ c̄ c̆ c̈ c̕ c̣ c̦c̨̆ d̂ f̀ f̄ g̀ h̄ h̦ j́k̀",
+     "k̂ k̄ k̇ k̕ k̛ k̦ k͟h l̂ l̥l̥̄l̦m̀ m̂ m̆ m̐ n̂ n̄ n̆ n̦ p̀ p̄ p̕ p̣ r̆ r̥ r̥̄",
+     "s̀ s̄ s̛̄ s̱ t̀ t̄ t̕ t̛ u̇ z̀ z̄ z̆ z̈ z̧ Ç̆ Û̄ ç̆ û̄ ÿ́ Č̕ Č̣ č̕ č̣ ē̍ Ī́ ī́",
+     "ō̍ Ž̦ Ž̧ ž̦ ž̧ Ḳ̄ ḳ̄ Ṣ̄ ṣ̄ Ṭ̄ ṭ̄ Ạ̈ ạ̈ Ọ̈ ọ̈ Ụ̄ Ụ̈ ụ̄ ụ̈"
+    ]
+   },
+   "MuPDF": {
+    "exact": 6,
+    "of": 6,
+    "cer": 0.0,
+    "got": [
+     "A̋ C̀ C̄ C̆ C̈ C̕ C̣ C̦ C̨̆ D̂ F̀ F̄ G̀ H̄ H̦ H̱ J́ J̌ K̀ K̂ K̄ K̇ K̕ K̛ K̦ K͟H",
+     "K͟h L̂ L̥ L̥̄ L̦ M̀ M̂ M̆ M̐ N̂ N̄ N̆ N̦ P̀ P̄ P̕ P̣ R̆ R̥ R̥̄ S̀ S̄ S̛̄ S̱ T̀ T̄",
+     "T̈ T̕ T̛ U̇ Z̀ Z̄ Z̆ Z̈ Z̧ a̋ c̀ c̄ c̆ c̈ c̕ c̣ c̦ c̨̆ d̂ f̀ f̄ g̀ h̄ h̦ j́ k̀",
+     "k̂ k̄ k̇ k̕ k̛ k̦ k͟h l̂ l̥ l̥̄ l̦ m̀ m̂ m̆ m̐ n̂ n̄ n̆ n̦ p̀ p̄ p̕ p̣ r̆ r̥ r̥̄",
+     "s̀ s̄ s̛̄ s̱ t̀ t̄ t̕ t̛ u̇ z̀ z̄ z̆ z̈ z̧ Ç̆ Û̄ ç̆ û̄ ÿ́ Č̕ Č̣ č̕ č̣ ē̍ Ī́ ī́",
+     "ō̍ Ž̦ Ž̧ ž̦ ž̧ Ḳ̄ ḳ̄ Ṣ̄ ṣ̄ Ṭ̄ ṭ̄ Ạ̈ ạ̈ Ọ̈ ọ̈ Ụ̄ Ụ̈ ụ̄ ụ̈"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 6,
+    "cer": 0.453,
+    "got": [
+     "A̋\u0002 C̀\u0005 C̀\u0006 C̀\u0007 C̀\b C̀ C̀",
+     "C̀",
+     "C̀",
+     "D̂\u000f F̀\u0005 F̀\u0006 G̀\u0005 H̄\u0006 H̄",
+     "H̄ \u0013 J́\u0015 J́\u0016 K̀\u0005 K̀\u000f K̀\u0006 K̀\u0018 K̀ K̀\u0019 K̀",
+     "K̀\u001aH̄",
+     "K̀\u001ah L̂\u000f L̂",
+     "L̂"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 6,
+    "cer": 2.847,
+    "got": [
+     "A̋(cid:2) C̀(cid:5) C̀(cid:6) C̀(cid:7) C̀(cid:8) C̀(cid:9) C̀(cid:10) C̀(cid:11) C̀(cid:12)",
+     "(cid:13) D̂(cid:15) F̀(cid:5) F̀(cid:6) G̀(cid:5) H̄(cid:6) H̄(cid:11) H̄(cid:19) J́(cid:21) J́(cid:22) K̀(cid:5) K̀(cid:15) K̀(cid:6) K̀(cid:24) K̀(cid:9) K̀(cid:25) K̀(cid:11) K̀(cid:26)H̄",
+     "K̀(cid:26)h L̂(cid:15) L̂(cid:29) L̂(cid:29)",
+     "(cid:6) L̂(cid:11) M̀(cid:5) M̀(cid:15) M̀(cid:7) M̀(cid:31) N̂(cid:15) N̂(cid:6) N̂(cid:7) N̂(cid:11) P̀(cid:5) P̀(cid:6) P̀(cid:9) P̀(cid:10) R̆(cid:7) R̆(cid:29) R̆(cid:29)",
+     "(cid:6) S̀(cid:5) S̀(cid:6) S̀(cid:25)",
+     "(cid:6) S̀(cid:19) T̀(cid:37) T̀(cid:6)",
+     "T̀(cid:8) T̀(cid:9) T̀(cid:25) U̇(cid:24) Z̀(cid:5) Z̀(cid:6) Z̀(cid:7) Z̀(cid:8) Z̀(cid:40) a̋(cid:2) c̀(cid:37) c̀(cid:6) c̀(cid:13) c̀(cid:8) c̀(cid:9) c̀(cid:10) c̀(cid:11) c̀ (cid:12)",
+     "k̀(cid:44) k̀(cid:6) k̀(cid:24) k̀(cid:9) k̀(cid:25) k̀(cid:11) k̀(cid:26)h l̂(cid:44) l̂(cid:29) l̂(cid:29)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "8767-monegasque",
+  "source": "typst#8767 jeanm",
+  "font": "default",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.25,
+    "got": [
+     "Niculi̍i̍n sü̍i̍bitu"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.375,
+    "got": [
+     "Niculi̍i̍ n sü̍i̍ bitu"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.375,
+    "got": [
+     "Niculi̍n sü̍ i̍",
+     "ü̍bitu"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.25,
+    "got": [
+     "Niculi̍i̍n sü̍ü̍bitu"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.25,
+    "got": [
+     "Niculi̍i̍n sü̍ü̍bitu"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.312,
+    "got": [
+     "Niculi̍i̍n sü̍ü̍̍bitu"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.25,
+    "got": [
+     "Niculi̍i̍n sü̍i̍bitu"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.312,
+    "got": [
+     "Niculi̍i̍n sü̍i̍ bitu"
+    ]
+   }
+  }
+ },
+ {
+  "case": "8767-monegasque",
+  "source": "typst#8767 jeanm",
+  "font": "default",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "Niculi̍n sü̍bitu"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.375,
+    "got": [
+     "Niculi̍ \u0007 n sü̍ \u0007 bitu"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.25,
+    "got": [
+     "Niculi̍n s i̍ ü̍bitu"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.062,
+    "got": [
+     "Niculi̍n sü̍ bitu"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "Niculi̍n sü̍bitu"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "Niculi̍n sü̍bitu"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.125,
+    "got": [
+     "Niculi̍\u0007n sü̍\u0007bitu"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.938,
+    "got": [
+     "Niculi̍(cid:7)n sü̍(cid:7) bitu"
+    ]
+   }
+  }
+ },
+ {
+  "case": "7610-thai-notosans",
+  "source": "typst#7610 FUNCTIAL",
+  "font": "Noto Sans Thai",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.147,
+    "got": [
+     "ไนท์คอลัมนสต์ เพรสพซซาฟาสต์ฟฟู้ด เปปเปอรมนต์เซอรไพรสเกสต์เฮาสขั้ขั้นตอน"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.4,
+    "got": [
+     "ไนท์\u0004 คอลั\b มน สต์\u0004 เพรสพ ซซ\u0012าฟาสต์\u0004 ฟ\u0015ฟู้ ด เปปเปอร\u0004มนต์\u0004 เซอร\u0004ไพรส\u0004เกสต์\u0004 เฮาส\u0004ขั้ \bขั้ นต์ อน"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.12,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอ ฟู้ ร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นขั้ ตอน"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.08,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.08,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.08,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.28,
+    "got": [
+     "ไนท์\u0004คอลั\bมน",
+     "สต์\u0004 เพรสพ",
+     "ซซ\u0012าฟาสต์\u0004ฟ\u0015ฟู้ด เปปเปอร\u0004ม"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.653,
+    "got": [
+     "ไนท์(cid:4)คอลั(cid:8)มน(cid:10)สต์(cid:4) เพรสพ(cid:10)ซซ(cid:18)าฟาสต์(cid:4)ฟ(cid:21)",
+     "ฟู้ด เปปเปอร(cid:4)ม(cid:10)นต์(cid:4)เซอร(cid:4)ไพรส(cid:4)เกสต์(cid:4)เฮาส(cid:4)ขั้(cid:8)",
+     "ขั้นต์อน"
+    ]
+   }
+  }
+ },
+ {
+  "case": "7610-thai-notosans",
+  "source": "typst#7610 FUNCTIAL",
+  "font": "Noto Sans Thai",
+  "standard": null,
+  "build": "main+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.053,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟูฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขัขั้นตอน"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.067,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟูฟู้ ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขัขั้นตอน"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.12,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอ ฟู้ ร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นขั้ ตอน"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.08,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.08,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.08,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.053,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟูฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขัขั้นตอน"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.08,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู",
+     "ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั",
+     "ขั้นตอน"
+    ]
+   }
+  }
+ },
+ {
+  "case": "7610-thai-notosans",
+  "source": "typst#7610 FUNCTIAL",
+  "font": "Noto Sans Thai",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.133,
+    "got": [
+     "ไนท์คอลัมนสต์ เพรสพซซาฟาสต์ฟด เปปเปอรมนต์เซอรไพรสเกสต์เฮาสขั้นตอน"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.347,
+    "got": [
+     "ไนท์\u0004 คอลั\b มน สต์\u0004 เพรสพ ซซ\u0012าฟาสต์\u0004 ฟ\u0015\u0016ด เปปเปอร\u0004ม นต์\u0004 เซอร\u0004ไพรส\u0004เกสต์\u0004 เฮาส\u0004ขั้ \b",
+     "นต์ อน"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.12,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอ ฟู้ ร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นขั้ ตอน"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.253,
+    "got": [
+     "ไนท์\u0004คอลั\bมน",
+     "สต์\u0004 เพรสพ",
+     "ซซ\u0012าฟาสต์\u0004ฟ\u0015\u0016ด เปปเปอร\u0004ม"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.813,
+    "got": [
+     "ไนท์(cid:4)คอลั(cid:8)มน(cid:10)สต์(cid:4) เพรสพ(cid:10)ซซ(cid:18)าฟาสต์(cid:4)ฟ(cid:21)",
+     "(cid:22)ด เปปเปอร(cid:4)ม(cid:10)นต์(cid:4)เซอร(cid:4)ไพรส(cid:4)เกสต์(cid:4)เฮาส(cid:4)ขั้(cid:8)",
+     "(cid:28)นต์อน"
+    ]
+   }
+  }
+ },
+ {
+  "case": "7610-thai-notosans",
+  "source": "typst#7610 FUNCTIAL",
+  "font": "Noto Sans Thai",
+  "standard": null,
+  "build": "patch+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "pdf.js": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.12,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอ ฟู้ ร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นขั้ ตอน"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "pypdf": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.027,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู",
+     "้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั",
+     "้นตอน"
+    ]
+   }
+  }
+ },
+ {
+  "case": "7610-thai-sarabun",
+  "source": "typst#7610 FUNCTIAL",
+  "font": "Sarabun",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.16,
+    "got": [
+     "ไนท์คอลัมนสต์ เพรสพซซาฟาสต์ฟด เปปเปอรมนต์เซอรไพรสเกสต์เฮาสขั้ขั้นตอน"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.373,
+    "got": [
+     "ไนท์\u0004 คอลั\b มน สต์\u0004 เพรสพซซ\u0012าฟาสต์\u0004 ฟ\u0015\u0016ด เปปเปอร\u0004ม นต์\u0004 เซอร\u0004ไพรส\u0004เกสต์\u0004 เฮาส\u0004ขั้\bขั้ นต์ อน"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.04,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.04,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.04,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.04,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.28,
+    "got": [
+     "ไนท์\u0004คอลั\bมน",
+     "สต์\u0004 เพรสพ",
+     "ซซ\u0012าฟาสต์\u0004ฟ\u0015\u0016ด เปปเปอร\u0004ม"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.747,
+    "got": [
+     "ไนท์(cid:4)คอลั(cid:8)มน(cid:10)สต์(cid:4) เพรสพ(cid:10)ซซ(cid:18)าฟาสต์(cid:4)ฟ(cid:21)",
+     "(cid:22)ด เปปเปอร(cid:4)ม(cid:10)นต์(cid:4)เซอร(cid:4)ไพรส(cid:4)เกสต์(cid:4)เฮาส(cid:4)ขั้(cid:8)",
+     "ขั้นต์อน"
+    ]
+   }
+  }
+ },
+ {
+  "case": "7610-thai-sarabun",
+  "source": "typst#7610 FUNCTIAL",
+  "font": "Sarabun",
+  "standard": null,
+  "build": "main+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.027,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขัขั้นตอน"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.027,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขัขั้นตอน"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.04,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.04,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.04,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.04,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้ขั้นตอน"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.027,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขัขั้นตอน"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.053,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู",
+     "้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั",
+     "ขั้นตอน"
+    ]
+   }
+  }
+ },
+ {
+  "case": "7610-thai-sarabun",
+  "source": "typst#7610 FUNCTIAL",
+  "font": "Sarabun",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.133,
+    "got": [
+     "ไนท์คอลัมนสต์ เพรสพซซาฟาสต์ฟด เปปเปอรมนต์เซอรไพรสเกสต์เฮาสขั้นตอน"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.333,
+    "got": [
+     "ไนท์\u0004 คอลั\b มน สต์\u0004 เพรสพซซ\u0012าฟาสต์\u0004 ฟ\u0015\u0016ด เปปเปอร\u0004ม นต์\u0004 เซอร\u0004ไพรส\u0004เกสต์\u0004 เฮาส\u0004ขั้\b",
+     "นต์ อน"
+    ]
+   },
+   "PDFium": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.253,
+    "got": [
+     "ไนท์\u0004คอลั\bมน",
+     "สต์\u0004 เพรสพ",
+     "ซซ\u0012าฟาสต์\u0004ฟ\u0015\u0016ด เปปเปอร\u0004ม"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 1.813,
+    "got": [
+     "ไนท์(cid:4)คอลั(cid:8)มน(cid:10)สต์(cid:4) เพรสพ(cid:10)ซซ(cid:18)าฟาสต์(cid:4)ฟ(cid:21)",
+     "(cid:22)ด เปปเปอร(cid:4)ม(cid:10)นต์(cid:4)เซอร(cid:4)ไพรส(cid:4)เกสต์(cid:4)เฮาส(cid:4)ขั้(cid:8)",
+     "(cid:28)นต์อน"
+    ]
+   }
+  }
+ },
+ {
+  "case": "7610-thai-sarabun",
+  "source": "typst#7610 FUNCTIAL",
+  "font": "Sarabun",
+  "standard": null,
+  "build": "patch+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "pdf.js": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "PDFium": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "pypdf": {
+    "exact": 1,
+    "of": 1,
+    "cer": 0.0,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั้นตอน"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "cer": 0.027,
+    "got": [
+     "ไนท์คอลัมนิสต์ เพรสพิซซ่าฟาสต์ฟู",
+     "้ด เปปเปอร์มินต์เซอร์ไพรส์เกสต์เฮาส์ขั",
+     "้นตอน"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-niramit",
+  "source": "krilla#411 megacare-dev",
+  "font": "Niramit",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.436,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่ซึ่งก กครั้ขึ้งก",
+     "กขึ้น ครั้ขึ้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.718,
+    "got": [
+     "กซึ่\u0003ซึ่ งก กขึ้\u0003ขึ้ นก กสิ่ ซึ่ งก กครั้\u000eขึ้ งก",
+     "ก\u000eขึ้น ครั้\u000eขึ้ ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.231,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.282,
+    "got": [
+     "กซึ่ซึ่ งก กขึ้ขึ้นก กสิ่สิ่ งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.231,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.282,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้งก",
+     "กั้้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.59,
+    "got": [
+     "กซึ่\u0003ซึ่งก กขึ้\u0003ขึ้นก กสิ่",
+     "ซึ่งก กครั้\u000eขึ้งก",
+     "ก\u000eขึ้น ครั้\u000eขึ้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.769,
+    "got": [
+     "กซึ่(cid:3)",
+     "ซึ่งก กขึ้(cid:3)",
+     "ขึ้นก กสิ่(cid:11)",
+     "ซึ่งก กครั้(cid:14)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-niramit",
+  "source": "krilla#411 megacare-dev",
+  "font": "Niramit",
+  "standard": null,
+  "build": "main+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.051,
+    "got": [
+     "กซึ่งก กขึ้ นก กสิ่ งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.128,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.179,
+    "got": [
+     "กซึ่่ งก กขึ้้นก กสิ่สิ่ งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.128,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.077,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.154,
+    "got": [
+     "กซึ",
+     "่งก กขึ",
+     "้นก กสิ",
+     "่งก กครั"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-niramit",
+  "source": "krilla#411 megacare-dev",
+  "font": "Niramit",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.051,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กน ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.487,
+    "got": [
+     "กซึ่\u0003 \u0004 งก กขึ้\u0003 \b นก กสิ่ \u0004 งก กครั้\u000e\b งก",
+     "ก\u000e\bน ครั้\u000e\b ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.308,
+    "got": [
+     "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่",
+     "\u0004งก กครั้\u000e\bงก",
+     "ก\u000e\bน ครั้\u000e\bง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 2.41,
+    "got": [
+     "กซึ่(cid:3)",
+     "(cid:4)งก กขึ้(cid:3)",
+     "(cid:8)นก กสิ่(cid:11)",
+     "(cid:4)งก กครั้(cid:14)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-niramit",
+  "source": "krilla#411 megacare-dev",
+  "font": "Niramit",
+  "standard": null,
+  "build": "patch+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.154,
+    "got": [
+     "กซึ",
+     "่งก กขึ",
+     "้นก กสิ",
+     "่งก กครั"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-sarabun",
+  "source": "krilla#411 megacare-dev",
+  "font": "Sarabun",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.436,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่ซึ่งก กครั้ขึ้งก",
+     "กขึ้น ครั้ขึ้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.718,
+    "got": [
+     "กซึ่\u0003ซึ่ งก กขึ้\u0003ขึ้ นก กสิ่ ซึ่ งก กครั้\u000eขึ้ งก",
+     "ก\u000eขึ้น ครั้\u000eขึ้ ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.462,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.462,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.462,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.564,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้รั้้งก",
+     "กั้กั้้น ครั้รั้้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.59,
+    "got": [
+     "กซึ่\u0003ซึ่งก กขึ้\u0003ขึ้นก กสิ่",
+     "ซึ่งก กครั้\u000eขึ้งก",
+     "ก\u000eขึ้น ครั้\u000eขึ้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.795,
+    "got": [
+     "กซึ่(cid:3)",
+     "ซึ่งก กขึ้(cid:3)",
+     "ขึ้นก กสิ่(cid:11)",
+     "ซึ่งก กครั้(cid:14)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-sarabun",
+  "source": "krilla#411 megacare-dev",
+  "font": "Sarabun",
+  "standard": null,
+  "build": "main+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.077,
+    "got": [
+     "กซึ่ งก กขึ้ นก กสิ่งก กครั้งก",
+     "กั้น ครั้ ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.359,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.359,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.359,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.154,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่่งก กครั้้งก",
+     "กั้้น ครั้้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.256,
+    "got": [
+     "กซึ",
+     "่งก กขึ",
+     "้นก กสิ",
+     "่งก กครั"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-sarabun",
+  "source": "krilla#411 megacare-dev",
+  "font": "Sarabun",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.051,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กน ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.59,
+    "got": [
+     "กซึ่\u0003 \u0004 งก กขึ้\u0003 \b นก กสิ่ \u0004 งก กครั้ \u000e \b งก",
+     "ก\u000e\bน ครั้ \u000e \b ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.308,
+    "got": [
+     "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่",
+     "\u0004งก กครั้\u000e\bงก",
+     "ก\u000e\bน ครั้\u000e\bง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 2.436,
+    "got": [
+     "กซึ่(cid:3)",
+     "(cid:4)งก กขึ้(cid:3)",
+     "(cid:8)นก กสิ่(cid:11)",
+     "(cid:4)งก กครั้(cid:14)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-sarabun",
+  "source": "krilla#411 megacare-dev",
+  "font": "Sarabun",
+  "standard": null,
+  "build": "patch+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.256,
+    "got": [
+     "กซึ",
+     "่งก กขึ",
+     "้นก กสิ",
+     "่งก กครั"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-notosans",
+  "source": "krilla#411 megacare-dev",
+  "font": "Noto Sans Thai",
+  "standard": null,
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.41,
+    "got": [
+     "กซึ่สิ่งก กขึ้รั้นก กสิ่สิ่งก กครั้รั้งก",
+     "กรั้น ครั้รั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.795,
+    "got": [
+     "กซึ่ \u0003สิ่ งก กขึ้ \u0003รั้ นก กสิ่ สิ่ งก กครั้ \u000eรั้ งก",
+     "ก\u000eรั้น ครั้ \u000eรั้ ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.41,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กค สิ่ รั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.308,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.308,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.359,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้ั้น ครั้รั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.564,
+    "got": [
+     "กซึ่\u0003สิ่งก กขึ้\u0003รั้นก กสิ่",
+     "สิ่งก กครั้\u000eรั้งก",
+     "ก\u000eรั้น ครั้\u000eรั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.769,
+    "got": [
+     "กซึ่(cid:3)",
+     "สิ่งก กขึ้(cid:3)",
+     "รั้นก กสิ่(cid:11)",
+     "สิ่งก กครั้(cid:14)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-notosans",
+  "source": "krilla#411 megacare-dev",
+  "font": "Noto Sans Thai",
+  "standard": null,
+  "build": "main+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.026,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่ งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.256,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กค ่ รั้งก้",
+     "กั้น ค กั้ รั้ง้"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.154,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่่งก กครั้้งก",
+     "กั้กั้น ครั้้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.154,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่่งก กครั้้งก",
+     "กั้กั้น ครั้้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.103,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่่งก กครั้้งก",
+     "กั้้น ครั้้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.256,
+    "got": [
+     "กซึ",
+     "่งก กขึ",
+     "้นก กสิ",
+     "่งก กครั"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-notosans",
+  "source": "krilla#411 megacare-dev",
+  "font": "Noto Sans Thai",
+  "standard": null,
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.051,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กน ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.59,
+    "got": [
+     "กซึ่ \u0003\u0004 งก กขึ้ \u0003\b นก กสิ่ \u0004 งก กครั้ \u000e \b งก",
+     "ก\u000e\bน ครั้ \u000e \b ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.41,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กค สิ่ รั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.308,
+    "got": [
+     "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่",
+     "\u0004งก กครั้\u000e\bงก",
+     "ก\u000e\bน ครั้\u000e\bง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 2.436,
+    "got": [
+     "กซึ่(cid:3)",
+     "(cid:4)งก กขึ้(cid:3)",
+     "(cid:8)นก กสิ่(cid:11)",
+     "(cid:4)งก กครั้(cid:14)"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-notosans",
+  "source": "krilla#411 megacare-dev",
+  "font": "Noto Sans Thai",
+  "standard": null,
+  "build": "patch+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.41,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กค สิ่ รั้งกรั้",
+     "กั้น ค กั้ รั้งรั้"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.256,
+    "got": [
+     "กซึ",
+     "่งก กขึ",
+     "้นก กสิ",
+     "่งก กครั"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-sarabun-ua1",
+  "source": "krilla#411 megacare-dev",
+  "font": "Sarabun",
+  "standard": "ua-1",
+  "build": "main",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.872,
+    "got": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.0,
+    "got": [
+     "กซึ่ซึ่ซึ่ งก กขึ้ซึ่ขึ้ นก กสิ่สิ่ซึ่ งก กครั้รั้ขึ้ งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.462,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.462,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.462,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.615,
+    "got": [
+     "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้รั้้งก",
+     "กั้ั้กั้้น ครั้รั้้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.872,
+    "got": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.051,
+    "got": [
+     "กซึ่ซึ่",
+     "ซึ่งก กขึ้ซึ่",
+     "ขึ้นก กสิ่สิ่",
+     "ซึ่งก กครั้รั้"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-sarabun-ua1",
+  "source": "krilla#411 megacare-dev",
+  "font": "Sarabun",
+  "standard": "ua-1",
+  "build": "main+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.077,
+    "got": [
+     "กซึ่ งก กขึ้ นก กสิ่งก กครั้งก",
+     "กั้น ครั้ ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.359,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.359,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.359,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่สิ่งก กครั้รั้งก",
+     "กั้กั้น ครั้รั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.154,
+    "got": [
+     "กซึ่่งก กขึ้้นก กสิ่่งก กครั้้งก",
+     "กั้้น ครั้้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.256,
+    "got": [
+     "กซึ",
+     "่งก กขึ",
+     "้นก กสิ",
+     "่งก กครั"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-sarabun-ua1",
+  "source": "krilla#411 megacare-dev",
+  "font": "Sarabun",
+  "standard": "ua-1",
+  "build": "patch",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.872,
+    "got": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.0,
+    "got": [
+     "กซึ่ซึ่ซึ่ งก กขึ้ซึ่ขึ้ นก กสิ่สิ่ซึ่ งก กครั้รั้ขึ้ งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 2,
+    "cer": 0.026,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.872,
+    "got": [
+     "กซึ่ซึ่ซึ่งก กขึ้ซึ่ขึ้นก กสิ่สิ่ซึ่งก กครั้รั้ขึ้งก",
+     "กรั้ขึ้น ครั้รั้ขึ้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 1.051,
+    "got": [
+     "กซึ่ซึ่",
+     "ซึ่งก กขึ้ซึ่",
+     "ขึ้นก กสิ่สิ่",
+     "ซึ่งก กครั้รั้"
+    ]
+   }
+  }
+ },
+ {
+  "case": "411-megacare-sarabun-ua1",
+  "source": "krilla#411 megacare-dev",
+  "font": "Sarabun",
+  "standard": "ua-1",
+  "build": "patch+rewrite",
+  "readers": {
+   "Preview": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdf.js": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "PDFium": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "MuPDF": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pypdf": {
+    "exact": 2,
+    "of": 2,
+    "cer": 0.0,
+    "got": [
+     "กซึ่งก กขึ้นก กสิ่งก กครั้งก",
+     "กั้น ครั้ง"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 2,
+    "cer": 0.256,
+    "got": [
+     "กซึ",
+     "่งก กขึ",
+     "้นก กสิ",
+     "่งก กครั"
+    ]
+   }
+  }
+ }
+]

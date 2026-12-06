@@ -430,7 +430,12 @@ ToUnicode
   <h2 id="typst">8. Every script reported to Typst</h2>
   <p>The cases people posted on typst#4225, #7610, #8767 and krilla#411, each made with Typst main and with Typst main changed to keep each cluster in one text item. The change is a local test, not a pull request. "Text tested" is the text from each report, as posted. Each cell is lines copied exactly, Typst main → changed. Thai also has rows with krilla's ToUnicode rewrite on top. The first #4225 post used Siddhanta, which isn't free, so that case uses Noto Sans Devanagari.</p>
   <div class="scroll"><table id="typstAll"></table></div>
-  <figcaption id="typstCap">Fig. 12. Keeping the cluster together fixes the doubling in poppler and MuPDF for Thai and the DIN 91379 lines, fixes Khmer in poppler and PDFium, and helps the Devanagari example. Preview and pypdf read only ToUnicode, so they also need the krilla change: with both, the Thai cases copy exactly in every reader here, except PDFium with Noto Sans Thai, which splits clusters for every producer. The Arabic, Persian and Urdu cases in PDF/UA-1 and PDF/A-2a barely change, so they have another cause. I checked the Thai and Latin lines myself; the others are compared with the source text only.</figcaption>
+  <figcaption id="typstCap">Fig. 12. Keeping the cluster together fixes the doubling in poppler and MuPDF for Thai and the DIN 91379 lines, fixes Khmer in poppler and PDFium, and helps the Devanagari example. Preview and pypdf read only ToUnicode, so they also need the krilla change: with both, the Thai cases copy exactly in every reader here, except PDFium with Noto Sans Thai, which splits clusters for every producer. The Arabic, Persian and Urdu cases in PDF/UA-1 and PDF/A-2a barely change, so they have other causes; one of them is below. I checked the Thai and Latin lines myself; the others are compared with the source text only.</figcaption>
+
+  <h3>Arabic ligatures copy reversed</h3>
+  <p>In the IBM Plex Sans Arabic case, في copies as يف and غير as غري in PDFium, poppler and MuPDF; Preview gets them right. krilla draws a right-to-left run in visual order inside <code>/ReversedChars</code>, and gives a ligature glyph its text in reading order (في). PDFium, poppler and MuPDF reverse the whole run letter by letter, so the two letters of the ligature swap. Preview keeps each glyph's text together. I rewrote the Typst PDFs three ways to see whether the PDF can fix it. Each cell is source words copied exactly, out of <span id="rtlN"></span>, over the six Arabic, Persian and Urdu cases above (Typst main).</p>
+  <div class="scroll"><table id="rtlTable"></table></div>
+  <figcaption id="rtlCap">Fig. 13. Writing the ligature text reversed fixes the ligatures in PDFium, poppler and MuPDF and breaks them in Preview and pypdf: the readers disagree, so no ToUnicode choice is right in all of them. <code>/ActualText</code> doesn't help; around a whole run it makes things much worse, because PDFium, poppler and MuPDF reverse the <code>/ActualText</code> of a right-to-left run too. Exact lines don't change in any variant: these cases also have a shadda glyph mapped twice, moved digits and spaces, and split lines. I can't read Arabic, Persian or Urdu; words are compared with the source text by script.</figcaption>
 
   <h2>Limits</h2>
   <ul class="notes">
@@ -764,6 +769,15 @@ ToUnicode
     ...r.cells.map(([a, z, n]) => el("td", { class: "num", style: "white-space: nowrap" }, z === n ? el("b", {}, `${a} → ${z}`) : `${a} → ${z}`, el("span", { class: "muted" }, ` /${n}`))))));
   ty.append(tyb);
   document.getElementById("typstCap").append(` Data: typst-4225/results/, run ${TY.run}.`);
+
+  const RT = DATA.rtl, rt = document.getElementById("rtlTable");
+  document.getElementById("rtlN").textContent = String(RT.words);
+  rt.append(el("thead", {}, el("tr", {}, el("th", {}, "PDF"), ...TY.readers.map(r => el("th", { class: "num" }, r)))));
+  const rtb = el("tbody"), base = RT.rows[0].cells;
+  RT.rows.forEach((r, ri) => rtb.append(el("tr", {}, el("td", {}, r.label),
+    ...r.cells.map((c, i) => el("td", { class: "num" }, ri && c !== base[i] ? el("b", {}, `${c} (${c > base[i] ? "+" : ""}${c - base[i]})`) : String(c))))));
+  rt.append(rtb);
+  document.getElementById("rtlCap").append(` Data: rtl-actualtext/results/, run ${RT.run}.`);
 
   /* Section 7 */
   const MX = DATA.mx;

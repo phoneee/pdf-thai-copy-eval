@@ -378,6 +378,34 @@ def typst_data():
     return {"readers": ["PDFKit (Preview)", "pdf.js (Firefox)", "PDFium (Chrome)", "poppler", "MuPDF", "pypdf"], "run": runinfo.run_id(TYPST), "rows": rows}
 
 
+RTL = runinfo.current("rtl-actualtext")  # rtl-actualtext: Arabic ligatures copied reversed, three PDF rewrites
+RTL_VARIANTS = [("as-is", "As Typst made it"), ("glyph-at", "Each ligature in its own /ActualText"),
+                ("run-at", "Each run as one /ActualText, no /ReversedChars"),
+                ("rev-entry", "Ligature text reversed in ToUnicode")]
+
+
+def rtl_data():
+    """Source words copied exactly, summed over the Arabic, Persian and Urdu cases, Typst main."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("typst4225", ROOT.parent / "typst-4225" / "run.py")
+    t = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(t)
+    src = {c[0]: c[5] for c in t.CASES}
+    words = lambda s: s.replace("«", '"').replace("»", '"').split()  # PDFium mirrors the quotes
+    tot = {v: [0] * len(TYPST_READERS) for v, _ in RTL_VARIANTS}
+    n = 0
+    for r in json.loads((RTL / "results.json").read_text(encoding="utf-8")):
+        if r["build"] != "main":
+            continue
+        want = [w for l in src[r["case"]] for w in words(t.norm(l))]
+        if r["variant"] == "as-is":
+            n += len(want)
+        for i, rd in enumerate(TYPST_READERS):
+            got = words(" ".join(r["readers"][rd]["got"]))
+            tot[r["variant"]][i] += sum(w in got for w in want)
+    return {"words": n, "run": runinfo.run_id(RTL), "rows": [{"label": l, "cells": tot[v]} for v, l in RTL_VARIANTS]}
+
+
 def main():
     (HERE / "figures").mkdir(exist_ok=True)
     (HERE / "pdf").mkdir(exist_ok=True)
@@ -390,6 +418,7 @@ def main():
         "showcase": showcase(),
         "thread": thread_data(),
         "typst": typst_data(),
+        "rtl": rtl_data(),
         "strict": score_table(thai, "strict"),
         "chars": score_table(thai, "chars"),
         "latin": score_table(["LibertinusSerif"], "strict"),

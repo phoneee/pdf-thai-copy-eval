@@ -1,5 +1,15 @@
 # pdf-thai-copy-eval
 
+## Start here
+
+| Question | Read |
+|---|---|
+| Why does copied Thai text come out doubled in PDFs made with Typst? (typst#4225) | [`evidence/typst-4225/`](evidence/typst-4225/) and section A of [`evidence/VERIFICATION.md`](evidence/VERIFICATION.md) |
+| How do krilla, LibreOffice, LaTeX, Chrome and Quartz compare? (krilla#411) | [Illustrated report](https://phoneee.github.io/pdf-thai-copy-eval/report/), then [RESULTS.md](RESULTS.md) and [MATRIX.md](MATRIX.md) |
+| What was checked before anything was posted upstream? | [`evidence/VERIFICATION.md`](evidence/VERIFICATION.md) |
+
+Everything else in this repository is the code that produces those results.
+
 Measures whether text copied/extracted from a PDF equals the text that was typeset,
 for complex-script text (mainly Thai), across PDF producers and PDF text readers.
 Built to answer the question in [krilla#411](https://github.com/LaurenzV/krilla/issues/411):

@@ -4,7 +4,7 @@
 PY := .venv/bin/python
 export PYTHONPATH := $(CURDIR)/lib
 
-.PHONY: setup test builds producers page thread-411 typst-4225 krilla-span readers corpus runs
+.PHONY: setup test builds producers page thread-411 typst-4225 rtl-actualtext krilla-span readers corpus runs
 
 setup:            ## Python and node dependencies, pinned
 	uv venv --python 3.14 .venv
@@ -29,6 +29,9 @@ thread-411:       ## krilla#411: the cases posted in the thread
 
 typst-4225:       ## typst#4225: the reported cases, Typst main vs main + patch
 	$(PY) typst-4225/run.py
+
+rtl-actualtext:   ## Arabic ligatures copied reversed: three PDF rewrites of the typst-4225 PDFs
+	$(PY) rtl-actualtext/run.py
 
 krilla-span:      ## krilla: keeping /ActualText around per-glyph-mapped clusters
 	$(PY) krilla-span/run.py

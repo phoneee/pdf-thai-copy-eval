@@ -43,6 +43,7 @@ I write Thai documents with Typst. When I copy text out of the PDF, some words c
 |---|---|
 | Why is Typst text doubled? ([typst#4225](https://github.com/typst/typst/issues/4225)) | [`typst-4225`](typst-4225/) |
 | How do krilla, LibreOffice, LaTeX, Chrome and Quartz compare? ([krilla#411](https://github.com/LaurenzV/krilla/issues/411)) | [`producers`](producers/), and the [page with pictures](https://phoneee.github.io/pdf-thai-copy-eval/report/) |
+| Why do Arabic ligatures copy reversed (`في` → `يف`)? Can the PDF fix it? | [`rtl-actualtext`](rtl-actualtext/) |
 | Do the examples posted in krilla#411 still fail? | [`thread-411`](thread-411/) |
 | Should krilla keep `/ActualText` on clusters it maps glyph by glyph? | [`krilla-span`](krilla-span/) |
 | Bugs in the readers themselves (MuPDF) | [`readers`](readers/) |

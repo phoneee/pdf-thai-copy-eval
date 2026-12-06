@@ -14,6 +14,9 @@ I write Thai documents with Typst. When I copy text out of the PDF, some words c
   wrong characters.
 - **PDF apps read text in different ways.** Chrome uses `/ActualText`. Preview and Firefox use
   only ToUnicode. So the same PDF copies differently in each app.
+- **ำ (SARA AM):** with one character per glyph, ำ copies as ◌ํ + า. Unicode defines that as its
+  compatibility decomposition, so search that normalizes with NFKC treats both the same. Hiding
+  ◌ํ behind an invisible U+2060 (what my fork tried) is worse: apps copy the U+2060 too.
 
 ## How I tested
 

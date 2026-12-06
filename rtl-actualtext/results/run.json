@@ -1,0 +1,30 @@
+{
+ "study": "rtl-actualtext",
+ "id": "20261206-1825-07affeaba",
+ "started": "2026-12-06T18:25:44+00:00",
+ "harness": {
+  "commit": "07affeaba",
+  "dirty": false
+ },
+ "platform": "macOS 27.2.1 arm64",
+ "readers": {
+  "PDFKit (Preview)": "macOS 27.2.1",
+  "pdf.js (Firefox)": "6.5.438",
+  "PDFium (Chrome)": "pypdfium2 5.15.1",
+  "poppler": "pdftotext version 26.11.0",
+  "MuPDF": "1.28.6 (PyMuPDF 2.1)",
+  "Ghostscript": "10.08.0",
+  "pypdf": "7.0.0",
+  "pdfminer.six": "20260107"
+ },
+ "tools": {
+  "typst (installed)": "typst 0.15.1 (unknown commit)",
+  "LibreOffice": "LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b",
+  "Chrome": "Google Chrome 158.0.8127.108",
+  "XeTeX": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
+  "LuaHBTeX": "This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)",
+  "veraPDF": "veraPDF 1.30.0"
+ },
+ "builds": {},
+ "note": "rewrites PDFs from typst-4225 run 20261206-0450-62e151fde"
+}

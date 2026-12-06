@@ -1,0 +1,3254 @@
+[
+ {
+  "case": "4225-amiri",
+  "font": "Amiri",
+  "standard": null,
+  "build": "main",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »حيفةص« إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "font": "Amiri",
+  "standard": null,
+  "build": "main",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »حيفةص« إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "font": "Amiri",
+  "standard": null,
+  "build": "main",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسن ىلإ» ةفيحص «درفم"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسنىلإ »ةفيحص« درفم"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسنىلإ »ةفيحص« درفم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسنىلإ »ةفيحص« درفم"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "font": "Amiri",
+  "standard": null,
+  "build": "main",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »حيفةص« إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "font": "Amiri",
+  "standard": null,
+  "build": "patch",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »حيفةص« إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "font": "Amiri",
+  "standard": null,
+  "build": "patch",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »حيفةص« إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "font": "Amiri",
+  "standard": null,
+  "build": "patch",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسن ىلإ» ةفيحص «درفم"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسنىلإ »ةفيحص« درفم"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسنىلإ »ةفيحص« درفم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسنىلإ »ةفيحص« درفم"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-amiri",
+  "font": "Amiri",
+  "standard": null,
+  "build": "patch",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» إلى نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »حيفةص« إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« إلىنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "main",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إإلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» لىإ إ نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إإلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إ إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »«صحيفة إلىإ نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« لىإ إنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "main",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إإلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» لىإ إ نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إإلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إ إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »«صحيفة إلىإ نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« لىإ إنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "main",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إإلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» لىإ إ نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسن ىلإإ» ةفيحص «درفم"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسنإ إىل»ةفيحص« درفم"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "إىل»ةفيحص« درفم إةبسن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةبسنإ إىل»ةفيحص« درفم"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« لىإ إنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "main",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إإلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد «صحيفة» لىإ إ نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إإلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إ إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »«صحيفة إلىإ نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« لىإ إنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإإ ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "patch",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "لى «صحيفة» مفردإ \u000f نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »«صحيفة إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« لىإ\u000fنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ(cid:15) ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "patch",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "لى «صحيفة» مفردإ \u000f نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »«صحيفة إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« لىإ\u000fنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ(cid:15) ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "patch",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "لى «صحيفة» مفردإ \u000f نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »«صحيفة إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« لىإ\u000fنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ(cid:15) ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-scheherazade",
+  "font": "Scheherazade New",
+  "standard": null,
+  "build": "patch",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "لى «صحيفة» مفردإ \u000f نسبة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نسبة إلى »صحيفة« مفرد"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد »«صحيفة إلى نسبة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "نسبة إلى «صحيفة» مفرد"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مفرد»صحيفة« لىإ\u000fنسبة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "درفم »ةفيحص« ىلإ(cid:15) ةبسن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بالطالب اسم"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم ب الطالب"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ب الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ب الطالباسم"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بالطالب اسم"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم ب الطالب"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ب الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ب الطالباسم"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بالطالب اسم"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مسا ب بلاطلا"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مسابلاطلا ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ب مسابلاطلا"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مسابلاطلا ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ب الطالباسم"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بالطالب اسم"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم ب الطالب"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ب الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ب الطالباسم"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم بلاطلا"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "اسم الطالب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم بلاطلا"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "اسم الطالب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم بلاطلا"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "اسم الطالب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-naskh-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطالبب"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم بلاطلا"
+    ]
+   },
+   "poppler": {
+    "exact": 1,
+    "of": 1,
+    "got": [
+     "اسم الطالب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الطالب اسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اسم الطال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "بباسم الطال"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ببلاطلا مسا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طاللبب ععللم کا نن ام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک ن"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل عل",
+     "ب ع ل م کا ننام",
+     "طال ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "امننکام",
+     "ل",
+     "ل"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طاللبب ععللم کا ننام"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ع",
+     "ماا",
+     "ل"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طاللبب ععللم کا نن ام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک ن"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل عل",
+     "ب ع ل م کا ننام",
+     "طال ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "امننکام",
+     "ل",
+     "ل"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طاللبب ععللم کا ننام"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ع",
+     "ماا",
+     "ل"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طاللبب ععللم کا نن ام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک ن"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل عل",
+     "ب ن ل م کا ننام",
+     "طال ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "امننکام",
+     "ل",
+     "ل"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طاللبب نعللم کا ننام"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ع",
+     "ماا",
+     "ل"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طاللبب ععللم کا نن ام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک ن"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل عل",
+     "ب ع ل م کا ننام",
+     "طال ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "امننکام",
+     "ل",
+     "ل"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طاللبب ععللم کا ننام"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ع",
+     "ماا",
+     "ل"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طانلببب نعللم کا نننام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل عل",
+     "م کا ن ام",
+     "طا ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "امنکام",
+     "لع",
+     "بلطا"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "علم کا نام طال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل",
+     "ع",
+     "بببلنااطن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طانلببب نعللم کا نننام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل عل",
+     "م کا ن ام",
+     "طا ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "امنکام",
+     "لع",
+     "بلطا"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "علم کا نام طال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل",
+     "ع",
+     "بببلنااطن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طانلببب نعللم کا نننام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل عل",
+     "م کا ن ام",
+     "طا ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "امنکام",
+     "لع",
+     "بلطا"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "علم کا نام طال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل",
+     "ع",
+     "بببلنااطن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-nastaliq-ua1",
+  "font": "Noto Nastaliq Urdu",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "طانلببب نعللم کا نننام"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ماا ننن اانک ملل عن ب ببلناانط"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ام",
+     "ن",
+     "علم اک"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل عل",
+     "م کا ن ام",
+     "طا ب"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "امنکام",
+     "لع",
+     "بلطا"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "علم کا نام طال ب"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "مااننن اانکم للعن بببلناانط"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل",
+     "ع",
+     "بببلنااطن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننشش ‌آ‌آموزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زموزآ‌ آ‌ ششز نآ‌د امزن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز",
+     "ن ششآ‌آ‌موز",
+     "ام دان"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نن ام دانن ششآ‌آ‌موزز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زآ‌موز‌آ ش شندان امنن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "موزز‌آ‌آننام داننشش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زموز‌آ‌آششزن‌آ دامزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززوم‌آ‌آ",
+     "ششزن‌آد مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننشش ‌آ‌آموزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زموزآ‌ آ‌ ششز نآ‌د امزن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز",
+     "ن ششآ‌آ‌موز",
+     "ام د‌آن"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نن ام دآ‌نن ششآ‌آ‌موزز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زآ‌موز‌آ ش شندآ‌ن امنن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "موزز‌آ‌آننام دآ‌ننشش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زموز‌آ‌آششزن‌آ دامزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززوم‌آ‌آ",
+     "ششزن‌آد مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننشش ‌آ‌آموزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زموزآ‌ آ‌ ششز نآ‌د امزن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز",
+     "ن ششآ‌آ‌زوم",
+     "ما د‌نآ"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نن ماد آ‌نن ششآ‌آ‌زومز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زآ‌زوم‌آ ش شنماد آ‌ننن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زومز‌آ‌آننماد آ‌ننشش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زموز‌آ‌آششزن‌آ دامزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززوم‌آ‌آ",
+     "ششزن‌آد مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "main",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننشش آ‌آ‌موزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زموز‌آ ‌آ ششز ن‌آد امزن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز",
+     "ن شش‌آ‌آموز",
+     "ام دان"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "نن ام دانن شش‌آ‌آموزز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز‌آموز‌آ ش شندان امنن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننشش ‌آ‌آموزز"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زموزآ‌آ‌ششزنآ‌ دامزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززومآ‌آ‌",
+     "ششزنآ‌د مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننشش‌آ‌آموزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززموآ‌آ‌ ششز نآ‌ام دز ن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز",
+     "شن‌آمو",
+     "ام اد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ن ام دان ش آ‌موز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زآ‌مو شندا امن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "آ‌مو ز",
+     "ننام دانن ش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززمو‌آ‌آششزن‌آام دزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززوم‌آ‌آ",
+     "ششزن‌آد مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننشش‌آ‌آموزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززموآ‌آ‌ ششز نآ‌ام دز ن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز",
+     "شن‌آمو",
+     "ام اد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ن ام دان ش آ‌موز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زآ‌مو شندا امن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "آ‌مو ز",
+     "ننام دانن ش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززمو‌آ‌آششزن‌آام دزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززوم‌آ‌آ",
+     "ششزن‌آد مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننشش‌آ‌آموزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززموآ‌آ‌ ششز نآ‌ام دز ن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز",
+     "شن‌آمو",
+     "ام اد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ن ام دان ش آ‌موز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زآ‌مو شندا امن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "آ‌مو ز",
+     "ننام دانن ش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززمو‌آ‌آششزن‌آام دزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززوم‌آ‌آ",
+     "ششزن‌آد مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-persian-ua1",
+  "font": "Noto Naskh Arabic",
+  "standard": "ua-1",
+  "build": "patch",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ننام داننششآ‌آ‌موزز"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززمو‌آ‌آ ششز ن‌آام دز ن"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ز",
+     "شن‌آمو",
+     "ام اد"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ن ام دان ش آ‌موز"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "زآ‌مو شندا امن"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "آ‌مو ز",
+     "ننام دانن ش"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززموآ‌آ‌ششزنآ‌ام دزن"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ززومآ‌آ‌",
+     "ششزنآ‌د مازن"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "main",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في",
+     "11",
+     "مهمة غير مسجّجّل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية اإلدارة11ل ّج مسّج غري مهمة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف 11 مهمة غري ّج مسّجل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ّج",
+     "مسّجل",
+     "اإلدارة المالية يف 11مهمة غري"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية اإلدارة 11 لّجمسّج غري مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف11 مهمة غري مسّجّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في الماليةالإدارة11لجّ مسجّ غير مهمة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل جّجّسم يرغ ةمهم",
+     "11",
+     "في ةيلاملا ةرادلإا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "main",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في",
+     "11",
+     "مهمة غير مسجّجّل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية دارةإلا11ل ّج ّجمس ريغ مهمة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية يف 11 مهمة ريغ مس ّججّل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ّج",
+     "مسّجل",
+     "اإلدارة المالية يف 11مهمة غري"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية اإلدارة 11 لّجمسّج غري مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف11 مهمة غري مسّجّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في الماليةالإدارة11لجّ مسجّ غير مهمة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل جّجّسم يرغ ةمهم",
+     "11",
+     "في ةيلاملا ةرادلإا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "main",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في",
+     "11",
+     "مهمة غير مسجّجّل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية اإلدارة11ل ّج مسّج غري مهمة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةرادإلا ةيلاملا يف 11 ةمهم ريغ ّج جسمّل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ّج",
+     "ةمهم ريغ ّجسم ل",
+     "ةرادإلاةيلاملا يف 11"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةرادإلاةيلاملا يف 11 لّج ةمهم ريغ ّجسم"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةرادإلاةيلاملا يف11ةمهم ريغ ّجسم ّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في الماليةالإدارة11لجّ مسجّ غير مهمة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل جّجّسم يرغ ةمهم",
+     "11",
+     "في ةيلاملا ةرادلإا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "main",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف",
+     "11",
+     "مهمة غري مسّجّجل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في المالية الإدارة11ل جّ مسجّ غير مهمة"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في 11 مهمة غير جّ مسجّل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "جّ",
+     "مسجّل",
+     "الإدارة المالية في 11مهمة غير"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في المالية الإدارة 11 لّجّمسج غير مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في11لّجّج مهمة غير مس"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف الماليةاإلدارة11لّج مسّج غري مهمة"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل ّجّجسم ريغ ةمهم",
+     "11",
+     "يف ةيلاملا ةرادإلا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "patch",
+  "variant": "as-is",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في",
+     "11",
+     "مهمة غير مسجّجّل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية اإلدارة11ل ّجّجمهمة غري مس"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف 11 مهمة غري جسمّل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف 11مهمة غري مسّج ل"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية اإلدارة 11 لّجمس غري مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف11 مهمة غري مس ّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في الماليةالإدارة11لجّجّ مهمة غير مس"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل جّجّسم يرغ ةمهم",
+     "11",
+     "في ةيلاملا ةرادلإا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "patch",
+  "variant": "glyph-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في",
+     "11",
+     "مهمة غير مسجّجّل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية دارةإلا11ل ّجّجمهمة غري مس"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية يف 11 مهمة غري جسمّل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف 11مهمة غري مسّج ل"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية اإلدارة 11 لّجمس غري مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف11 مهمة غري مس ّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في الماليةالإدارة11لجّجّ مهمة غير مس"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل جّجّسم يرغ ةمهم",
+     "11",
+     "في ةيلاملا ةرادلإا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "patch",
+  "variant": "run-at",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في",
+     "11",
+     "مهمة غير مسجّجّل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف المالية اإلدارة11ل ّجّجمهمة غري مس"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةرادإلا ةيلاملا يف 11 مهمة غري جسمّل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةرادإلاةيلاملا يف 11مهمة غري مسّج ل"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةرادإلاةيلاملا يف 11 لّجمس غري مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ةرادإلاةيلاملا يف11 مهمة غري مس ّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في الماليةالإدارة11لجّجّ مهمة غير مس"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل جّجّسم يرغ ةمهم",
+     "11",
+     "في ةيلاملا ةرادلإا"
+    ]
+   }
+  }
+ },
+ {
+  "case": "4225-plex-arabic-a2a",
+  "font": "IBM Plex Sans Arabic",
+  "standard": "a-2a",
+  "build": "patch",
+  "variant": "rev-entry",
+  "readers": {
+   "Preview": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "اإلدارة المالية يف",
+     "11",
+     "مهمة غري مسّجّجل"
+    ]
+   },
+   "pdf.js": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في المالية الإدارة11ل جّجّمهمة غير مس"
+    ]
+   },
+   "PDFium": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في 11 مهمة غير جسمّل"
+    ]
+   },
+   "poppler": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في 11مهمة غير مسّج ل"
+    ]
+   },
+   "poppler-raw": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "في المالية الإدارة 11 لّجمس غير مهمة"
+    ]
+   },
+   "MuPDF": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "الإدارة المالية في11 مهمة غير مس ّجل"
+    ]
+   },
+   "pypdf": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "يف الماليةاإلدارة11لّجّج مهمة غري مس"
+    ]
+   },
+   "pdfminer": {
+    "exact": 0,
+    "of": 1,
+    "got": [
+     "ل ّجّجسم ريغ ةمهم",
+     "11",
+     "يف ةيلاملا ةرادإلا"
+    ]
+   }
+  }
+ }
+]

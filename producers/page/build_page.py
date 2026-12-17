@@ -406,6 +406,23 @@ def rtl_data():
     return {"words": n, "run": runinfo.run_id(RTL), "rows": [{"label": l, "cells": tot[v]} for v, l in RTL_VARIANTS]}
 
 
+FIX = runinfo.current("typst-thai-fix")  # typst-thai-fix: both fixes on Wikipedia lines, and what still fails
+FIX_BUILDS = [("main", "Typst main"), ("typst", "Typst fix"), ("both", "both fixes"), ("nospan", "fewer spans")]
+FIX_READERS = [("PDFKit", "PDFKit (Preview)"), ("pdf.js", "pdf.js (Firefox)"), ("PDFium", "PDFium (Chrome)"),
+               ("poppler", "poppler"), ("MuPDF", "MuPDF"), ("pypdf", "pypdf")]
+
+
+def fix_data():
+    """% of Wikipedia lines copied exactly (SARA AM as nikhahit + SARA AA counts), per language, build, reader."""
+    wiki = json.loads((FIX / "results.json").read_text(encoding="utf-8"))["wiki"]
+    pct = lambda c: 100 * sum(v["am"] for v in c.values()) // sum(v["of"] for v in c.values())  # as results.md
+    lines = {lang: sum(v["of"] for v in by_b["main"]["PDFKit"].values()) for lang, by_b in wiki.items()}
+    return {"run": runinfo.run_id(FIX), "builds": [l for _, l in FIX_BUILDS], "readers": [l for _, l in FIX_READERS],
+            "lines": lines,
+            "rows": {lang: [[pct(by_b[b][r]) for b, _ in FIX_BUILDS] for r, _ in FIX_READERS]
+                     for lang, by_b in wiki.items()}}
+
+
 def main():
     (HERE / "figures").mkdir(exist_ok=True)
     (HERE / "pdf").mkdir(exist_ok=True)
@@ -419,6 +436,7 @@ def main():
         "thread": thread_data(),
         "typst": typst_data(),
         "rtl": rtl_data(),
+        "fix": fix_data(),
         "strict": score_table(thai, "strict"),
         "chars": score_table(thai, "chars"),
         "latin": score_table(["LibertinusSerif"], "strict"),

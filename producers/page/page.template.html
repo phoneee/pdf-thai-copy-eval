@@ -439,6 +439,18 @@ ToUnicode
   <div class="scroll"><table id="rtlTable"></table></div>
   <figcaption id="rtlCap">Fig. 13. Storing the ligature text backwards fixes Chrome, poppler and MuPDF but breaks Preview and pypdf: the apps disagree, so no way of storing it is right in all of them. <code>/ActualText</code> doesn't help, because Chrome, poppler and MuPDF reverse that text too. Whole lines don't get better in any version: these lines also have a mark (shadda) copied twice, numbers and spaces moved, and lines split in two. I can't read Arabic, Persian or Urdu; words are compared with the source text by script.</figcaption>
 
+  <h2 id="fix">9. Both fixes together</h2>
+  <p>Typst keeps each cluster in one text item, and krilla gives each glyph of a Thai or Lao cluster its own ToUnicode text and keeps <code>/ActualText</code>, both built into one Typst (local test builds, not pull requests). Each cell is the share of Wikipedia lines copied exactly, ำ as ◌ํ + า counted as right: Thai <span id="fixNTh"></span> lines (120 × 5 fonts), Lao <span id="fixNLo"></span> (35 × 2 fonts).</p>
+  <div class="scroll"><table id="fixTable"></table></div>
+  <figcaption id="fixCap">Fig. 14. The Typst fix alone fixes poppler and MuPDF; Preview, Firefox and pypdf need the krilla fix too. "Fewer spans" is an experiment: no <code>/ActualText</code> where the glyphs' own texts already spell the cluster. It loses lines in Chrome, and in poppler for Thai (Lao gains some): without the span, both rebuild the text from glyph positions, adding spaces after marks moved left and reordering marks. krilla should keep the span on every cluster.</figcaption>
+  <p>What still fails, each made small and tested by editing the PDF by hand:</p>
+  <ul>
+    <li><b>poppler, Kinnari and Niramit:</b> <span class="th">เป็น</span> copies as <span class="th">เป็ น</span>. The font moves the mark on <span class="th">ป</span> left to clear the tail, and poppler measures the gap from that mark to the next letter as a word break. LibreOffice, Chrome, XeLaTeX and Quartz PDFs have it too.</li>
+    <li><b>Chrome, Noto Sans Thai:</b> <span class="th">ทั้งสิ้น</span> copies as <span class="th">ทั้งทั้ สิ้น</span>. A mark the font raises has to start a new text object, and Chrome gives the cluster's <code>/ActualText</code> to each object. Only drawing the mark unraised avoids it, so the PDF can't fix this.</li>
+    <li><b>Chrome:</b> drops a space that follows a cluster ending in a mark (<span class="th">ธิ มี</span> → <span class="th">ธิมี</span>), because the space after an <code>/ActualText</code> span is a text object of its own.</li>
+    <li><b>Lao Sangam MN:</b> the font draws <span class="th">ຫຼ</span> as one glyph. Its first use is in a cluster krilla can't split, so that glyph keeps <span class="th">ຫຼົ່</span> everywhere, and <span class="th">ຫຼື</span> copies as <span class="th">ຫຼົ່ື</span> in Preview, Firefox and pypdf. MuPDF's length bug repeats the last mark (<span class="th">ຫຼືື</span>).</li>
+  </ul>
+
   <h2>Limits</h2>
   <ul class="notes">
     <li><b>Scripts that reorder letters stay broken without <code>/ActualText</code>, whatever the tool.</b> Devanagari is 0/4 in Preview and Firefox everywhere; Khmer is at most 2/4. One character per glyph gives the letters in the order they are drawn (េក for កេ). Only <code>/ActualText</code> handles that.</li>
@@ -780,6 +792,19 @@ ToUnicode
     ...r.cells.map((c, i) => el("td", { class: "num" }, ri && c !== base[i] ? el("b", {}, `${c} (${c > base[i] ? "+" : ""}${c - base[i]})`) : String(c))))));
   rt.append(rtb);
   document.getElementById("rtlCap").append(` Data: rtl-actualtext/results/, run ${RT.run}.`);
+
+  const FX = DATA.fix, fx = document.getElementById("fixTable");
+  document.getElementById("fixNTh").textContent = String(FX.lines.th);
+  document.getElementById("fixNLo").textContent = String(FX.lines.lo);
+  fx.append(el("thead", {},
+    el("tr", {}, el("th", {}), el("th", { colspan: FX.builds.length }, "Thai"), el("th", { colspan: FX.builds.length }, "Lao")),
+    el("tr", {}, el("th", {}, "reader"), ...["th", "lo"].flatMap(() => FX.builds.map(b => el("th", { class: "num" }, b))))));
+  const fxb = el("tbody");
+  FX.readers.forEach((r, i) => fxb.append(el("tr", {}, el("td", {}, r),
+    ...["th", "lo"].flatMap(lang => FX.rows[lang][i].map((v, j) =>
+      el("td", { class: "num" }, FX.builds[j] === "both fixes" ? el("b", {}, `${v}%`) : `${v}%`))))));
+  fx.append(fxb);
+  document.getElementById("fixCap").append(` Data: typst-thai-fix/results/, run ${FX.run}.`);
 
   /* Section 7 */
   const MX = DATA.mx;

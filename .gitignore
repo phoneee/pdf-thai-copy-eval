@@ -14,6 +14,7 @@ producers/results/out_matrix/
 producers/results/text_matrix/
 producers/results/results_matrix.json
 krilla-span/results/pdf/
+typst-thai-fix/results/pdf/
 producers/screenshots/out/
 readers/mupdf-repro/
 # local notes and issue-comment drafts, not part of the harness

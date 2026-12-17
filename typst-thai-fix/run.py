@@ -12,7 +12,8 @@ fixes), typst-thai-nospan (experiment: both fixes, fewer /ActualText spans).
 2. words     short cases that show one cause each: what every reader copies, per build.
 3. rewrites  some typst-thai-krilla PDFs edited by hand, to test one cause at a time.
 
-Writes results/: run.json, pdf/, results.json and results.md.
+Writes results/: run.json, pdf/ (not committed: some fonts may not be shared), results.json
+and results.md.
 """
 import json
 import re

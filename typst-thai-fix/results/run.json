@@ -1,0 +1,73 @@
+{
+ "study": "typst-thai-fix",
+ "id": "20261217-0630-b931fdd6a",
+ "started": "2026-12-17T06:30:14+00:00",
+ "harness": {
+  "commit": "b931fdd6a",
+  "dirty": false
+ },
+ "platform": "macOS 27.2.1 arm64",
+ "readers": {
+  "PDFKit (Preview)": "macOS 27.2.1",
+  "pdf.js (Firefox)": "6.5.438",
+  "PDFium (Chrome)": "pypdfium2 5.15.1",
+  "poppler": "pdftotext version 26.11.0",
+  "MuPDF": "1.28.6 (PyMuPDF 2.1)",
+  "Ghostscript": "10.08.0",
+  "pypdf": "7.0.0",
+  "pdfminer.six": "20260107"
+ },
+ "tools": {
+  "typst (installed)": "typst 0.15.1 (unknown commit)",
+  "LibreOffice": "LibreOffice 26.8.3.1 861effc5289d539f15c4c18d1ba8579ffd78728b",
+  "Chrome": "Google Chrome 159.0.8154.59",
+  "XeTeX": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
+  "LuaHBTeX": "This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)",
+  "veraPDF": "veraPDF 1.30.0"
+ },
+ "builds": {
+  "typst-1af45c6": {
+   "repo": "https://github.com/typst/typst",
+   "commit": "1af45c6794f447ea298468aaf4fe651997987d3d",
+   "binary_sha256": "dafd0a191082b4a01fd8e1a9b7404ef952c0845259241392c557e7cddefef201",
+   "binary": "/Users/phoneee/.cache/pdf-thai-copy-eval/bin/typst-1af45c6"
+  },
+  "typst-thai": {
+   "repo": "https://github.com/typst/typst",
+   "commit": "1af45c6794f447ea298468aaf4fe651997987d3d",
+   "patch": "tools/typst/thai-fixes.patch",
+   "patch_sha256": "63d1cf4a0fe4b15ef276ff4fb771533dacc8e677fed3ac9d7a4bfefaf8aa1856",
+   "binary_sha256": "7e078c20289a668732d00e838639f18d6570a096dbeecbdd920a70d0c3f0ed08",
+   "binary": "/Users/phoneee/.cache/pdf-thai-copy-eval/bin/typst-thai"
+  },
+  "typst-thai-krilla": {
+   "repo": "https://github.com/typst/typst",
+   "commit": "1af45c6794f447ea298468aaf4fe651997987d3d",
+   "patch": "tools/typst/thai-fixes.patch",
+   "patch_sha256": "63d1cf4a0fe4b15ef276ff4fb771533dacc8e677fed3ac9d7a4bfefaf8aa1856",
+   "krilla": {
+    "repo": "https://github.com/LaurenzV/krilla",
+    "commit": "09cd8eb1c527f1b4afbe145e40288f8d59b4529c",
+    "patch": "tools/krilla/perglyph-typst-pin.patch",
+    "patch_sha256": "99d97e6a7ae5aa49e770b74e7a7eb37fbf07d44f91a5ffa7e06fc84f445c588f"
+   },
+   "binary_sha256": "e2133aa2163a579c206e3c968f4f7e4122aa247d44da1b71c76215cdb0dd329f",
+   "binary": "/Users/phoneee/.cache/pdf-thai-copy-eval/bin/typst-thai-krilla"
+  },
+  "typst-thai-nospan": {
+   "repo": "https://github.com/typst/typst",
+   "commit": "1af45c6794f447ea298468aaf4fe651997987d3d",
+   "patch": "tools/typst/thai-fixes.patch",
+   "patch_sha256": "63d1cf4a0fe4b15ef276ff4fb771533dacc8e677fed3ac9d7a4bfefaf8aa1856",
+   "krilla": {
+    "repo": "https://github.com/LaurenzV/krilla",
+    "commit": "09cd8eb1c527f1b4afbe145e40288f8d59b4529c",
+    "patch": "tools/krilla/perglyph-nospan-typst-pin.patch",
+    "patch_sha256": "f79c499edc7caf1047633ee6deee8f9f526cf3d11fb2072ead60b966006ec290"
+   },
+   "binary_sha256": "f185627a5f26cb244ab71c6c8955b4e8326c263eed17298d4978ec4ae2bacd3b",
+   "binary": "/Users/phoneee/.cache/pdf-thai-copy-eval/bin/typst-thai-nospan"
+  }
+ },
+ "note": ""
+}

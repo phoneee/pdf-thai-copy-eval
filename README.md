@@ -46,6 +46,7 @@ I write Thai documents with Typst. When I copy text out of the PDF, some words c
 | Why do Arabic ligatures copy reversed (`في` → `يف`)? Can the PDF fix it? | [`rtl-actualtext`](rtl-actualtext/) |
 | Do the examples posted in krilla#411 still fail? | [`thread-411`](thread-411/) |
 | Should krilla keep `/ActualText` on clusters it maps glyph by glyph? | [`krilla-span`](krilla-span/) |
+| With the Typst and krilla fixes together, how much Thai and Lao copies right, and why does the rest fail? | [`typst-thai-fix`](typst-thai-fix/) |
 | Bugs in the readers themselves (MuPDF) | [`readers`](readers/) |
 | Everything I checked before posting upstream | [VERIFICATION.md](VERIFICATION.md) |
 
@@ -58,7 +59,7 @@ LibreOffice, Chrome, TeX Live, typst and veraPDF.
 make setup        # Python and node packages, pinned versions
 make test         # small self-checks
 make builds       # build the krilla and Typst versions listed in builds.json
-make typst-4225   # or: producers, page, thread-411, krilla-span, readers
+make typst-4225   # or: producers, page, thread-411, krilla-span, typst-thai-fix, readers
 ```
 
 Each folder keeps its latest run in `results/`. The `run.json` there says which version of

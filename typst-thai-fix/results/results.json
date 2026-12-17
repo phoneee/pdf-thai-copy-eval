@@ -1,0 +1,1931 @@
+{
+ "wiki": {
+  "th": {
+   "main": {
+    "PDFKit": {
+     "NotoSansThai": {
+      "strict": 1,
+      "am": 1,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 2,
+      "am": 2,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 1,
+      "am": 1,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 1,
+      "am": 1,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 1,
+      "am": 1,
+      "of": 120
+     }
+    },
+    "pdf.js": {
+     "NotoSansThai": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     }
+    },
+    "PDFium": {
+     "NotoSansThai": {
+      "strict": 78,
+      "am": 78,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 116,
+      "am": 116,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 117,
+      "am": 117,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 96,
+      "am": 96,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 83,
+      "am": 83,
+      "of": 120
+     }
+    },
+    "poppler": {
+     "NotoSansThai": {
+      "strict": 79,
+      "am": 79,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 79,
+      "am": 79,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 98,
+      "am": 98,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 84,
+      "am": 84,
+      "of": 120
+     }
+    },
+    "MuPDF": {
+     "NotoSansThai": {
+      "strict": 5,
+      "am": 5,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 119,
+      "am": 119,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 53,
+      "am": 53,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 53,
+      "am": 53,
+      "of": 120
+     }
+    },
+    "Ghostscript": {
+     "NotoSansThai": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     }
+    },
+    "pdfminer": {
+     "NotoSansThai": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     }
+    },
+    "pypdf": {
+     "NotoSansThai": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     }
+    }
+   },
+   "typst": {
+    "PDFKit": {
+     "NotoSansThai": {
+      "strict": 1,
+      "am": 1,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 2,
+      "am": 2,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 1,
+      "am": 1,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 1,
+      "am": 1,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 1,
+      "am": 1,
+      "of": 120
+     }
+    },
+    "pdf.js": {
+     "NotoSansThai": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     }
+    },
+    "PDFium": {
+     "NotoSansThai": {
+      "strict": 81,
+      "am": 81,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 116,
+      "am": 116,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 117,
+      "am": 117,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 115,
+      "am": 115,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 117,
+      "am": 117,
+      "of": 120
+     }
+    },
+    "poppler": {
+     "NotoSansThai": {
+      "strict": 118,
+      "am": 118,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 80,
+      "am": 80,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 109,
+      "am": 109,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 118,
+      "am": 118,
+      "of": 120
+     }
+    },
+    "MuPDF": {
+     "NotoSansThai": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     }
+    },
+    "Ghostscript": {
+     "NotoSansThai": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     }
+    },
+    "pdfminer": {
+     "NotoSansThai": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     }
+    },
+    "pypdf": {
+     "NotoSansThai": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 0,
+      "am": 0,
+      "of": 120
+     }
+    }
+   },
+   "both": {
+    "PDFKit": {
+     "NotoSansThai": {
+      "strict": 83,
+      "am": 115,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 72,
+      "am": 118,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 86,
+      "am": 118,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 86,
+      "am": 118,
+      "of": 120
+     }
+    },
+    "pdf.js": {
+     "NotoSansThai": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 72,
+      "am": 118,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     }
+    },
+    "PDFium": {
+     "NotoSansThai": {
+      "strict": 82,
+      "am": 82,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 117,
+      "am": 117,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 118,
+      "am": 118,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 116,
+      "am": 116,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 118,
+      "am": 118,
+      "of": 120
+     }
+    },
+    "poppler": {
+     "NotoSansThai": {
+      "strict": 118,
+      "am": 118,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 80,
+      "am": 80,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 109,
+      "am": 109,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 118,
+      "am": 118,
+      "of": 120
+     }
+    },
+    "MuPDF": {
+     "NotoSansThai": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     }
+    },
+    "Ghostscript": {
+     "NotoSansThai": {
+      "strict": 3,
+      "am": 5,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 52,
+      "am": 86,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 64,
+      "am": 85,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 33,
+      "am": 43,
+      "of": 120
+     }
+    },
+    "pdfminer": {
+     "NotoSansThai": {
+      "strict": 32,
+      "am": 37,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 43,
+      "am": 43,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 25,
+      "am": 29,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 32,
+      "am": 43,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 32,
+      "am": 43,
+      "of": 120
+     }
+    },
+    "pypdf": {
+     "NotoSansThai": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 72,
+      "am": 118,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 86,
+      "am": 118,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     }
+    }
+   },
+   "nospan": {
+    "PDFKit": {
+     "NotoSansThai": {
+      "strict": 83,
+      "am": 115,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 72,
+      "am": 118,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 86,
+      "am": 118,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 86,
+      "am": 118,
+      "of": 120
+     }
+    },
+    "pdf.js": {
+     "NotoSansThai": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 72,
+      "am": 118,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     }
+    },
+    "PDFium": {
+     "NotoSansThai": {
+      "strict": 83,
+      "am": 83,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 80,
+      "am": 80,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 118,
+      "am": 118,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     }
+    },
+    "poppler": {
+     "NotoSansThai": {
+      "strict": 109,
+      "am": 109,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 71,
+      "am": 71,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 58,
+      "am": 58,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 114,
+      "am": 114,
+      "of": 120
+     }
+    },
+    "MuPDF": {
+     "NotoSansThai": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     }
+    },
+    "Ghostscript": {
+     "NotoSansThai": {
+      "strict": 3,
+      "am": 5,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 53,
+      "am": 92,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 64,
+      "am": 85,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 33,
+      "am": 43,
+      "of": 120
+     }
+    },
+    "pdfminer": {
+     "NotoSansThai": {
+      "strict": 32,
+      "am": 37,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 43,
+      "am": 43,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 25,
+      "am": 29,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 32,
+      "am": 43,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 32,
+      "am": 43,
+      "of": 120
+     }
+    },
+    "pypdf": {
+     "NotoSansThai": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     },
+     "THSarabunNew": {
+      "strict": 120,
+      "am": 120,
+      "of": 120
+     },
+     "Kinnari": {
+      "strict": 72,
+      "am": 118,
+      "of": 120
+     },
+     "Niramit": {
+      "strict": 86,
+      "am": 118,
+      "of": 120
+     },
+     "Sarabun": {
+      "strict": 88,
+      "am": 120,
+      "of": 120
+     }
+    }
+   }
+  },
+  "lo": {
+   "main": {
+    "PDFKit": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     }
+    },
+    "pdf.js": {
+     "NotoSansLao": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     }
+    },
+    "PDFium": {
+     "NotoSansLao": {
+      "strict": 13,
+      "am": 13,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 35,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "poppler": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 35,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "MuPDF": {
+     "NotoSansLao": {
+      "strict": 16,
+      "am": 16,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 34,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "Ghostscript": {
+     "NotoSansLao": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     }
+    },
+    "pdfminer": {
+     "NotoSansLao": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     }
+    },
+    "pypdf": {
+     "NotoSansLao": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     }
+    }
+   },
+   "typst": {
+    "PDFKit": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     }
+    },
+    "pdf.js": {
+     "NotoSansLao": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     }
+    },
+    "PDFium": {
+     "NotoSansLao": {
+      "strict": 14,
+      "am": 14,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 35,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "poppler": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 35,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "MuPDF": {
+     "NotoSansLao": {
+      "strict": 34,
+      "am": 35,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 34,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "Ghostscript": {
+     "NotoSansLao": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     }
+    },
+    "pdfminer": {
+     "NotoSansLao": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     }
+    },
+    "pypdf": {
+     "NotoSansLao": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 0,
+      "am": 0,
+      "of": 35
+     }
+    }
+   },
+   "both": {
+    "PDFKit": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 27,
+      "am": 27,
+      "of": 35
+     }
+    },
+    "pdf.js": {
+     "NotoSansLao": {
+      "strict": 29,
+      "am": 35,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 22,
+      "am": 23,
+      "of": 35
+     }
+    },
+    "PDFium": {
+     "NotoSansLao": {
+      "strict": 14,
+      "am": 14,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 35,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "poppler": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 35,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "MuPDF": {
+     "NotoSansLao": {
+      "strict": 34,
+      "am": 35,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 31,
+      "am": 32,
+      "of": 35
+     }
+    },
+    "Ghostscript": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 22,
+      "am": 26,
+      "of": 35
+     }
+    },
+    "pdfminer": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 19,
+      "am": 23,
+      "of": 35
+     }
+    },
+    "pypdf": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 22,
+      "am": 26,
+      "of": 35
+     }
+    }
+   },
+   "nospan": {
+    "PDFKit": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 27,
+      "am": 27,
+      "of": 35
+     }
+    },
+    "pdf.js": {
+     "NotoSansLao": {
+      "strict": 29,
+      "am": 35,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 22,
+      "am": 24,
+      "of": 35
+     }
+    },
+    "PDFium": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 35,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "poppler": {
+     "NotoSansLao": {
+      "strict": 8,
+      "am": 8,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 35,
+      "am": 35,
+      "of": 35
+     }
+    },
+    "MuPDF": {
+     "NotoSansLao": {
+      "strict": 34,
+      "am": 35,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 31,
+      "am": 32,
+      "of": 35
+     }
+    },
+    "Ghostscript": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 22,
+      "am": 26,
+      "of": 35
+     }
+    },
+    "pdfminer": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 19,
+      "am": 23,
+      "of": 35
+     }
+    },
+    "pypdf": {
+     "NotoSansLao": {
+      "strict": 1,
+      "am": 1,
+      "of": 35
+     },
+     "LaoSangamMN": {
+      "strict": 22,
+      "am": 26,
+      "of": 35
+     }
+    }
+   }
+  }
+ },
+ "words": [
+  {
+   "case": "doubled",
+   "font": "Sarabun",
+   "what": "tone mark split into its own text item (typst#4225)",
+   "build": "main",
+   "text": {
+    "PDFKit": "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่ซึ่งก กครั้ขึ้งก กขึ้น ครั้ขึ้ง ซึ่ซึ่ง น",
+    "pdf.js": "กซึ่\u0003ซึ่งก กขึ้\u0003ขึ้นก กสิ่ซึ่งก กครั้\u000eขึ้งก ก\u000eขึ้น ครั้\u000eขึ้ง ซึ่\u0003ซึ่ง น\u000f\u0010",
+    "PDFium": "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก กั้กั้น ครั้รั้ง ซึ่ซึ่ง น้ำ",
+    "poppler": "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่งก กครั้รั้งก กั้กั้น ครั้รั้ง ซึ่ซึ่ง น้ำ",
+    "MuPDF": "กซึ่ซึ่งก กขึ้ขึ้นก กสิ่สิ่่งก กครั้รั้้งก กั้กั้้น ครั้รั้้ง ซึ่ซึ่ง น้ำ",
+    "Ghostscript": "กึ᱓\u0003งก กึ᱋\u0003นก กิᱲ งก กคัᱬ\u000eงก ึ᱓ ึ᱋ ึ᱋ ึ᱓ ก\u000eน คัᱬ\u000eง ึ᱓\u0003ง น\u000f\u0010 ึ᱓ ึ᱋ึ᱋",
+    "pdfminer": "กซึ่(cid:3) ซึ่งก กขึ้(cid:3) ขึ้นก กสิ่(cid:11) ซึ่งก กครั้(cid:14) ขึ้งก ก(cid:14) ขึ้น ครั้(cid:14) ขึ้ง ซึ่(cid:3) ซึ่ง น(cid:15)(cid:16)",
+    "pypdf": "กซึ่\u0003ซึ่งก กขึ้\u0003ขึ้นก กสิ่ ซึ่งก กครั้\u000eขึ้งก ก\u000eขึ้น ครั้\u000eขึ้ง ซึ่\u0003ซึ่ง น\u000f\u0010"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": false,
+    "poppler": false,
+    "MuPDF": false,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "doubled",
+   "font": "Sarabun",
+   "what": "tone mark split into its own text item (typst#4225)",
+   "build": "typst",
+   "text": {
+    "PDFKit": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กน ครั้ง ซึ่ง น",
+    "pdf.js": "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่\u0004งก กครั้\u000e\bงก ก\u000e\bน ครั้\u000e\bง ซึ่\u0003\u0004ง น\u000f\u0010",
+    "PDFium": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "poppler": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "MuPDF": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "Ghostscript": "กึ᱓\u0003งก กึ᱋\u0003นก กิᱲ งก กคัᱬ\u000eงก \u0004 \b \b \u0004 ก\u000eน คัᱬ\u000eง ึ᱓\u0003ง น\u000f\u0010 \u0004 \b \b",
+    "pdfminer": "กซึ่(cid:3) (cid:4)งก กขึ้(cid:3) (cid:8)นก กสิ่(cid:11) (cid:4)งก กครั้(cid:14) (cid:8)งก ก(cid:14) (cid:8)น ครั้(cid:14) (cid:8)ง ซึ่(cid:3) (cid:4)ง น(cid:15)(cid:16)",
+    "pypdf": "กซึ่\u0003\u0004งก กขึ้\u0003\bนก กสิ่ \u0004งก กครั้\u000e\bงก ก\u000e\bน ครั้\u000e\bง ซึ่\u0003\u0004ง น\u000f\u0010"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": true,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "doubled",
+   "font": "Sarabun",
+   "what": "tone mark split into its own text item (typst#4225)",
+   "build": "both",
+   "text": {
+    "PDFKit": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง นํ้า",
+    "pdf.js": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง นํ้า",
+    "PDFium": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "poppler": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "MuPDF": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "Ghostscript": "กซึงก กขึนก กสิงก กครังก ่ ้ ้ ่ กัน ครัง ซึง นํ้า ่ ้ ้",
+    "pdfminer": "กซึ ่งก กขึ ้นก กสิ ่งก กครั ้งก กั ้น ครั ้ง ซึ ่ง นํ้า",
+    "pypdf": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง นํ้า"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": true,
+    "PDFium": true,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": true
+   }
+  },
+  {
+   "case": "doubled",
+   "font": "Sarabun",
+   "what": "tone mark split into its own text item (typst#4225)",
+   "build": "nospan",
+   "text": {
+    "PDFKit": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง นํ้า",
+    "pdf.js": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง นํ้า",
+    "PDFium": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "poppler": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "MuPDF": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง น้ำ",
+    "Ghostscript": "กซึงก กขึนก กสิงก กครังก ่ ้ ้ ่ กัน ครัง ซึง นํ้า ่ ้ ้",
+    "pdfminer": "กซึ ่งก กขึ ้นก กสิ ่งก กครั ้งก กั ้น ครั ้ง ซึ ่ง นํ้า",
+    "pypdf": "กซึ่งก กขึ้นก กสิ่งก กครั้งก กั้น ครั้ง ซึ่ง นํ้า"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": true,
+    "PDFium": true,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": true
+   }
+  },
+  {
+   "case": "raised",
+   "font": "NotoSansThai",
+   "what": "GPOS-raised mark in a text object of its own inside the /ActualText span",
+   "build": "main",
+   "text": {
+    "PDFKit": "ทั้ทั้งสิ้ทั้น เอเชีชียตะวันตก",
+    "pdf.js": "ทั้\u0002ทั้งสิ้\u0006ทั้น เอเชีชียตะวั\u0002นตก",
+    "PDFium": "ทั้งทั้ สิ้น เอเชี สิ้ ยตะ ชี วันตก",
+    "poppler": "ทั้ง ทั้ สิ้น สิ้ เอเชีชียตะวันตก",
+    "MuPDF": "ทั้ทั้งสิ้สิ้้น เอเชีชียตะวันตก",
+    "Ghostscript": "ัᱠ\u0002งิᱳน เ\u0006 อเชียตะวันตก\u0002 ชี ัᱠ ัᱠ",
+    "pdfminer": "ทั้(cid:2) ทั้งสิ้(cid:6) ทั้น เอเชีชียตะวั(cid:2)นตก",
+    "pypdf": "ทั้\u0002ทั้งสิ้\u0006ทั้น เอเชีชียตะวั\u0002นตก"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": false,
+    "poppler": false,
+    "MuPDF": false,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "raised",
+   "font": "NotoSansThai",
+   "what": "GPOS-raised mark in a text object of its own inside the /ActualText span",
+   "build": "typst",
+   "text": {
+    "PDFKit": "ทั้งสิ้น เอเชียตะวันตก",
+    "pdf.js": "ทั้\u0002\u0003งสิ้\u0006\u0003น เอเชียตะวั\u0002นตก",
+    "PDFium": "ทั้งทั้ สิ้น เอเ สิ้ ชียตะ ชี วันตก",
+    "poppler": "ทั้งสิ้น เอเชียตะวันตก",
+    "MuPDF": "ทั้งสิ้น เอเชียตะวันตก",
+    "Ghostscript": "ัᱠ\u0002งิᱳน เ\u0006 อเชียตะวันตก\u0002 \u0003 \u0003",
+    "pdfminer": "ทั้(cid:2) (cid:3)งสิ้(cid:6) (cid:3)น เอเชี(cid:12)ยตะวั(cid:2)นตก",
+    "pypdf": "ทั้\u0002\u0003งสิ้\u0006\u0003น เอเชี ยตะวั\u0002นตก"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": false,
+    "PDFium": false,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "raised",
+   "font": "NotoSansThai",
+   "what": "GPOS-raised mark in a text object of its own inside the /ActualText span",
+   "build": "both",
+   "text": {
+    "PDFKit": "ทั้งสิ้น เอเชียตะวันตก",
+    "pdf.js": "ทั้งสิ้น เอเชียตะวันตก",
+    "PDFium": "ทั้งทั้ สิ้น เอเ สิ้ ชียตะ ชี วันตก",
+    "poppler": "ทั้งสิ้น เอเชียตะวันตก",
+    "MuPDF": "ทั้งสิ้น เอเชียตะวันตก",
+    "Ghostscript": "ทังสน เิ อเชยตะวนตกั ี ้ ้",
+    "pdfminer": "ทั ้งสิ ้น เอเชียตะวันตก",
+    "pypdf": "ทั้งสิ้น เอเชียตะวันตก"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": true,
+    "PDFium": false,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": true
+   }
+  },
+  {
+   "case": "raised",
+   "font": "NotoSansThai",
+   "what": "GPOS-raised mark in a text object of its own inside the /ActualText span",
+   "build": "nospan",
+   "text": {
+    "PDFKit": "ทั้งสิ้น เอเชียตะวันตก",
+    "pdf.js": "ทั้งสิ้น เอเชียตะวันตก",
+    "PDFium": "ทั้งทั้ สิ้น เอเ สิ้ ชียตะวันตก ชี",
+    "poppler": "ทั้งสิ้น เอเชียตะวันตก",
+    "MuPDF": "ทั้งสิ้น เอเชียตะวันตก",
+    "Ghostscript": "ทังสน เิ อเชยตะวนตกั ี ้ ้",
+    "pdfminer": "ทั ้งสิ ้น เอเชียตะวันตก",
+    "pypdf": "ทั้งสิ้น เอเชียตะวันตก"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": true,
+    "PDFium": false,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": true
+   }
+  },
+  {
+   "case": "space",
+   "font": "NotoSansThai",
+   "what": "space after an /ActualText span that ends with a mark",
+   "build": "main",
+   "text": {
+    "PDFKit": "สิทธิ์ธิ์ มีความ ธิ์ มี ก มี",
+    "pdf.js": "สิ\u0002ทธิ์\u0002ธิ์ มี\bความี ธิ์\u0002 มี\b ก มี\b",
+    "PDFium": "สิทธิ์ธิ์มีความ ธิมี ก มี",
+    "poppler": "สิทธิ์ธิ์ มีความ ธิ มี ก มี",
+    "MuPDF": "สิทธิ์ธิ์ มีความ ธิ มี ก มี",
+    "Ghostscript": "สิท\u0002 ิᱤ \u0002 มีควา\b มี ิᱤ \u0002 มี ก \b มี\b ิᱤ",
+    "pdfminer": "สิ(cid:2)ทธิ์(cid:2) ธิ์ มี(cid:8)ความี ธิ์(cid:2) มี(cid:8) ก มี(cid:8)",
+    "pypdf": "สิ\u0002ทธิ์\u0002ธิ์ มี\bความี ธิ์\u0002 มี\b ก มี\b"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": false,
+    "poppler": false,
+    "MuPDF": false,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "space",
+   "font": "NotoSansThai",
+   "what": "space after an /ActualText span that ends with a mark",
+   "build": "typst",
+   "text": {
+    "PDFKit": "สิทธิ์ มีความ ธิ์ มี ก มี",
+    "pdf.js": "สิ\u0002ทธิ์\u0002\u0005 มี\bความี ธิ์\u0002 มี\b ก มี\b",
+    "PDFium": "สิทธิ์มีความ ธิมี ก มี",
+    "poppler": "สิทธิ์ มีความ ธิ มี ก มี",
+    "MuPDF": "สิทธิ์ มีความ ธิ มี ก มี",
+    "Ghostscript": "สิท\u0002 ิᱤ \u0002 มีควา\b มี ิᱤ \u0002 มี ก \b มี\b \u0005",
+    "pdfminer": "สิ(cid:2)ทธิ์(cid:2) (cid:5) มี(cid:8)ความี ธิ์(cid:2) มี(cid:8) ก มี(cid:8)",
+    "pypdf": "สิ\u0002ทธิ์\u0002\u0005 มี\bความี ธิ์\u0002 มี\b ก มี\b"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": false,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "space",
+   "font": "NotoSansThai",
+   "what": "space after an /ActualText span that ends with a mark",
+   "build": "both",
+   "text": {
+    "PDFKit": "สิทธิ์ มีความ ธิ มี ก มี",
+    "pdf.js": "สิทธิ์ มีความ ธิ มี ก มี",
+    "PDFium": "สิทธิ์มีความ ธิมี ก มี",
+    "poppler": "สิทธิ์ มีความ ธิ มี ก มี",
+    "MuPDF": "สิทธิ์ มีความ ธิ มี ก มี",
+    "Ghostscript": "สทิ ธ ิ มความ ี ธ ิ ม ก ี มี ์",
+    "pdfminer": "สิทธิ ์ มีความ ธิ มี ก มี",
+    "pypdf": "สิทธิ์ มีความ ธิ มี ก มี"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": true,
+    "PDFium": false,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": true
+   }
+  },
+  {
+   "case": "space",
+   "font": "NotoSansThai",
+   "what": "space after an /ActualText span that ends with a mark",
+   "build": "nospan",
+   "text": {
+    "PDFKit": "สิทธิ์ มีความ ธิ มี ก มี",
+    "pdf.js": "สิทธิ์ มีความ ธิ มี ก มี",
+    "PDFium": "สิทธิ์ มีความ ธิ มี ก มี ธิ์",
+    "poppler": "สิทธิ์ มีความ ธิ มี ก มี",
+    "MuPDF": "สิทธิ์ มีความ ธิ มี ก มี",
+    "Ghostscript": "สทิ ธ มิ ความ ธี มิ ก มี ี ์",
+    "pdfminer": "สิทธิ ์ มีความ ธิ มี ก มี",
+    "pypdf": "สิทธิ์ มีความ ธิ มี ก มี"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": true,
+    "PDFium": false,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": true
+   }
+  },
+  {
+   "case": "shifted",
+   "font": "Kinnari",
+   "what": "mark shifted left over a tall consonant",
+   "build": "main",
+   "text": {
+    "PDFKit": "เป็น ฝั่ง พื้นที่",
+    "pdf.js": "เป็\u0003น ฝั่\u0007\bง พื้นที่\u000e\b",
+    "PDFium": "เป็น ฝั่ง พื้ นที่",
+    "poppler": "เป็ น ฝั่ ง พื้ นที่",
+    "MuPDF": "เป็น ฝั่ง พื้นที่",
+    "Ghostscript": "เป็\u0003 น ัᱥ\u0007\b ง ืᱧ นีᱟ\u000e\b",
+    "pdfminer": "เป็(cid:3) น ฝั่(cid:7) (cid:8) ง พื้(cid:11) (cid:12) นที่(cid:14) (cid:8)",
+    "pypdf": "เป็\u0003น ฝั่\u0007\bง พื้ นที่\u000e\b"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": false,
+    "PDFium": false,
+    "poppler": false,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "shifted",
+   "font": "Kinnari",
+   "what": "mark shifted left over a tall consonant",
+   "build": "typst",
+   "text": {
+    "PDFKit": "เป็น ฝั่ง พื้นที่",
+    "pdf.js": "เป็\u0003น ฝั่\u0007\bง พื้นที่\u000e\b",
+    "PDFium": "เป็น ฝั่ง พื้ นที่",
+    "poppler": "เป็ น ฝั่ ง พื้ นที่",
+    "MuPDF": "เป็น ฝั่ง พื้นที่",
+    "Ghostscript": "เป็\u0003 น ัᱥ\u0007\b ง ืᱧ นีᱟ\u000e\b",
+    "pdfminer": "เป็(cid:3) น ฝั่(cid:7) (cid:8) ง พื้(cid:11) (cid:12) นที่(cid:14) (cid:8)",
+    "pypdf": "เป็\u0003น ฝั่\u0007\bง พื้ นที่\u000e\b"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": false,
+    "PDFium": false,
+    "poppler": false,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "shifted",
+   "font": "Kinnari",
+   "what": "mark shifted left over a tall consonant",
+   "build": "both",
+   "text": {
+    "PDFKit": "เป็น ฝั่ง พื้นที่",
+    "pdf.js": "เป็น ฝั่ง พื้นที่",
+    "PDFium": "เป็น ฝั่ง พื้ นที่",
+    "poppler": "เป็ น ฝั่ ง พื้ นที่",
+    "MuPDF": "เป็น ฝั่ง พื้นที่",
+    "Ghostscript": "เป็ น ฝั่ง พื้ นที่",
+    "pdfminer": "เป็ น ฝั ่ ง พื ้ นที ่",
+    "pypdf": "เป็น ฝั่ง พื้นที่"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": true,
+    "PDFium": false,
+    "poppler": false,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": true
+   }
+  },
+  {
+   "case": "shifted",
+   "font": "Kinnari",
+   "what": "mark shifted left over a tall consonant",
+   "build": "nospan",
+   "text": {
+    "PDFKit": "เป็น ฝั่ง พื้นที่",
+    "pdf.js": "เป็น ฝั่ง พื้นที่",
+    "PDFium": "เป็ น ฝั่ ง พื้ นที่",
+    "poppler": "เป็ น ฝั ่ ง พื้ นที่",
+    "MuPDF": "เป็น ฝั่ง พื้นที่",
+    "Ghostscript": "เป็ น ฝั่ง พื้ นที่",
+    "pdfminer": "เป็ น ฝั ่ ง พื ้ นที ่",
+    "pypdf": "เป็น ฝั่ง พื้นที่"
+   },
+   "ok": {
+    "PDFKit": true,
+    "pdf.js": true,
+    "PDFium": false,
+    "poppler": false,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": true
+   }
+  },
+  {
+   "case": "lao-ligature",
+   "font": "LaoSangamMN",
+   "what": "HO+LO ligature first used in a cluster that can't be split",
+   "build": "main",
+   "text": {
+    "PDFKit": "ເຫຼົ່າ ພືດ ຫຼົ່ ແຫຼົ່ງ",
+    "pdf.js": "ເຫຼົ່\u0003າ ພື\u0007ດ ຫຼົ່\u0007 ແຫຼົ່ງ",
+    "PDFium": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "poppler": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "MuPDF": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "Ghostscript": "ເᵦᶄ\u0003າ ພື\u0007ດ ᵦᶄ\u0007 ແᵦᶄ ງ",
+    "pdfminer": "ເຫຼົ່(cid:3)າ ພື(cid:7)ດ ຫຼົ່(cid:7) ແຫຼົ່(cid:10)ງ",
+    "pypdf": "ເຫຼົ່\u0003າ ພື\u0007ດ ຫຼົ່\u0007 ແຫຼົ່ ງ"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": true,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "lao-ligature",
+   "font": "LaoSangamMN",
+   "what": "HO+LO ligature first used in a cluster that can't be split",
+   "build": "typst",
+   "text": {
+    "PDFKit": "ເຫຼົ່າ ພືດ ຫຼົ່ ແຫຼົ່ງ",
+    "pdf.js": "ເຫຼົ່\u0003າ ພື\u0007ດ ຫຼົ່\u0007 ແຫຼົ່ງ",
+    "PDFium": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "poppler": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "MuPDF": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "Ghostscript": "ເᵦᶄ\u0003າ ພື\u0007ດ ᵦᶄ\u0007 ແᵦᶄ ງ",
+    "pdfminer": "ເຫຼົ່(cid:3)າ ພື(cid:7)ດ ຫຼົ່(cid:7) ແຫຼົ່(cid:10)ງ",
+    "pypdf": "ເຫຼົ່\u0003າ ພື\u0007ດ ຫຼົ່\u0007 ແຫຼົ່ ງ"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": true,
+    "poppler": true,
+    "MuPDF": true,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "lao-ligature",
+   "font": "LaoSangamMN",
+   "what": "HO+LO ligature first used in a cluster that can't be split",
+   "build": "both",
+   "text": {
+    "PDFKit": "ເຫຼົ່າ ພືດ ຫຼົ່ື ແຫຼົ່ງ",
+    "pdf.js": "ເຫຼົ່\u0003າ ພືດ ຫຼົ່ື ແຫຼົ່ງ",
+    "PDFium": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "poppler": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "MuPDF": "ເຫຼົ່າ ພືດ ຫຼືື ແຫຼ່ງ",
+    "Ghostscript": "ເᵦᶄ\u0003າ ພືດ ᵦᶄື ແᵦᶄ ງ",
+    "pdfminer": "ເຫຼົ່(cid:3)າ ພືດ ຫຼົ່ື ແຫຼົ່(cid:10)ງ",
+    "pypdf": "ເຫຼົ່\u0003າ ພືດ ຫຼົ່ື ແຫຼົ່ ງ"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": true,
+    "poppler": true,
+    "MuPDF": false,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  },
+  {
+   "case": "lao-ligature",
+   "font": "LaoSangamMN",
+   "what": "HO+LO ligature first used in a cluster that can't be split",
+   "build": "nospan",
+   "text": {
+    "PDFKit": "ເຫຼົ່າ ພືດ ຫຼົ່ື ແຫຼົ່ງ",
+    "pdf.js": "ເຫຼົ່\u0003າ ພືດ ຫຼົ່ື ແຫຼົ່ງ",
+    "PDFium": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "poppler": "ເຫຼົ່າ ພືດ ຫຼື ແຫຼ່ງ",
+    "MuPDF": "ເຫຼົ່າ ພືດ ຫຼືື ແຫຼ່ງ",
+    "Ghostscript": "ເᵦᶄ\u0003າ ພືດ ᵦᶄື ແᵦᶄ ງ",
+    "pdfminer": "ເຫຼົ່(cid:3)າ ພືດ ຫຼົ່ື ແຫຼົ່(cid:10)ງ",
+    "pypdf": "ເຫຼົ່\u0003າ ພືດ ຫຼົ່ື ແຫຼົ່ ງ"
+   },
+   "ok": {
+    "PDFKit": false,
+    "pdf.js": false,
+    "PDFium": true,
+    "poppler": true,
+    "MuPDF": false,
+    "Ghostscript": false,
+    "pdfminer": false,
+    "pypdf": false
+   }
+  }
+ ],
+ "rewrites": [
+  {
+   "case": "raised",
+   "variant": "as made",
+   "what": "",
+   "text": {
+    "PDFKit": "ทั้งสิ้น เอเชียตะวันตก",
+    "pdf.js": "ทั้งสิ้น เอเชียตะวันตก",
+    "PDFium": "ทั้งทั้ สิ้น เอเ สิ้ ชียตะ ชี วันตก",
+    "poppler": "ทั้งสิ้น เอเชียตะวันตก",
+    "MuPDF": "ทั้งสิ้น เอเชียตะวันตก",
+    "Ghostscript": "ทังสน เิ อเชยตะวนตกั ี ้ ้",
+    "pdfminer": "ทั ้งสิ ้น เอเชียตะวันตก",
+    "pypdf": "ทั้งสิ้น เอเชียตะวันตก"
+   }
+  },
+  {
+   "case": "raised",
+   "variant": "no /ActualText",
+   "what": "spans removed",
+   "text": {
+    "PDFKit": "ทั้งสิ้น เอเชียตะวันตก",
+    "pdf.js": "ทั้งสิ้น เอเชียตะวันตก",
+    "PDFium": "ทัง้ สิน เอเ ้ ชยตะ ี วันตก",
+    "poppler": "ทัง ้ สิน ้ เอเชียตะวันตก",
+    "MuPDF": "ทั้งสิ้น เอเชียตะวันตก",
+    "Ghostscript": "ทังสน เิ อเชยตะวนตกั ี ้ ้",
+    "pdfminer": "ทั ้งสิ ้น เอเชียตะวันตก",
+    "pypdf": "ทั้งสิ้น เอเชียตะวันตก"
+   }
+  },
+  {
+   "case": "raised",
+   "variant": "text rise",
+   "what": "raised mark moved with Ts, still its own TJ",
+   "text": {
+    "PDFKit": "ทั้งสิ้น เอเชียตะวันตก",
+    "pdf.js": "ทั้งสิ้น เอเชียตะวันตก",
+    "PDFium": "ทั้งทั้ สิ้น เอเ สิ้ ชียตะ ชี วันตก",
+    "poppler": "ทั้งสิ้น เอเชียตะวันตก",
+    "MuPDF": "ทั้งสิ้น เอเชียตะวันตก",
+    "Ghostscript": "ทังสน เิ อเชยตะวนตกั ี ้ ้",
+    "pdfminer": "ทั ้งสิ ้น เอเชียตะวันตก",
+    "pypdf": "ทั้งสิ้น เอเชียตะวันตก"
+   }
+  },
+  {
+   "case": "raised",
+   "variant": "one TJ",
+   "what": "raised mark put in the TJ before it (drawn unraised)",
+   "text": {
+    "PDFKit": "ทั้งสิ้น เอเชียตะวันตก",
+    "pdf.js": "ทั้งสิ้น เอเชียตะวันตก",
+    "PDFium": "ทั้งสิ้น เอเชียตะวันตก",
+    "poppler": "ทั้งสิ้น เอเชียตะวันตก",
+    "MuPDF": "ทั้งสิ้น เอเชียตะวันตก",
+    "Ghostscript": "ทัง้ สน เิ้ อเชยตะี วนตกั",
+    "pdfminer": "ทั ้งสิ ้น เอเชียตะวันตก",
+    "pypdf": "ทั้งสิ้น เอเชียตะวันตก"
+   }
+  },
+  {
+   "case": "space-only",
+   "variant": "as made",
+   "what": "",
+   "text": {
+    "PDFKit": "ธิ มี",
+    "pdf.js": "ธิ มี",
+    "PDFium": "ธิมี",
+    "poppler": "ธิ มี",
+    "MuPDF": "ธิ มี",
+    "Ghostscript": "ธ ิ มี",
+    "pdfminer": "ธิ มี",
+    "pypdf": "ธิ มี"
+   }
+  },
+  {
+   "case": "space-only",
+   "variant": "space in the TJ before it",
+   "what": "spans removed, space joined to ธิ",
+   "text": {
+    "PDFKit": "ธิ มี",
+    "pdf.js": "ธิ มี",
+    "PDFium": "ธิ มี",
+    "poppler": "ธิ มี",
+    "MuPDF": "ธิ มี",
+    "Ghostscript": "ธิ มี",
+    "pdfminer": "ธิ มี",
+    "pypdf": "ธิ มี"
+   }
+  },
+  {
+   "case": "space-only",
+   "variant": "mark removed",
+   "what": "spans removed, ิ deleted, space still alone",
+   "text": {
+    "PDFKit": "ธ มี",
+    "pdf.js": "ธ มี",
+    "PDFium": "ธ มี",
+    "poppler": "ธ มี",
+    "MuPDF": "ธ มี",
+    "Ghostscript": "ธ มี",
+    "pdfminer": "ธ มี",
+    "pypdf": "ธ มี"
+   }
+  },
+  {
+   "case": "lao-ligature",
+   "variant": "as made",
+   "what": "",
+   "text": {
+    "PDFKit": "ເຫຼົ່າ ພືດ ຫຼົ່ື",
+    "pdf.js": "ເຫຼົ່\u0003າ ພືດ ຫຼົ່ື",
+    "PDFium": "ເຫຼົ່າ ພືດ ຫຼື",
+    "poppler": "ເຫຼົ່າ ພືດ ຫຼື",
+    "MuPDF": "ເຫຼົ່າ ພືດ ຫຼືື",
+    "Ghostscript": "ເᵦᶄ\u0003າ ພືດ ᵦᶄື",
+    "pdfminer": "ເຫຼົ່(cid:3)າ ພືດ ຫຼົ່ື",
+    "pypdf": "ເຫຼົ່\u0003າ ພືດ ຫຼົ່ື"
+   }
+  },
+  {
+   "case": "lao-ligature",
+   "variant": "no ToUnicode for ◌ື",
+   "what": "the ToUnicode entry of the ◌ື glyph deleted",
+   "text": {
+    "PDFKit": "ເຫຼົ່າ ພດ ຫຼົ່",
+    "pdf.js": "ເຫຼົ່\u0003າ ພ\u0007ດ ຫຼົ່\u0007",
+    "PDFium": "ເຫຼົ່າ ພືດ ຫຼື",
+    "poppler": "ເຫຼົ່າ ພືດ ຫຼື",
+    "MuPDF": "ເຫຼົ່າ ພືດ ຫຼື",
+    "Ghostscript": "\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\u0005\u0002\u0007",
+    "pdfminer": "ເຫຼົ່(cid:3)າ ພດ ຫຼົ່",
+    "pypdf": "ເຫຼົ່\u0003າ ພດ ຫຼົ່"
+   }
+  }
+ ]
+}

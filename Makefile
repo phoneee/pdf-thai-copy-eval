@@ -4,7 +4,7 @@
 PY := .venv/bin/python
 export PYTHONPATH := $(CURDIR)/lib
 
-.PHONY: setup test builds producers page thread-411 typst-4225 rtl-actualtext krilla-span readers corpus runs
+.PHONY: setup test builds producers page thread-411 typst-4225 rtl-actualtext krilla-span typst-thai-fix readers corpus runs
 
 setup:            ## Python and node dependencies, pinned
 	uv venv --python 3.14 .venv
@@ -35,6 +35,9 @@ rtl-actualtext:   ## Arabic ligatures copied reversed: three PDF rewrites of the
 
 krilla-span:      ## krilla: keeping /ActualText around per-glyph-mapped clusters
 	$(PY) krilla-span/run.py
+
+typst-thai-fix:   ## Thai/Lao with the Typst and krilla fixes; why the rest still fails
+	$(PY) typst-thai-fix/run.py
 
 readers:          ## MuPDF's /ActualText bug, without krilla
 	$(PY) readers/mupdf_repro.py

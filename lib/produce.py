@@ -107,8 +107,9 @@ def produce_tex(engine, src, out):
         shutil.copy(Path(d) / "doc.pdf", out)
 
 
-def produce_typst(font, out, standard=None):
-    """standard: a typst --pdf-standard value (e.g. a-2u, ua-1); PDF/UA needs a title."""
+def produce_typst(font, out, standard=None, typst="typst"):
+    """standard: a typst --pdf-standard value (e.g. a-2u, ua-1); PDF/UA needs a title.
+    typst: the binary to run, the installed one by default."""
     with tempfile.TemporaryDirectory() as d:
         fdir = Path(d) / "fonts"
         fdir.mkdir()
@@ -123,7 +124,7 @@ def produce_typst(font, out, standard=None):
             encoding="utf-8",
         )
         std = ["--pdf-standard", standard] if standard else []
-        run(["typst", "compile", "--ignore-system-fonts", "--font-path", str(fdir), *std, "doc.typ", str(out)], cwd=d)
+        run([str(typst), "compile", "--ignore-system-fonts", "--font-path", str(fdir), *std, "doc.typ", str(out)], cwd=d)
 
 
 def libreoffice_fodt(font):

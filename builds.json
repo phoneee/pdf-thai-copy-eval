@@ -35,5 +35,42 @@
     "kind": "typst",
     "patch": "tools/typst/keep-clusters-in-one-text-item.patch",
     "note": "typst main with each cluster kept in one text item"
+  },
+  "typst-1af45c6": {
+    "repo": "https://github.com/typst/typst",
+    "commit": "1af45c6794f447ea298468aaf4fe651997987d3d",
+    "kind": "typst",
+    "note": "typst main, 2026-12-11 (krilla pinned at 09cd8eb)"
+  },
+  "typst-thai": {
+    "repo": "https://github.com/typst/typst",
+    "commit": "1af45c6794f447ea298468aaf4fe651997987d3d",
+    "kind": "typst",
+    "patch": "tools/typst/thai-fixes.patch",
+    "note": "typst main 2026-12-11 + clusters kept in one text item + three Thai line-break fixes"
+  },
+  "typst-thai-krilla": {
+    "repo": "https://github.com/typst/typst",
+    "commit": "1af45c6794f447ea298468aaf4fe651997987d3d",
+    "kind": "typst",
+    "patch": "tools/typst/thai-fixes.patch",
+    "note": "typst-thai + krilla 09cd8eb (Typst's pin) with per-glyph ToUnicode for Thai and Lao",
+    "krilla": {
+      "repo": "https://github.com/LaurenzV/krilla",
+      "commit": "09cd8eb1c527f1b4afbe145e40288f8d59b4529c",
+      "patch": "tools/krilla/perglyph-typst-pin.patch"
+    }
+  },
+  "typst-thai-nospan": {
+    "repo": "https://github.com/typst/typst",
+    "commit": "1af45c6794f447ea298468aaf4fe651997987d3d",
+    "kind": "typst",
+    "patch": "tools/typst/thai-fixes.patch",
+    "note": "experiment: typst-thai-krilla, but no /ActualText on one-baseline clusters whose glyph texts spell the cluster",
+    "krilla": {
+      "repo": "https://github.com/LaurenzV/krilla",
+      "commit": "09cd8eb1c527f1b4afbe145e40288f8d59b4529c",
+      "patch": "tools/krilla/perglyph-nospan-typst-pin.patch"
+    }
   }
 }

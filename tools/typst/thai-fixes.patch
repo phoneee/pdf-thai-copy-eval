@@ -1,0 +1,149 @@
+diff --git a/crates/typst-layout/src/inline/linebreak.rs b/crates/typst-layout/src/inline/linebreak.rs
+index 3902fd620..369b955e3 100644
+--- a/crates/typst-layout/src/inline/linebreak.rs
++++ b/crates/typst-layout/src/inline/linebreak.rs
+@@ -786,8 +786,23 @@ fn breakpoints(p: &Preparation, mut f: impl FnMut(usize, Breakpoint)) {
+             }
+         }
+ 
+-        // Call `f` for the UAX #14 break opportunity.
+-        f(point, breakpoint);
++        // Call `f` for the UAX #14 break opportunity, unless it sits immediately
++        // before an inter-word space. The Thai LSTM (and CJ) segmenter offers a
++        // break at a word boundary that falls right before a space; taking it
++        // would strand that space at the START of the next line, where Typst
++        // only trims trailing whitespace — so it renders as a spurious leading
++        // indent. The break AFTER the space gives the same wrap and trims
++        // cleanly, so we skip the pre-space opportunity. Mandatory breaks (after
++        // '\n') are kept so explicit line breaks always fire.
++        let before_space =
++            breakpoint == Breakpoint::Normal && text[point..].starts_with([' ', '\u{00A0}']);
++        let before_thai_closer = breakpoint == Breakpoint::Normal
++            && is_thai_run_end_before_closer(c, &text[point..]);
++        let before_thai_trailing_mark =
++            breakpoint == Breakpoint::Normal && starts_with_thai_trailing_mark(&text[point..]);
++        if !before_space && !before_thai_closer && !before_thai_trailing_mark {
++            f(point, breakpoint);
++        }
+         last = point;
+     }
+ }
+@@ -812,6 +827,50 @@ fn is_valid_in_url_scheme(c: char) -> bool {
+     matches!(c, '+' | '-' | '.') || c.is_ascii_alphanumeric()
+ }
+ 
++/// Whether a break opportunity sits at the end of a Thai run, directly in
++/// front of an item that must stay on the line of the last Thai word.
++///
++/// The Thai (SA) segmenter reports a word boundary at the end of every Thai
++/// run, also when the next character is closing punctuation (UAX #14 LB13: no
++/// break before CL, CP, EX or IS), a closing quotation mark (LB19) or an inline
++/// object (U+FFFC; LB20 makes its break opportunities tailorable). Taking such
++/// a break starts the next line with the mark or the object, while Latin text
++/// never offers it. The dictionary breaks inside the Thai run stay available,
++/// so the line can still end before the last Thai word.
++fn is_thai_run_end_before_closer(before: char, after: &str) -> bool {
++    const OBJ_REPLACE: char = '\u{FFFC}';
++    let Some(next) = after.chars().next() else { return false };
++    if !('\u{0E00}'..='\u{0E7F}').contains(&before) {
++        return false;
++    }
++    next == OBJ_REPLACE
++        || matches!(next, '”' | '’' | '»' | '›')
++        || matches!(
++            LINEBREAK_DATA.get(next),
++            LineBreak::ClosePunctuation
++                | LineBreak::CloseParenthesis
++                | LineBreak::Exclamation
++                | LineBreak::InfixNumeric
++        )
++}
++
++/// Whether the text starts with a Thai mark that belongs to the word before
++/// it: the repetition mark ๆ (MAI YAMOK), or the abbreviation mark ฯ (PAIYANNOI)
++/// other than at the start of ฯลฯ ("etc.").
++///
++/// The Royal Institute style writes a space before ๆ ("ใด ๆ"). The break before
++/// that space is already skipped above, but the segmenter also offers one after
++/// it, and the Thai run end offers one when no space is written. Either break
++/// starts the next line with the mark. Breaks before the preceding word stay.
++fn starts_with_thai_trailing_mark(after: &str) -> bool {
++    let mut chars = after.chars();
++    match chars.next() {
++        Some('\u{0E46}') => true,
++        Some('\u{0E2F}') => chars.next() != Some('\u{0E25}'),
++        _ => false,
++    }
++}
++
+ /// Generate breakpoints for hyphenations within a word.
+ fn hyphenations(
+     p: &Preparation,
+diff --git a/crates/typst-layout/src/inline/shaping.rs b/crates/typst-layout/src/inline/shaping.rs
+index 015c2668a..0c8e760b4 100644
+--- a/crates/typst-layout/src/inline/shaping.rs
++++ b/crates/typst-layout/src/inline/shaping.rs
+@@ -344,14 +344,33 @@ impl<'a> ShapedText<'a> {
+         let stroke = self.styles.resolve(TextElem::stroke);
+         let span_offset = self.styles.get(TextElem::span_offset);
+ 
++        // Keep each cluster in one text item. Splitting a cluster, e.g. a Thai
++        // consonant and a tone mark that GPOS raises, would make the split-off
++        // glyph look like the start of another cluster to the PDF export, so
++        // its text would be extracted twice. Items are therefore split by the
++        // vertical offset of each cluster's base, and the other glyphs of the
++        // cluster carry their offset relative to it. The base is the first
++        // glyph with an advance: in right-to-left text, a cluster's first glyph
++        // is often a zero-width mark or dot, and placing the item at its
++        // offset would move the run off the baseline for text extraction.
++        let all = self.glyphs.all();
++        let keyed: Vec<_> = all
++            .chunk_by(|a, b| a.range == b.range)
++            .flat_map(|cluster| {
++                let base = cluster
++                    .iter()
++                    .find(|g| !g.x_advance.is_zero())
++                    .unwrap_or(&cluster[0]);
++                cluster.iter().map(move |g| (g, base.y_offset))
++            })
++            .collect();
++
+         let mut i = 0;
+-        for ((font, y_offset, glyph_size), group) in self
+-            .glyphs
+-            .all()
+-            .group_by_key(|g| (g.font.clone(), g.y_offset, g.size))
++        for ((font, y_offset, glyph_size), group) in
++            keyed.group_by_key(|(g, cluster_y)| (g.font.clone(), *cluster_y, g.size))
+         {
+-            let mut range = group[0].range.clone();
+-            for glyph in group {
++            let mut range = group[0].0.range.clone();
++            for (glyph, _) in group {
+                 range.start = range.start.min(glyph.range.start);
+                 range.end = range.end.max(glyph.range.end);
+             }
+@@ -359,7 +378,7 @@ impl<'a> ShapedText<'a> {
+             let pos = Point::new(offset, top + shift - y_offset.at(size));
+             let glyphs: Vec<Glyph> = group
+                 .iter()
+-                .map(|shaped: &ShapedGlyph| {
++                .map(|&(shaped, _)| {
+                     // Whether the glyph is _not_ trimmed end-of-line
+                     // whitespace. Trimmed whitespace has its advance width and
+                     // offset zeroed out and is not taken into account for
+@@ -427,7 +446,13 @@ impl<'a> ShapedText<'a> {
+                         x_advance,
+                         x_offset,
+                         y_advance: Em::zero(),
+-                        y_offset: Em::zero(),
++                        // Relative to the cluster's first glyph (see above).
++                        // Shaping offsets are relative to the context size,
++                        // while glyph metrics scale with the glyph size.
++                        y_offset: Em::from_abs(
++                            (shaped.y_offset - y_offset).at(size),
++                            glyph_size,
++                        ),
+                         range: (shaped.range.start - range.start).saturating_as()
+                             ..(shaped.range.end - range.start).saturating_as(),
+                         span,

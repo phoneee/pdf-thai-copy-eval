@@ -107,7 +107,9 @@ def describe(run_dir):
              + (" with uncommitted changes" if h["dirty"] else "") + f", {info['platform']}.", ""]
     rows = [("reader", k, v) for k, v in info["readers"].items()]
     rows += [("build", k, f"{v['repo'].split('github.com/')[-1]}@{v['commit'][:9]}"
-              + (f" + {v['patch']}" if v.get("patch") else "")) for k, v in info["builds"].items()]
+              + (f" + {v['patch']}" if v.get("patch") else "")
+              + (f", krilla@{v['krilla']['commit'][:9]} + {v['krilla']['patch']}" if v.get("krilla") else ""))
+             for k, v in info["builds"].items()]
     rows += [("tool", k, v) for k, v in info["tools"].items() if v]
     lines += ["| | name | version |", "|---|---|---|"] + [f"| {a} | {b} | {c} |" for a, b, c in rows]
     return "\n".join(lines) + "\n"

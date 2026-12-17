@@ -1,0 +1,529 @@
+diff --git a/crates/krilla/src/text/group.rs b/crates/krilla/src/text/group.rs
+index a61490e..14da59a 100644
+--- a/crates/krilla/src/text/group.rs
++++ b/crates/krilla/src/text/group.rs
+@@ -2,6 +2,8 @@ use std::cell::{RefCell, RefMut};
+ use std::ops::Range;
+ use std::rc::Rc;
+ 
++use skrifa::MetadataProvider;
++
+ use crate::color::rgb;
+ use crate::text::type3::ColoredGlyph;
+ use crate::text::Glyph;
+@@ -61,6 +63,14 @@ where
+     forbid_invalid_codepoints: bool,
+     font_container: Rc<RefCell<FontContainer>>,
+     text: &'a str,
++    /// For each glyph still in `slice`, the characters it stands for, when its cluster can
++    /// be split between its glyphs (see [`own_texts`]).
++    own: Vec<Option<String>>,
++    /// For each glyph still in `slice`, the part of its cluster's text range that it stands
++    /// for, when the glyphs' own texts spell the cluster's text exactly, in order. Such a
++    /// cluster needs no `/ActualText` if its glyphs also share one baseline: each glyph is
++    /// treated as its own cluster.
++    sub: Vec<Option<Range<usize>>>,
+ }
+ 
+ impl<'a, T> GlyphSpanner<'a, T>
+@@ -75,6 +85,8 @@ where
+         context_color: rgb::Color,
+         font_container: Rc<RefCell<FontContainer>>,
+     ) -> Self {
++        let own = own_texts(slice, text, &font_container.borrow());
++        let sub = sub_ranges(slice, text, &own);
+         Self {
+             slice,
+             context_color,
+@@ -82,6 +94,8 @@ where
+             forbid_invalid_codepoints,
+             text,
+             font_container,
++            own,
++            sub,
+         }
+     }
+ }
+@@ -94,10 +108,13 @@ where
+ 
+     #[inline]
+     fn next(&mut self) -> Option<Self::Item> {
++        #[allow(clippy::too_many_arguments)]
+         fn func<U>(
+             g: &U,
+             context_color: rgb::Color,
+             previous_range: Option<Range<usize>>,
++            own: Option<&str>,
++            sub: Option<Range<usize>>,
+             forbid_invalid_codepoints: bool,
+             mut font_container: RefMut<FontContainer>,
+             text: &str,
+@@ -111,8 +128,12 @@ where
+                 .get_from_identifier_mut(identifier.clone())
+                 .unwrap();
+ 
+-            let range = g.text_range().clone();
++            let range = sub.unwrap_or_else(|| g.text_range().clone());
+             let text = &text[range.clone()];
++            // A glyph whose cluster can be split between its glyphs stands for its own
++            // characters, not for the whole cluster.
++            let text = own.unwrap_or(text);
++
+             let codepoints = pdf_font.get_codepoints(pdf_glyph);
+             // Check if the glyph has already been assigned codepoints that don't match the
+             // one we are seeing right now.
+@@ -132,8 +153,13 @@ where
+             // to have a valid codepoint mapping. So in this case, we still add the codepoints
+             // to each glyph in the cluster, this will result in worse copy-pasting in viewers
+             // that don't support `ActualText`.
++            //
++            // A glyph with its own character always gets it: then every glyph in the cluster
++            // carries one character and nothing is repeated.
+             if !incompatible_codepoint
+-                && (previous_range != Some(range.clone()) || forbid_invalid_codepoints)
++                && (own.is_some()
++                    || previous_range != Some(range.clone())
++                    || forbid_invalid_codepoints)
+                 && codepoints != Some(text)
+             {
+                 pdf_font.set_codepoints(pdf_glyph, text.to_string(), g.location());
+@@ -153,6 +179,8 @@ where
+             iter.next()?,
+             self.context_color,
+             None,
++            self.own[0].as_deref(),
++            self.sub[0].clone(),
+             self.forbid_invalid_codepoints,
+             self.font_container.borrow_mut(),
+             self.text,
+@@ -165,6 +193,8 @@ where
+                 next,
+                 self.context_color,
+                 Some(prev_range.clone()),
++                self.own[count].as_deref(),
++                self.sub[count].clone(),
+                 self.forbid_invalid_codepoints,
+                 self.font_container.borrow_mut(),
+                 self.text,
+@@ -246,15 +276,226 @@ where
+         let (head, tail) = self.slice.split_at(count);
+         self.slice = tail;
+ 
+-        let fragment = match use_span.unwrap_or(false) {
+-            true => GlyphSpan::Spanned(head, &self.text[first_range]),
+-            false => GlyphSpan::Unspanned(head),
++        self.own.drain(..count);
++        self.sub.drain(..count);
++
++        let spanned = use_span.unwrap_or(false);
++
++        let fragment = if spanned {
++            GlyphSpan::Spanned(head, &self.text[first_range])
++        } else {
++            GlyphSpan::Unspanned(head)
+         };
+ 
+         Some(fragment)
+     }
+ }
+ 
++/// Split a cluster's characters between its glyphs, given the font's cmap, or `None` if that
++/// is not safe; then the cluster keeps the first-glyph mapping.
++///
++/// - `nominal_of(c)`: the font's nominal (cmap) glyph id for `c`, if any.
++/// - `is_nominal_gid(gid)`: whether `gid` is the nominal glyph of some character. Only called
++///   for glyphs that are not their own character's nominal glyph, so the caller can build the
++///   set lazily.
++///
++/// Glyphs that are the nominal glyphs of the characters at the start and at the end of the
++/// cluster take those characters. What is left in the middle is split:
++/// - as many glyphs as characters: one each, if every glyph is its character's nominal glyph
++///   or no character's nominal glyph (a GSUB variant, such as a lowered tone mark);
++/// - one glyph that is no character's nominal glyph, for several characters: a ligature (a
++///   nikhahit and tone mark drawn as one glyph), which takes them all.
++///
++/// Anything else is `None`: two glyphs with the same id (one ToUnicode entry can't hold two
++/// texts), a glyph that is another character's standalone glyph (its entry would clash), or a
++/// character outside the scripts in [`is_distribute_safe_script`].
++fn cluster_texts(
++    glyph_ids: &[u32],
++    chars: &[char],
++    nominal_of: impl Fn(char) -> Option<u32>,
++    is_nominal_gid: impl Fn(u32) -> bool,
++) -> Option<Vec<String>> {
++    if !chars.iter().all(|&c| is_distribute_safe_script(c)) {
++        return None;
++    }
++    for (i, &gid) in glyph_ids.iter().enumerate() {
++        if glyph_ids[..i].contains(&gid) {
++            return None;
++        }
++    }
++
++    let (n, m) = (glyph_ids.len(), chars.len());
++    let is_own = |g: usize, c: usize| nominal_of(chars[c]) == Some(glyph_ids[g]);
++    let mut head = 0;
++    while head < n.min(m) && is_own(head, head) {
++        head += 1;
++    }
++    let mut tail = 0;
++    while tail < (n - head).min(m - head) && is_own(n - 1 - tail, m - 1 - tail) {
++        tail += 1;
++    }
++    let (mid_glyphs, mid_chars) = (&glyph_ids[head..n - tail], &chars[head..m - tail]);
++
++    let mid: Vec<String> = if mid_glyphs.len() == mid_chars.len() {
++        for (&gid, &c) in mid_glyphs.iter().zip(mid_chars) {
++            if nominal_of(c) != Some(gid) && is_nominal_gid(gid) {
++                return None;
++            }
++        }
++        mid_chars.iter().map(|c| c.to_string()).collect()
++    } else if mid_glyphs.len() == 1 && !is_nominal_gid(mid_glyphs[0]) {
++        vec![mid_chars.iter().collect()]
++    } else {
++        return None;
++    };
++
++    let one = |c: &char| c.to_string();
++    Some(
++        chars[..head]
++            .iter()
++            .map(one)
++            .chain(mid)
++            .chain(chars[m - tail..].iter().map(one))
++            .collect(),
++    )
++}
++
++/// Scripts validated as non-reordering, where a cluster's per-glyph ToUnicode is a faithful
++/// round-trip and may be distributed. Reordering / splitting scripts (Indic Brahmic,
++/// Myanmar, Khmer, …) are excluded: their glyphs can pair with the wrong source char, and
++/// since ToUnicode readers ignore `/ActualText`, an unfaithful per-glyph map would corrupt
++/// copy — so those keep the stock first-glyph mapping. Extend as validated.
++/// The characters a cluster's glyphs are paired with, in glyph order. Thai and Lao SARA AM
++/// (`ำ`, `ຳ`) are drawn as two glyphs, the nikhahit (niggahita) and SARA AA, so they are spelled
++/// out as their compatibility decomposition: the glyphs then copy as `◌ํ` + `า`, which NFKC
++/// folds back to `ำ`. Like HarfBuzz's Thai shaper, the nikhahit goes before the above-base
++/// marks in front of it (`น้ำ` is drawn น, ◌ํ, ◌้, า). Without this the counts or the order
++/// differ and the cluster keeps the first-glyph mapping.
++fn cluster_chars(text: &str) -> Vec<char> {
++    fn is_above_base_mark(c: char) -> bool {
++        matches!(c as u32 & !0x80, 0x0E31 | 0x0E34..=0x0E37 | 0x0E47..=0x0E4E)
++    }
++
++    let mut out: Vec<char> = Vec::with_capacity(text.len());
++    for c in text.chars() {
++        let (nikhahit, sara_aa) = match c {
++            '\u{0E33}' => ('\u{0E4D}', '\u{0E32}'),
++            '\u{0EB3}' => ('\u{0ECD}', '\u{0EB2}'),
++            c => {
++                out.push(c);
++                continue;
++            }
++        };
++        let mut at = out.len();
++        while at > 0 && is_above_base_mark(out[at - 1]) {
++            at -= 1;
++        }
++        out.insert(at, nikhahit);
++        out.push(sara_aa);
++    }
++    out
++}
++
++fn is_distribute_safe_script(c: char) -> bool {
++    // Thai (U+0E00–U+0E7F) and Lao (U+0E80–U+0EFF): contiguous SEA blocks whose marks
++    // attach to the base in logical order.
++    matches!(c as u32, 0x0E00..=0x0EFF)
++}
++
++/// The characters each glyph stands for, for clusters (consecutive glyphs sharing one text
++/// range) that [`cluster_texts`] can split; `None` for every other glyph, which keeps the usual
++/// mapping: the cluster's first glyph gets its whole text, the others nothing.
++///
++/// krilla relies on `/ActualText` for clusters, but Preview (PDFKit), Firefox (pdf.js) and
++/// pypdf read only ToUnicode. With the text split between the glyphs they copy the marks too
++/// (Thai `ป่า` no longer copies as `ป้า`). The `/ActualText` span is still written: readers that
++/// honor it but lay glyphs out by position (poppler, MuPDF, PDFium) rely on it.
++fn own_texts<T: Glyph>(
++    glyphs: &[T],
++    text: &str,
++    font_container: &FontContainer,
++) -> Vec<Option<String>> {
++    let mut own = vec![None; glyphs.len()];
++    let font = font_container.cid_font().font();
++    let charmap = font.font_ref().charmap();
++    // Glyphs reached only through Private Use codepoints (legacy Thai fonts map their
++    // lowered and shifted marks to U+F700..) are GSUB variants for this purpose.
++    let nominal_gids: std::cell::OnceCell<std::collections::HashSet<u32>> =
++        std::cell::OnceCell::new();
++    let is_nominal_gid = |gid: u32| {
++        nominal_gids
++            .get_or_init(|| {
++                charmap
++                    .mappings()
++                    .filter(|(c, _)| !(0xE000..=0xF8FF).contains(c))
++                    .map(|(_, g)| g.to_u32())
++                    .collect()
++            })
++            .contains(&gid)
++    };
++
++    let mut start = 0;
++    for cluster in glyphs.chunk_by(|a, b| a.text_range() == b.text_range()) {
++        let end = start + cluster.len();
++        if cluster.len() > 1 {
++            let chars = cluster_chars(&text[cluster[0].text_range()]);
++            let glyph_ids: Vec<u32> = cluster.iter().map(|g| g.glyph_id().to_u32()).collect();
++            if let Some(texts) = cluster_texts(
++                &glyph_ids,
++                &chars,
++                |c| charmap.map(c).map(|g| g.to_u32()),
++                is_nominal_gid,
++            ) {
++                for (slot, t) in own[start..end].iter_mut().zip(texts) {
++                    *slot = Some(t);
++                }
++            }
++        }
++        start = end;
++    }
++    own
++}
++
++/// See [`GlyphSpanner::sub`].
++fn sub_ranges<T: Glyph>(
++    glyphs: &[T],
++    text: &str,
++    own: &[Option<String>],
++) -> Vec<Option<Range<usize>>> {
++    let mut sub = vec![None; glyphs.len()];
++    let mut start = 0;
++    for cluster in glyphs.chunk_by(|a, b| a.text_range() == b.text_range()) {
++        let end = start + cluster.len();
++        let range = cluster[0].text_range().clone();
++        let parts = &own[start..end];
++        // Glyphs at another height go into a text object of their own (see `GlyphGrouper`);
++        // readers then need the span to put the cluster back together.
++        let one_line = cluster.iter().all(|g| {
++            g.y_offset(1.0) == cluster[0].y_offset(1.0)
++                && g.y_advance(1.0) == cluster[0].y_advance(1.0)
++        });
++        let exact = one_line
++            && parts
++                .iter()
++                .all(|p| p.as_deref().is_some_and(|p| !p.is_empty()))
++            && parts
++                .iter()
++                .map(|p| p.as_deref().unwrap())
++                .collect::<String>()
++                == text[range.clone()];
++        if exact {
++            let mut at = range.start;
++            for (slot, p) in sub[start..end].iter_mut().zip(parts) {
++                let len = p.as_deref().unwrap().len();
++                *slot = Some(at..at + len);
++                at += len;
++            }
++        }
++        start = end;
++    }
++    sub
++}
++
+ pub(crate) struct GlyphGroup<'a, T>
+ where
+     T: Glyph,
+@@ -461,3 +702,191 @@ fn check_text_span_prop(
+         pdf_font.set_codepoints(pdf_glyph, text.to_string(), glyph.location());
+     }
+ }
++
++#[cfg(test)]
++mod tests {
++    use super::cluster_texts;
++
++    fn cluster_distributes(
++        glyph_ids: &[u32],
++        chars: &[char],
++        nominal_of: impl Fn(char) -> Option<u32>,
++        is_nominal_gid: impl Fn(u32) -> bool,
++    ) -> bool {
++        cluster_texts(glyph_ids, chars, nominal_of, is_nominal_gid).is_some()
++    }
++    use std::collections::HashSet;
++
++    /// Build a synthetic font: `map` lists each character's nominal cmap glyph id, and the
++    /// set of all nominal glyph ids is derived from it. Returns the two closures that
++    /// `cluster_texts` needs, so its decisions can be tested without a real font or a PDF.
++    fn synth_font(map: Vec<(char, u32)>) -> (impl Fn(char) -> Option<u32>, impl Fn(u32) -> bool) {
++        let nominal: HashSet<u32> = map.iter().map(|&(_, g)| g).collect();
++        let nominal_of = move |c: char| map.iter().find(|&&(ch, _)| ch == c).map(|&(_, g)| g);
++        let is_nominal = move |g: u32| nominal.contains(&g);
++        (nominal_of, is_nominal)
++    }
++
++    #[test]
++    fn sara_am_is_spelled_out() {
++        // ตำ: ต + nikhahit + sara aa, each the nominal glyph of its decomposed character.
++        let chars = super::cluster_chars("\u{0E15}\u{0E33}");
++        assert_eq!(chars, ['\u{0E15}', '\u{0E4D}', '\u{0E32}']);
++        let (nominal_of, is_nominal) =
++            synth_font(vec![('\u{0E15}', 10), ('\u{0E4D}', 20), ('\u{0E32}', 30)]);
++        assert!(cluster_distributes(
++            &[10, 20, 30],
++            &chars,
++            nominal_of,
++            is_nominal
++        ));
++        // น้ำ: the nikhahit is drawn before the tone mark.
++        assert_eq!(
++            super::cluster_chars("\u{0E19}\u{0E49}\u{0E33}"),
++            ['\u{0E19}', '\u{0E4D}', '\u{0E49}', '\u{0E32}']
++        );
++        // Sarabun draws the nikhahit and the tone mark as one glyph (40): it takes both.
++        let chars = super::cluster_chars("\u{0E19}\u{0E49}\u{0E33}");
++        let (nominal_of, is_nominal) = synth_font(vec![
++            ('\u{0E19}', 10),
++            ('\u{0E49}', 20),
++            ('\u{0E4D}', 30),
++            ('\u{0E32}', 50),
++        ]);
++        assert_eq!(
++            cluster_texts(&[10, 40, 50], &chars, nominal_of, is_nominal).unwrap(),
++            ["\u{0E19}", "\u{0E4D}\u{0E49}", "\u{0E32}"]
++        );
++        // Lao ຳ the same way.
++        assert_eq!(super::cluster_chars("\u{0EB3}"), ['\u{0ECD}', '\u{0EB2}']);
++    }
++
++    #[test]
++    fn distributes_base_plus_in_order_mark() {
++        // Base + combining mark, in order, each its own nominal glyph, in an allowlisted
++        // script (Thai ก + sara-i ิ) -> one character each.
++        let (nominal_of, is_nominal) = synth_font(vec![('\u{0E01}', 10), ('\u{0E34}', 20)]);
++        assert!(cluster_distributes(
++            &[10, 20],
++            &['\u{0E01}', '\u{0E34}'],
++            nominal_of,
++            is_nominal
++        ));
++    }
++
++    #[test]
++    fn distributes_pure_gsub_variant() {
++        // A glyph that is no codepoint's nominal (a contextual GSUB form, e.g. a lowered
++        // Thai tone mark shaped to gid 999) -> distribute.
++        let (nominal_of, is_nominal) = synth_font(vec![('\u{0E01}', 1), ('\u{0E48}', 2)]);
++        assert!(cluster_distributes(
++            &[1, 999],
++            &['\u{0E01}', '\u{0E48}'],
++            nominal_of,
++            is_nominal
++        ));
++    }
++
++    #[test]
++    fn bails_on_count_mismatch() {
++        // Conjunct: 3 characters shape to 2 glyphs (Devanagari क् + ष) -> bail.
++        let (nominal_of, is_nominal) =
++            synth_font(vec![('\u{0915}', 10), ('\u{094D}', 11), ('\u{0937}', 12)]);
++        assert!(!cluster_distributes(
++            &[10, 12],
++            &['\u{0915}', '\u{094D}', '\u{0937}'],
++            nominal_of,
++            is_nominal
++        ));
++    }
++
++    #[test]
++    fn bails_on_internal_glyph_id_collision() {
++        // Two glyphs share a glyph id -> one CID, cannot carry two distinct codepoints.
++        let (nominal_of, is_nominal) = synth_font(vec![('\u{0CB0}', 30), ('\u{0C95}', 10)]);
++        assert!(!cluster_distributes(
++            &[30, 30],
++            &['\u{0CB0}', '\u{0C95}'],
++            nominal_of,
++            is_nominal
++        ));
++    }
++
++    #[test]
++    fn distributes_only_for_allowlisted_scripts() {
++        // A pure GSUB variant (gid 999, no cmap identity) in a NON-allowlisted, reordering
++        // script — Kannada ka ಕ + i-matra ಿ — must not distribute: per-glyph ToUnicode
++        // is not a faithful round-trip for reordering scripts, and ToUnicode readers
++        // (PyMuPDF/PDFKit) ignore /ActualText, so an unfaithful map would corrupt copy.
++        let (nominal_of, is_nominal) = synth_font(vec![('\u{0C95}', 1), ('\u{0CBF}', 2)]);
++        assert!(!cluster_distributes(
++            &[1, 999],
++            &['\u{0C95}', '\u{0CBF}'],
++            nominal_of,
++            is_nominal
++        ));
++        // The same shape in Thai (allowlisted) distributes — see `distributes_pure_gsub_variant`.
++    }
++
++    #[test]
++    fn bails_when_glyph_is_a_different_codepoints_nominal() {
++        // Reordering matra: the i-matra glyph (nominal of ि U+093F) reorders into slot 0 and
++        // is paired by position with क -> shared CID, would corrupt (कि -> कक).
++        let (nominal_of, is_nominal) = synth_font(vec![('\u{0915}', 10), ('\u{093F}', 40)]);
++        assert!(!cluster_distributes(
++            &[40, 10],
++            &['\u{0915}', '\u{093F}'],
++            nominal_of,
++            is_nominal
++        ));
++    }
++
++    /// Real-font regression test: drive the same predicate with NotoSansDevanagari's actual
++    /// cmap and rustybuzz shaping. Devanagari is NOT an allowlisted script, so every cluster
++    /// keeps the first-glyph mapping: splitting is limited to non-reordering scripts
++    /// (Thai, Lao), so reordering and conjunct clusters can't be paired with the wrong
++    /// characters in readers that use only ToUnicode.
++    #[test]
++    fn devanagari_real_font_distribute_decisions() {
++        use crate::text::shape::naive_shape;
++        use crate::text::{Font, TextDirection};
++        use skrifa::MetadataProvider;
++        use std::path::PathBuf;
++
++        let path = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
++            .join("../../assets/fonts/NotoSansDevanagari-Regular.ttf");
++        let font = Font::new(std::fs::read(&path).unwrap().into(), 0).unwrap();
++
++        let decide = |text: &str| -> bool {
++            let glyphs = naive_shape(text, font.clone(), TextDirection::Auto);
++            let glyph_ids: Vec<u32> = glyphs.iter().map(|g| g.glyph_id.to_u32()).collect();
++            let chars: Vec<char> = text.chars().collect();
++            let charmap = font.font_ref().charmap();
++            let nominal: HashSet<u32> = charmap.mappings().map(|(_, g)| g.to_u32()).collect();
++            cluster_distributes(
++                &glyph_ids,
++                &chars,
++                |c| charmap.map(c).map(|g| g.to_u32()),
++                |g| nominal.contains(&g),
++            )
++        };
++
++        // Devanagari is not allowlisted, so EVERY cluster bails to No regardless of its
++        // shape — base+mark (कं), two-part vowels (को/कौ), reordering matra (कि), conjunct
++        // (क्ष).
++        assert!(!decide("\u{0915}\u{0902}"), "कं: Devanagari not allowlisted");
++        assert!(
++            !decide("\u{0915}\u{094B}"),
++            "को: Devanagari not allowlisted"
++        );
++        assert!(
++            !decide("\u{0915}\u{094C}"),
++            "कौ: Devanagari not allowlisted"
++        );
++        assert!(
++            !decide("\u{0915}\u{093F}"),
++            "कि: Devanagari not allowlisted"
++        );
++        assert!(!decide("\u{0915}\u{094D}\u{0937}"), "क्ष: not allowlisted");
++    }
++}
